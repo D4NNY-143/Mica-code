@@ -1,0 +1,20 @@
+{
+  "repository": "pyodide/pyodide",
+  "reference": "717db5e24fc6602393d194bdcd396554aa4fa90f",
+  "files": [
+    {
+      "path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/pyodide/pyodide/717db5e24fc6602393d194bdcd396554aa4fa90f/LICENSE",
+      "sha256": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
+      "bytes": 16725,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "src/js/vendor/stackframe/LICENSE",
+      "url": "https://raw.githubusercontent.com/pyodide/pyodide/717db5e24fc6602393d194bdcd396554aa4fa90f/src/js/vendor/stackframe/LICENSE",
+      "sha256": "899da9d991cb211a3642b84e82a9ae0b4b4e44546fd207e34d7d4ec2eb40f420",
+      "bytes": 1080,
+      "empty_test_fixture": false
+    }
+  ]
+}

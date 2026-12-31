@@ -1,0 +1,28 @@
+{
+  "deno": {
+    "version": "2.9.0",
+    "platforms": [
+      {
+        "platform": "windows-x86_64",
+        "archive_url": "https://github.com/denoland/deno/releases/download/v2.9.0/deno-x86_64-pc-windows-msvc.zip",
+        "archive_sha256": "37e3a8e5f4ee360d08bbeec9ee07fdcaa9dcd1a39d4aeaac5807354aec557451",
+        "binary": "deno-2.9.0/windows-x86_64/deno.exe",
+        "binary_sha256": "906a1ed48c754ceb91dd2192baaec0e2226b64291b99b630fe0a0a080537def8"
+      },
+      {
+        "platform": "linux-x86_64",
+        "archive_url": "https://github.com/denoland/deno/releases/download/v2.9.0/deno-x86_64-unknown-linux-gnu.zip",
+        "archive_sha256": "96c9c73fc05ea57603bc28d8071d41e861bd40bcf2a9f849dd5969ed1a2c8498",
+        "binary": "deno-2.9.0/linux-x86_64/deno",
+        "binary_sha256": "fe0a28090e2e0fef0c7a2e94ea4354e7dc3c74f4eef5c78f98252fa687894253"
+      }
+    ]
+  },
+  "pyodide": {
+    "version": "314.0.0",
+    "git_head": "717db5e24fc6602393d194bdcd396554aa4fa90f",
+    "npm_integrity": "sha512-WIofRQehY78IC9n3+p9COjKUZGCCHfrvtR5dXKm0BHIWUun2B8DBf17rXytMF/KYkrsDQRa+BDGhi8UKwzaU3w==",
+    "npm_tarball": "https://registry.npmjs.org/pyodide/-/pyodide-314.0.0.tgz",
+    "source_manifest": "licenses/pyodide/source-manifest.tsv"
+  }
+}

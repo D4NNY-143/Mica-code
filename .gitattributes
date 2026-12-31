@@ -1,0 +1,7 @@
+# Store vendored crates, licences, reference files and runtimes byte-for-byte.
+# Cargo checksums (.cargo-checksum.json) and the hybrid SHA256SUMS depend on it.
+* -text
+
+# Deno binaries exceed GitHub's 100 MB file limit and use Git LFS.
+tools/deno-2.9.0/linux-x86_64/deno filter=lfs diff=lfs merge=lfs -text
+tools/deno-2.9.0/windows-x86_64/deno.exe filter=lfs diff=lfs merge=lfs -text

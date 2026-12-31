@@ -1,0 +1,503 @@
+{
+  "repository": "denoland/deno",
+  "reference": "v2.9.0",
+  "files": [
+    {
+      "path": "LICENSE.md",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/LICENSE.md",
+      "sha256": "f62497fffecc0852960c8d3e6934b9db86d16396e9b604072e923892cae3a588",
+      "bytes": 1074,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "cli/tsc/dts/node/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/cli/tsc/dts/node/LICENSE",
+      "sha256": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383",
+      "bytes": 1141,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "cli/tsc/dts/node/undici/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/cli/tsc/dts/node/undici/LICENSE",
+      "sha256": "a6db8096b2707bc0102d256917d4d33f298ba36d8c3f25de067a2b5bb379db27",
+      "bytes": 1090,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "ext/webgpu/LICENSE.md",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/ext/webgpu/LICENSE.md",
+      "sha256": "f62497fffecc0852960c8d3e6934b9db86d16396e9b604072e923892cae3a588",
+      "bytes": 1074,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/bench/testdata/npm/hono/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/bench/testdata/npm/hono/LICENSE",
+      "sha256": "fce1011528cca5b37cadff3bd360701e088f372e5b250d4b94e48f46ca3fb5c9",
+      "bytes": 1068,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/jsr/excluded_export_module/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/jsr/excluded_export_module/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/jsr/no_unused_params/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/jsr/no_unused_params/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/pack/readme_license/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/LICENSE",
+      "sha256": "648ad048b33f143e8329a98e19ab0a04f4573c0c6b0d2a5632c2f81bebd3f743",
+      "bytes": 32,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/pack/readme_license/README.md",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/README.md",
+      "sha256": "38934a85a7a8401c2aaa24a9f1f880714f1dae3a4a8039c78465454f89d3de24",
+      "bytes": 85,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/pack/readme_license/__test__.jsonc",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/__test__.jsonc",
+      "sha256": "615c9d2a3194dd7f4a3bb1c32786dbb9bf9ec50093d0266cd511bc1663fba7c2",
+      "bytes": 439,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/pack/readme_license/deno.json",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/deno.json",
+      "sha256": "18af85b77ae652b18298c37e722348b18e59dafb98bd2faafe13f913df1667f1",
+      "bytes": 84,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/pack/readme_license/mod.ts",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/mod.ts",
+      "sha256": "6d62f47f7c28437e8b9c6588be6a0cd88ab289c9ea4a2d759bef3b742698b9c4",
+      "bytes": 38,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/pack/readme_license/tarball_contents.out",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/pack/readme_license/tarball_contents.out",
+      "sha256": "1abf1b5e656ba9f4a43b930d1e5507a4ded8f408be2f62bdf659c62d96380fee",
+      "bytes": 87,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/allow_slow_types/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/allow_slow_types/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/banned_triple_slash_directives/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/banned_triple_slash_directives/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/banned_triple_slash_directives_not_leading/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/banned_triple_slash_directives_not_leading/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/bare_node_builtins/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/bare_node_builtins/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/byonm_dep/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/byonm_dep/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/byonm_with_package_json/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/byonm_with_package_json/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/compiler_options_types/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/compiler_options_types/LICENSE",
+      "sha256": "e5dcffe836b6ec8a58e492419b550e65fb8cbdc308503979e5dacb33ac7ea3b7",
+      "bytes": 3,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/config_file_jsonc/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/config_file_jsonc/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/config_flag/successful/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/config_flag/successful/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/dry_run/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/dry_run/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/dry_run_gitignored/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/dry_run_gitignored/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/excluded_deno_jsonc/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/excluded_deno_jsonc/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/has_slow_types/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/has_slow_types/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/invalid_import/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/invalid_import/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/invalid_import_esm_sh_suggestion/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/invalid_import_esm_sh_suggestion/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/invalid_path/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/invalid_path/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/javascript_missing_decl_file/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/javascript_missing_decl_file/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/jsr_jsonc/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/jsr_jsonc/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/jsx_tsx/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/jsx_tsx/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/missing_constraint/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_constraint/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/missing_constraint_jsx_import_source/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_constraint_jsx_import_source/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/missing_exports/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_exports/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/missing_license/__test__.jsonc",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_license/__test__.jsonc",
+      "sha256": "8127c239a6cdc4ccb4a23aa97a621107ac8cf7a2fd46e3ad6af2419b5dff21ed",
+      "bytes": 83,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/missing_license/deno.json",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_license/deno.json",
+      "sha256": "a8d9bcca8640634db1172e1f1cc58ebaa1d711df5ac57e252d844e9675465fea",
+      "bytes": 74,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/missing_license/mod.out",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_license/mod.out",
+      "sha256": "9f671dcf3221c2ea818ae782efa7ddea657521f9b57f052faab3e1d2553518f2",
+      "bytes": 369,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/missing_license/mod.ts",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/missing_license/mod.ts",
+      "sha256": "9a30ac96b5d5c1b67eca69e1e2cf0798817d9578c8d7d904a81a67b983b35cba",
+      "bytes": 70,
+      "empty_test_fixture": false
+    },
+    {
+      "path": "tests/specs/publish/no_check/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/no_check/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/no_check_surfaces_syntax_error/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/no_check_surfaces_syntax_error/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/no_token/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/no_token/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/node_specifier/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/node_specifier/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/npm_workspace/add/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/npm_workspace/add/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/npm_workspace/subtract/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/npm_workspace/subtract/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/npm_workspace_alias_dep/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/npm_workspace_alias_dep/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/npm_workspace_jsr_pkg_with_npm_dep/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/npm_workspace_jsr_pkg_with_npm_dep/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/package_json/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/package_json/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/package_json_imports/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/package_json_imports/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/prefer_fast_check_graph/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/prefer_fast_check_graph/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/publish_false/single_package/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/publish_false/single_package/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/publish_false/workspace/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/publish_false/workspace/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/reexport_all_with_default_import/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/reexport_all_with_default_import/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/set_version/multiple_packages/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/set_version/multiple_packages/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/set_version/success/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/set_version/success/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/sloppy_imports/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/sloppy_imports/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/successful/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/successful/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/symlink/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/symlink/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/tsconfig_excluded/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/tsconfig_excluded/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/unanalyzable_dynamic_import/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/unanalyzable_dynamic_import/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace/bar/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace/bar/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_circular/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_circular/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_circular/bar/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_circular/bar/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_circular/foo/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_circular/foo/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_continue_blocked_dependent/dependent/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_continue_blocked_dependent/dependent/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_continue_blocked_dependent/publish_fails/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_continue_blocked_dependent/publish_fails/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_continue_on_error/a/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_continue_on_error/a/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_continue_on_error/publish_fails/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_continue_on_error/publish_fails/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/specs/publish/workspace_continue_on_error/publish_fails2/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/specs/publish/workspace_continue_on_error/publish_fails2/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    },
+    {
+      "path": "tests/testdata/publish/successful/LICENSE",
+      "url": "https://raw.githubusercontent.com/denoland/deno/v2.9.0/tests/testdata/publish/successful/LICENSE",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "empty_test_fixture": true
+    }
+  ]
+}
