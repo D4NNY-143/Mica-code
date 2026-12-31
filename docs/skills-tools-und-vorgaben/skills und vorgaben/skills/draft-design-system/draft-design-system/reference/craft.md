@@ -1,6 +1,6 @@
 # Authoring a good design system — the rules
 
-> **Portable use:** This reference was written for the host described in `design-system-guide.md`. Mentions of `artifact`, `artifact-type/` or Claude's own voice come from that context; for a portable draft follow `SKILL.md` (samples are under `samples/`).
+> **Portable use:** This reference was written for the host described in `design-system-guide.md`. Mentions of `artifact`, `artifact-type/` or the brand's own voice come from that context; for a portable draft follow `SKILL.md` (samples are under `samples/`).
 
 `design-system-guide.md` has the checklist; these are the rules behind it. A design
 system exists so later agents can build on the brand — author it from
@@ -9,7 +9,7 @@ the brand's REAL sources (codebase, attached files, decks, guidelines).
 - **The README is usage rules for a consuming agent** — the page shows
   it as the brand book. Imperative sentences that NAME tokens, styles
   and assets ("Set body copy in `body`; `ink` on `surface-100`; Clay
-  only for Claude's own voice"). No title (the page carries the
+  only for the brand's own voice"). No title (the page carries the
   system's name), no provenance, build notes or "next steps" — those go
   in your reply. Its length tracks the source: a files-only drop earns
   a few bullets; a real codebase or guide earns sections with the
@@ -90,7 +90,7 @@ the brand's REAL sources (codebase, attached files, decks, guidelines).
   `project/archived/preview/a.html`). So does a stylesheet, whole, before values are lifted out
   of it: ONE call sends the old file aside and the new one at its path.
   In `README.md` repair paths, cut the section the migration appended
-  at its end (“## Moved to Claude” or “## Migrated from …”), and add;
+  at its end (“## Moved to <name>” or “## Migrated from …”), and add;
   cut or reword nothing else. Leave no file that stays linking a path
   you emptied; the migration's own notes under `assets/notes/` (or
   `docs/`) are neither moved nor re-pointed.

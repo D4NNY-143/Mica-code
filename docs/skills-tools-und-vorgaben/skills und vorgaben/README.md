@@ -2,9 +2,9 @@
 
 ## Zweck
 
-Dieses Paket bündelt strenge, harness-unabhängige Vorgaben für Agenten: allgemeine Arbeitsregeln (Systemprompt), Design- und Office-Regeln sowie sieben Skills mit ihren Referenzen und Skripten. Es stammt aus der Analyse der Claude-Vorgaben und ist so umgeschrieben, dass es in OpenCode, DeepSeek Harness, Cline und vergleichbaren Systemen importiert werden kann.
+Dieses Paket bündelt strenge, harness-unabhängige Vorgaben für Agenten: allgemeine Arbeitsregeln (Systemprompt), Design- und Office-Regeln sowie sieben Skills mit ihren Referenzen und Skripten. Es stammt aus der Analyse der bisherigen Vorgaben und ist so umgeschrieben, dass es in OpenCode, DeepSeek Harness, Cline und vergleichbaren Systemen importiert werden kann.
 
-Die alten Claude-Vorgaben sind die strenge Grundlage. Die neue `frontend-design`-Fassung ergänzt sie nur; ihre ergänzenden Hinweise sind in den bestehenden Skill `skills/frontend-design/frontend-design/SKILL.md` eingearbeitet, ohne die strengen Regeln zu ändern. Der frühere lose Ordner `frontend-design-skill/` ist darin aufgegangen.
+Die bisherigen Vorgaben sind die strenge Grundlage. Die neue `frontend-design`-Fassung ergänzt sie nur; ihre ergänzenden Hinweise sind in den bestehenden Skill `skills/frontend-design/frontend-design/SKILL.md` eingearbeitet, ohne die strengen Regeln zu ändern. Der frühere lose Ordner `frontend-design-skill/` ist darin aufgegangen.
 
 ## Import
 

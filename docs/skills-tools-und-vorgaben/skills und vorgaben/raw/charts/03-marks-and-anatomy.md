@@ -1,4 +1,4 @@
-> Quell-Auszug: `claude-code-ascii-strings.txt`, Binary-Offsets 108351579-108366899. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
+> Quell-Auszug: `ascii-strings.txt`, Binary-Offsets 108351579-108366899. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
 
 # Marks & anatomy
 The quiet, considered look is a few fixed specs plus two pieces of negative space.

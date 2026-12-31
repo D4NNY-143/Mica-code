@@ -1,4 +1,4 @@
-> Quell-Auszug: `claude-code-ascii-strings.txt`, Binary-Offsets 108313694-108320182. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
+> Quell-Auszug: `ascii-strings.txt`, Binary-Offsets 108313694-108320182. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
 
 # Anti-patterns - what goes wrong
 Check every chart against this list. If your output matches an entry, it is wrong -

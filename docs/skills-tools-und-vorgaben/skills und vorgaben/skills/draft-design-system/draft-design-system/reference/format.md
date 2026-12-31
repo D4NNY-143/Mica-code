@@ -11,7 +11,7 @@ is a file, or an upload the index names (Tiers). Paths: relative, `/`-separated,
 Refused: dot-prefixed segments (`.git`, `.env`…;
 `.image-slots.state.json` is kept), `node_modules`, toolchain/agent manifests at any depth
 (`package.json`, lockfiles, `bunfig.toml`, `tsconfig.json`, `deno.json`,
-`CLAUDE.md`, `AGENTS.md`), 8.3 names (`NAME~1`), and the TABLE paths
+`AGENTS.md`), 8.3 names (`NAME~1`), and the TABLE paths
 `index.html` `design-system.json` `SKILL.md` `artifact-type/…` —
 alias-aware.
 `--components-src` is fenced: sources import only their own relative

@@ -1,6 +1,6 @@
 # Create a Design System
 
-> **Portable use:** This guide was written for a host that builds a page from the folder and publishes it. Tool names from that host (`Artifact` tool, `CLAUDE_SKILL_DIR`, `type_url`, publish/watch actions) and the scripts it mentions (`scripts/make.ts`, `scripts/unpack.ts`) are examples, not part of this package. For portable use read `SKILL.md` first: it states which parts of this guide apply and which are replaced by the neutral fallback. In particular, steps 3 "Build" and 4 "Publish" below do not apply where those scripts or an artifact tool are absent.
+> **Portable use:** This guide was written for a host that builds a page from the folder and publishes it. Tool names from that host (`Artifact` tool, `SKILL_DIR`, `type_url`, publish/watch actions) and the scripts it mentions (`scripts/make.ts`, `scripts/unpack.ts`) are examples, not part of this package. For portable use read `SKILL.md` first: it states which parts of this guide apply and which are replaced by the neutral fallback. In particular, steps 3 "Build" and 4 "Publish" below do not apply where those scripts or an artifact tool are absent.
 
 Design System type: published. With `type_url` on your Artifact tool, or to revise a system made from the type, read reference/from-the-type.md first (not part of this package).
 
@@ -14,7 +14,7 @@ Design System type: published. With `type_url` on your Artifact tool, or to revi
 3. **Build** (checks everything as the page will):
 
    ```bash
-   bun run ${CLAUDE_SKILL_DIR}/scripts/make.ts ./acme-ds --title "Acme Design System" --by you --note "first cut" --out acme-ds.site
+   bun run ${SKILL_DIR}/scripts/make.ts ./acme-ds --title "Acme Design System" --by you --note "first cut" --out acme-ds.site
    ```
 
    Writes the FOLDER `acme-ds.site/`: `index.html` (the page) plus a

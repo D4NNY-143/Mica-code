@@ -1,4 +1,4 @@
-> Quell-Auszug: `claude-code-ascii-strings.txt`, Binary-Offsets 112250520-112255841. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
+> Quell-Auszug: `ascii-strings.txt`, Binary-Offsets 112250520-112255841. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
 
 # Interaction - tooltips & filters
 An HTML chart is interactive by default - the hover layer is part of the deliverable,
