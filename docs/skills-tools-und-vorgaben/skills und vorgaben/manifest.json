@@ -4,7 +4,7 @@
   "algorithm": "SHA-256",
   "manifest_self_excluded": true,
   "file_count": 243,
-  "total_bytes": 3838214,
+  "total_bytes": 3838227,
   "files": [
     {
       "path": "AGENTS.md",
@@ -68,8 +68,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4605,
-      "sha256": "f182e797aa4a075426df87f899be1f9e5cae0f867d052a97f00dbe1794fbe991"
+      "bytes": 4618,
+      "sha256": "c9b0764163e38fa7bebca49beca5bc863678cdfa91a93c72819ba00f068e35c0"
     },
     {
       "path": "skills/docx/docx/scripts/__init__.py",

@@ -106,7 +106,7 @@ Die optionalen qpdf-, Info-ZIP- und Tesseract-Fallbacks sind ohne Konfiguration 
 | `tools/licenses/` | Deno-, Pyodide- und Wheel-Lizenzen mit Quell- und Hash-Nachweisen |
 | `tools/runtime-manifest.json` | Versionen, offizielle Quellen und SHA-256-Werte der Laufzeiten |
 | `scripts/` | Offline-Build und Staging für Windows und Linux |
-| `docs/skills-tools-und-vorgaben/` | Kuratierte Vorgaben, Skills und Werkzeuge: System-Prompt, Design-/Office-/Harness-Vorgaben, Claude-Skill-Pakete, Inline-Charts, LM-Studio-Helfer, Tokenverbrauch und Hybrid-Referenz |
+| `docs/skills-tools-und-vorgaben/` | Kuratierte Vorgaben, Skills und Werkzeuge: `skills und vorgaben` (System-Prompt, Design-/Office-/Harness-Regeln, sieben Skill-Pakete), Inline-Charts, LM-Studio-Helfer, Tokenverbrauch und Hybrid-Referenz |
 
 Rust-Compiler, Linker, MSVC-/Linux-Systembibliotheken und sonstige Betriebssystem-Buildvoraussetzungen sind **nicht** Bestandteil des Bundles.
 

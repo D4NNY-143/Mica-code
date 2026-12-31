@@ -16,7 +16,7 @@ Die alten Claude-Vorgaben sind die strenge Grundlage. Die neue `frontend-design`
 ## Inhalt
 
 ```text
-claude/
+skills und vorgaben/
 ├── AGENTS.md                  Systemprompt / allgemeine Vorgabe (Import-Einstieg)
 ├── README.md                  dieser Index
 ├── design-vorgaben.md         Design-Regeln für HTML, Charts, Design-Systeme
