@@ -1,0 +1,445 @@
+/*
+ * The chart surface: tokens, card, tooltip, control panel, error card, motion.
+ *
+ * Everything is scoped to `.inline-charts-surface`, so the stylesheet cannot leak into the app. The
+ * appearance is chosen by the block (`data-chart-theme`), with `prefers-color-scheme` as the fallback
+ * for the moment before the block sets it.
+ */
+
+.inline-charts-surface {
+  /* shape */
+  --chart-radius: 12px;
+  --chart-radius-sm: 8px;
+  --chart-radius-pill: 999px;
+  /* depth: low opacity, wide blur — no hard edge anywhere */
+  --chart-shadow: 0 1px 1px rgba(15, 23, 42, 0.04), 0 10px 30px rgba(15, 23, 42, 0.06);
+  --chart-shadow-tip: 0 8px 28px rgba(15, 23, 42, 0.16);
+  /* rhythm */
+  --chart-gap: 8px;
+  --chart-padding: 14px;
+  /* motion */
+  --chart-duration: 420ms;
+  --chart-duration-slow: 600ms;
+  --chart-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  /* type */
+  --chart-font: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --chart-font-size: 12px;
+}
+
+/* light */
+.inline-charts-surface,
+.inline-charts-surface[data-chart-theme="light"] {
+  --chart-surface: #ffffff;
+  --chart-surface-soft: #fafafa;
+  --chart-border: #e7e7ea;
+  --chart-ink: #18181b;
+  --chart-muted: #52525b;
+  --chart-accent: #0072b2;
+  --chart-warning: #d55e00;
+  --chart-c1: #0072b2;
+  --chart-c2: #e69f00;
+  --chart-c3: #009e73;
+  --chart-c4: #cc79a7;
+  --chart-c5: #56b4e9;
+  --chart-c6: #d55e00;
+  --chart-c7: #8c6d31;
+  --chart-c8: #6b7280;
+}
+
+/* dark */
+.inline-charts-surface[data-chart-theme="dark"] {
+  --chart-surface: #18181b;
+  --chart-surface-soft: #131316;
+  --chart-border: #2f2f35;
+  --chart-ink: #e4e4e7;
+  --chart-muted: #a1a1aa;
+  --chart-accent: #4c9be8;
+  --chart-warning: #e8763a;
+  --chart-c1: #4c9be8;
+  --chart-c2: #f0a83c;
+  --chart-c3: #2fbf8f;
+  --chart-c4: #e08cbb;
+  --chart-c5: #7cc7f2;
+  --chart-c6: #e8763a;
+  --chart-c7: #c8a45c;
+  --chart-c8: #a1a1aa;
+}
+
+@media (prefers-color-scheme: dark) {
+  .inline-charts-surface:not([data-chart-theme]) {
+    --chart-surface: #18181b;
+    --chart-surface-soft: #131316;
+    --chart-border: #2f2f35;
+    --chart-ink: #e4e4e7;
+    --chart-muted: #a1a1aa;
+    --chart-accent: #4c9be8;
+    --chart-warning: #e8763a;
+    --chart-c1: #4c9be8;
+    --chart-c2: #f0a83c;
+    --chart-c3: #2fbf8f;
+    --chart-c4: #e08cbb;
+    --chart-c5: #7cc7f2;
+    --chart-c6: #e8763a;
+    --chart-c7: #c8a45c;
+    --chart-c8: #a1a1aa;
+  }
+}
+
+/* ---------------------------------------------------------------- card */
+
+.inline-chart-card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--chart-gap);
+  padding: var(--chart-padding);
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius);
+  background: var(--chart-surface);
+  box-shadow: var(--chart-shadow);
+  font-family: var(--chart-font);
+  color: var(--chart-ink);
+}
+
+/* The pending state reserves the height, so the timeline does not jump when the drawing arrives. */
+.inline-chart-card[data-chart-status="pending"] {
+  min-height: 180px;
+}
+
+.inline-chart-stage {
+  overflow: auto;
+  scrollbar-width: thin;
+}
+
+.inline-chart-note {
+  color: var(--chart-muted);
+  font-size: var(--chart-font-size);
+}
+
+.inline-charts-zoom-reset {
+  align-self: flex-start;
+  padding: 2px 10px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-pill);
+  background: transparent;
+  color: var(--chart-muted);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.inline-charts-zoom-reset:hover {
+  color: var(--chart-ink);
+  border-color: var(--chart-accent);
+}
+
+/* ---------------------------------------------------------------- tooltip */
+
+#vg-tooltip-element.vg-tooltip {
+  padding: 8px 10px;
+  border: 1px solid var(--chart-border, #2f2f35);
+  border-radius: var(--chart-radius-sm, 8px);
+  background: color-mix(in srgb, var(--chart-surface, #18181b) 86%, transparent);
+  backdrop-filter: blur(10px) saturate(140%);
+  box-shadow: var(--chart-shadow-tip, 0 8px 28px rgba(15, 23, 42, 0.16));
+  color: var(--chart-ink, #e4e4e7);
+  font: 500 var(--chart-font-size, 12px) / 1.45 var(--chart-font, Inter, system-ui, sans-serif);
+  max-width: 280px;
+}
+
+#vg-tooltip-element.vg-tooltip table {
+  border-collapse: separate;
+  border-spacing: 0 2px;
+}
+
+#vg-tooltip-element.vg-tooltip td.key {
+  color: var(--chart-muted, #a1a1aa);
+  font-weight: 400;
+  padding-right: 10px;
+}
+
+#vg-tooltip-element.vg-tooltip td.value {
+  color: var(--chart-ink, #e4e4e7);
+  font-weight: 600;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+/* ---------------------------------------------------------------- controls */
+
+.inline-charts-controls {
+  font-size: var(--chart-font-size);
+  line-height: 1.5;
+}
+
+.inline-charts-controls > summary {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 2px 0;
+  color: var(--chart-muted);
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+
+.inline-charts-controls > summary::-webkit-details-marker {
+  display: none;
+}
+
+.inline-charts-controls > summary::before {
+  content: "▸";
+  font-size: 10px;
+  transition: transform 160ms var(--chart-ease);
+}
+
+.inline-charts-controls[open] > summary::before {
+  transform: rotate(90deg);
+}
+
+.inline-charts-controls > summary:hover {
+  color: var(--chart-ink);
+}
+
+.inline-charts-controls > summary:focus-visible {
+  outline: 2px solid var(--chart-accent);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.inline-charts-controls-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  margin-top: 6px;
+  padding: 9px 12px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-sm);
+  background: var(--chart-surface-soft);
+}
+
+.inline-charts-controls form.vega-bindings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 18px;
+  width: 100%;
+  margin: 0;
+}
+
+.inline-charts-controls .vega-bind {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--chart-muted);
+}
+
+.inline-charts-controls .vega-bind input[type="range"] {
+  width: 140px;
+  height: 14px;
+  accent-color: var(--chart-accent);
+}
+
+.inline-charts-controls .vega-bind select {
+  padding: 3px 8px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-sm);
+  background: var(--chart-surface);
+  color: var(--chart-ink);
+  font: inherit;
+}
+
+.inline-charts-controls .vega-bind input[type="checkbox"] {
+  accent-color: var(--chart-accent);
+}
+
+.inline-charts-controls .vega-bind-name {
+  white-space: nowrap;
+}
+
+.inline-charts-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--chart-muted);
+}
+
+.inline-charts-zoom button {
+  padding: 1px 10px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-pill);
+  background: transparent;
+  color: var(--chart-muted);
+  font: inherit;
+  cursor: pointer;
+  transition:
+    color 160ms var(--chart-ease),
+    border-color 160ms var(--chart-ease),
+    background 160ms var(--chart-ease);
+}
+
+.inline-charts-zoom button:hover {
+  color: var(--chart-ink);
+  border-color: var(--chart-accent);
+}
+
+.inline-charts-zoom button[data-active="true"] {
+  color: var(--chart-ink);
+  border-color: var(--chart-accent);
+  background: color-mix(in srgb, var(--chart-accent) 18%, transparent);
+}
+
+/* ---------------------------------------------------------------- error */
+
+.inline-chart-error {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 12px 14px;
+  border: 1px solid color-mix(in srgb, var(--chart-warning) 35%, var(--chart-border));
+  border-radius: var(--chart-radius);
+  background: color-mix(in srgb, var(--chart-warning) 7%, var(--chart-surface));
+  color: var(--chart-ink);
+  font-size: 12px;
+}
+
+.inline-chart-error-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.inline-chart-error-title::before {
+  content: "!";
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--chart-warning);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.inline-chart-error-detail {
+  color: var(--chart-muted);
+  font-family: var(--chart-font);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.inline-chart-error details summary {
+  color: var(--chart-muted);
+  cursor: pointer;
+}
+
+.inline-chart-error pre {
+  margin: 6px 0 0;
+  padding: 8px 10px;
+  max-height: 220px;
+  overflow: auto;
+  border-radius: var(--chart-radius-sm);
+  background: var(--chart-surface-soft);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ---------------------------------------------------------------- motion */
+
+@keyframes chart-rise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes chart-grow-y {
+  from {
+    transform: scaleY(0.02);
+  }
+  to {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes chart-grow-x {
+  from {
+    transform: scaleX(0.02);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes chart-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* Applied by `animate.ts`; the keyframes live here so the timing is one decision. */
+.inline-charts-surface svg .chart-anim-rise {
+  animation: chart-rise var(--chart-duration) var(--chart-ease) both;
+}
+
+.inline-charts-surface svg .chart-anim-grow-y {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: chart-grow-y var(--chart-duration) var(--chart-ease) both;
+}
+
+.inline-charts-surface svg .chart-anim-grow-x {
+  transform-box: fill-box;
+  transform-origin: left center;
+  animation: chart-grow-x var(--chart-duration) var(--chart-ease) both;
+}
+
+.inline-charts-surface svg .chart-anim-fade {
+  animation: chart-fade var(--chart-duration) var(--chart-ease) both;
+}
+
+/* ---------------------------------------------------------------- hover */
+
+.inline-charts-surface[data-interactive="true"] svg g.mark-rect path,
+.inline-charts-surface[data-interactive="true"] svg g.mark-symbol path,
+.inline-charts-surface[data-interactive="true"] svg g.mark-arc path {
+  transition:
+    opacity 180ms var(--chart-ease),
+    filter 180ms var(--chart-ease);
+}
+
+.inline-charts-surface[data-interactive="true"] svg g.mark-rect:hover path,
+.inline-charts-surface[data-interactive="true"] svg g.mark-symbol:hover path {
+  filter: brightness(1.12) saturate(1.05);
+}
+
+.inline-charts-surface[data-interactive="true"] svg g.mark-rect:hover path ~ path {
+  opacity: 0.72;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .inline-charts-surface svg .chart-anim-rise,
+  .inline-charts-surface svg .chart-anim-grow-y,
+  .inline-charts-surface svg .chart-anim-grow-x,
+  .inline-charts-surface svg .chart-anim-fade {
+    animation: none !important;
+  }
+
+  .inline-charts-surface *,
+  .inline-charts-surface *::before {
+    transition: none !important;
+  }
+
+  .inline-charts-controls > summary::before {
+    transition: none;
+  }
+}

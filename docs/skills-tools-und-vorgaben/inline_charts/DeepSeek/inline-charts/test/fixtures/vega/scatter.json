@@ -1,0 +1,18 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Scatter plot of spec size against render time",
+  "data": {
+    "values": [
+      { "bytes": 420, "ms": 96, "kind": "mermaid" },
+      { "bytes": 1180, "ms": 140, "kind": "vega-lite" },
+      { "bytes": 2450, "ms": 233, "kind": "vega-lite" },
+      { "bytes": 3100, "ms": 305, "kind": "mermaid" }
+    ]
+  },
+  "mark": { "type": "point", "filled": true },
+  "encoding": {
+    "x": { "field": "bytes", "type": "quantitative" },
+    "y": { "field": "ms", "type": "quantitative" },
+    "color": { "field": "kind", "type": "nominal" }
+  }
+}

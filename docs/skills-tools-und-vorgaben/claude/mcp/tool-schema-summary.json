@@ -1,0 +1,802 @@
+{
+  "AgentInput": {
+    "line": 785,
+    "properties": [
+      {
+        "name": "description",
+        "required": true
+      },
+      {
+        "name": "prompt",
+        "required": true
+      },
+      {
+        "name": "subagent_type",
+        "required": false
+      },
+      {
+        "name": "model",
+        "required": false
+      },
+      {
+        "name": "effort",
+        "required": false
+      },
+      {
+        "name": "run_in_background",
+        "required": false
+      },
+      {
+        "name": "name",
+        "required": false
+      },
+      {
+        "name": "team_name",
+        "required": false
+      },
+      {
+        "name": "mode",
+        "required": false
+      },
+      {
+        "name": "isolation",
+        "required": false
+      }
+    ]
+  },
+  "BashInput": {
+    "line": 827,
+    "properties": [
+      {
+        "name": "command",
+        "required": true
+      },
+      {
+        "name": "timeout",
+        "required": false
+      },
+      {
+        "name": "description",
+        "required": false
+      },
+      {
+        "name": "run_in_background",
+        "required": false
+      },
+      {
+        "name": "dangerouslyDisableSandbox",
+        "required": false
+      }
+    ]
+  },
+  "ExitPlanModeInput": {
+    "line": 861,
+    "properties": [
+      {
+        "name": "allowedPrompts",
+        "required": false
+      }
+    ]
+  },
+  "FileEditInput": {
+    "line": 877,
+    "properties": [
+      {
+        "name": "file_path",
+        "required": true
+      },
+      {
+        "name": "old_string",
+        "required": true
+      },
+      {
+        "name": "new_string",
+        "required": true
+      },
+      {
+        "name": "replace_all",
+        "required": false
+      }
+    ]
+  },
+  "FileReadInput": {
+    "line": 895,
+    "properties": [
+      {
+        "name": "file_path",
+        "required": true
+      },
+      {
+        "name": "offset",
+        "required": false
+      },
+      {
+        "name": "limit",
+        "required": false
+      },
+      {
+        "name": "pages",
+        "required": false
+      },
+      {
+        "name": "allow_large",
+        "required": false
+      }
+    ]
+  },
+  "FileWriteInput": {
+    "line": 917,
+    "properties": [
+      {
+        "name": "file_path",
+        "required": true
+      },
+      {
+        "name": "content",
+        "required": true
+      }
+    ]
+  },
+  "GlobInput": {
+    "line": 927,
+    "properties": [
+      {
+        "name": "pattern",
+        "required": true
+      },
+      {
+        "name": "path",
+        "required": false
+      }
+    ]
+  },
+  "GrepInput": {
+    "line": 937,
+    "properties": [
+      {
+        "name": "pattern",
+        "required": true
+      },
+      {
+        "name": "path",
+        "required": false
+      },
+      {
+        "name": "glob",
+        "required": false
+      },
+      {
+        "name": "output_mode",
+        "required": false
+      },
+      {
+        "name": "-B",
+        "required": false
+      },
+      {
+        "name": "-A",
+        "required": false
+      },
+      {
+        "name": "-C",
+        "required": false
+      },
+      {
+        "name": "context",
+        "required": false
+      },
+      {
+        "name": "-n",
+        "required": false
+      },
+      {
+        "name": "-i",
+        "required": false
+      },
+      {
+        "name": "-o",
+        "required": false
+      },
+      {
+        "name": "type",
+        "required": false
+      },
+      {
+        "name": "head_limit",
+        "required": false
+      },
+      {
+        "name": "offset",
+        "required": false
+      },
+      {
+        "name": "multiline",
+        "required": false
+      }
+    ]
+  },
+  "TaskStopInput": {
+    "line": 999,
+    "properties": [
+      {
+        "name": "task_id",
+        "required": false
+      },
+      {
+        "name": "shell_id",
+        "required": false
+      }
+    ]
+  },
+  "ListMcpResourcesInput": {
+    "line": 1009,
+    "properties": [
+      {
+        "name": "server",
+        "required": false
+      }
+    ]
+  },
+  "RefreshMcpToolsInput": {
+    "line": 1015,
+    "properties": [
+      {
+        "name": "server",
+        "required": false
+      }
+    ]
+  },
+  "McpInput": {
+    "line": 1021,
+    "properties": []
+  },
+  "NotebookEditInput": {
+    "line": 1024,
+    "properties": [
+      {
+        "name": "notebook_path",
+        "required": true
+      },
+      {
+        "name": "cell_id",
+        "required": false
+      },
+      {
+        "name": "new_source",
+        "required": true
+      },
+      {
+        "name": "cell_type",
+        "required": false
+      },
+      {
+        "name": "edit_mode",
+        "required": false
+      }
+    ]
+  },
+  "ReadMcpResourceDirInput": {
+    "line": 1046,
+    "properties": [
+      {
+        "name": "server",
+        "required": true
+      },
+      {
+        "name": "uri",
+        "required": true
+      }
+    ]
+  },
+  "ReadMcpResourceInput": {
+    "line": 1056,
+    "properties": [
+      {
+        "name": "server",
+        "required": true
+      },
+      {
+        "name": "uri",
+        "required": true
+      }
+    ]
+  },
+  "ReportFindingsInput": {
+    "line": 1066,
+    "properties": [
+      {
+        "name": "level",
+        "required": false
+      },
+      {
+        "name": "findings",
+        "required": true
+      }
+    ]
+  },
+  "TodoWriteInput": {
+    "line": 1119,
+    "properties": [
+      {
+        "name": "todos",
+        "required": true
+      }
+    ]
+  },
+  "WebFetchInput": {
+    "line": 1129,
+    "properties": [
+      {
+        "name": "url",
+        "required": true
+      },
+      {
+        "name": "prompt",
+        "required": true
+      },
+      {
+        "name": "offset",
+        "required": false
+      }
+    ]
+  },
+  "WebSearchInput": {
+    "line": 1143,
+    "properties": [
+      {
+        "name": "query",
+        "required": true
+      },
+      {
+        "name": "allowed_domains",
+        "required": false
+      },
+      {
+        "name": "blocked_domains",
+        "required": false
+      }
+    ]
+  },
+  "AskUserQuestionInput": {
+    "line": 1157,
+    "properties": [
+      {
+        "name": "questions",
+        "required": true
+      },
+      {
+        "name": "answers",
+        "required": false
+      },
+      {
+        "name": "annotations",
+        "required": false
+      },
+      {
+        "name": "metadata",
+        "required": false
+      }
+    ]
+  },
+  "ProjectsInput": {
+    "line": 2734,
+    "properties": [
+      {
+        "name": "method",
+        "required": true
+      },
+      {
+        "name": "path",
+        "required": false
+      },
+      {
+        "name": "content",
+        "required": false
+      },
+      {
+        "name": "local_path",
+        "required": false
+      },
+      {
+        "name": "present_to_user",
+        "required": false
+      },
+      {
+        "name": "query",
+        "required": false
+      },
+      {
+        "name": "n",
+        "required": false
+      }
+    ]
+  },
+  "EnterPlanModeInput": {
+    "line": 2768,
+    "properties": []
+  },
+  "TaskCreateInput": {
+    "line": 2769,
+    "properties": [
+      {
+        "name": "subject",
+        "required": true
+      },
+      {
+        "name": "description",
+        "required": true
+      },
+      {
+        "name": "activeForm",
+        "required": false
+      },
+      {
+        "name": "metadata",
+        "required": false
+      }
+    ]
+  },
+  "TaskGetInput": {
+    "line": 2789,
+    "properties": [
+      {
+        "name": "taskId",
+        "required": true
+      }
+    ]
+  },
+  "TaskUpdateInput": {
+    "line": 2795,
+    "properties": [
+      {
+        "name": "taskId",
+        "required": true
+      },
+      {
+        "name": "subject",
+        "required": false
+      },
+      {
+        "name": "description",
+        "required": false
+      },
+      {
+        "name": "activeForm",
+        "required": false
+      },
+      {
+        "name": "status",
+        "required": false
+      },
+      {
+        "name": "addBlocks",
+        "required": false
+      },
+      {
+        "name": "addBlockedBy",
+        "required": false
+      },
+      {
+        "name": "owner",
+        "required": false
+      },
+      {
+        "name": "metadata",
+        "required": false
+      }
+    ]
+  },
+  "TaskListInput": {
+    "line": 2835,
+    "properties": []
+  },
+  "WorkflowInput": {
+    "line": 2836,
+    "properties": [
+      {
+        "name": "script",
+        "required": false
+      },
+      {
+        "name": "name",
+        "required": false
+      },
+      {
+        "name": "description",
+        "required": false
+      },
+      {
+        "name": "title",
+        "required": false
+      },
+      {
+        "name": "args",
+        "required": false
+      },
+      {
+        "name": "scriptPath",
+        "required": false
+      },
+      {
+        "name": "resumeFromRunId",
+        "required": false
+      }
+    ]
+  },
+  "CronCreateInput": {
+    "line": 2868,
+    "properties": [
+      {
+        "name": "cron",
+        "required": true
+      },
+      {
+        "name": "prompt",
+        "required": true
+      },
+      {
+        "name": "recurring",
+        "required": false
+      },
+      {
+        "name": "durable",
+        "required": false
+      }
+    ]
+  },
+  "CronDeleteInput": {
+    "line": 2886,
+    "properties": [
+      {
+        "name": "id",
+        "required": true
+      }
+    ]
+  },
+  "CronListInput": {
+    "line": 2892,
+    "properties": []
+  },
+  "ScheduleWakeupInput": {
+    "line": 2893,
+    "properties": [
+      {
+        "name": "delaySeconds",
+        "required": false
+      },
+      {
+        "name": "reason",
+        "required": false
+      },
+      {
+        "name": "prompt",
+        "required": false
+      },
+      {
+        "name": "stop",
+        "required": false
+      },
+      {
+        "name": "noop",
+        "required": false
+      }
+    ]
+  },
+  "RemoteTriggerInput": {
+    "line": 2915,
+    "properties": [
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "trigger_id",
+        "required": false
+      },
+      {
+        "name": "session_id",
+        "required": false
+      },
+      {
+        "name": "cursor",
+        "required": false
+      },
+      {
+        "name": "body",
+        "required": false
+      }
+    ]
+  },
+  "ShowOnboardingRolePickerInput": {
+    "line": 2936,
+    "properties": []
+  },
+  "OfferChromeSetupInput": {
+    "line": 2937,
+    "properties": [
+      {
+        "name": "reason",
+        "required": false
+      }
+    ]
+  },
+  "ReadNotificationsInput": {
+    "line": 2943,
+    "properties": []
+  },
+  "MonitorInput": {
+    "line": 2944,
+    "properties": [
+      {
+        "name": "description",
+        "required": true
+      },
+      {
+        "name": "timeout_ms",
+        "required": true
+      },
+      {
+        "name": "command",
+        "required": false
+      },
+      {
+        "name": "ws",
+        "required": false
+      }
+    ]
+  },
+  "ProposeSkillsInput": {
+    "line": 2965,
+    "properties": [
+      {
+        "name": "proposals",
+        "required": true
+      }
+    ]
+  },
+  "ProposeGoalInput": {
+    "line": 3284,
+    "properties": [
+      {
+        "name": "condition",
+        "required": true
+      },
+      {
+        "name": "ask_user",
+        "required": false
+      }
+    ]
+  },
+  "ArtifactInput": {
+    "line": 3294,
+    "properties": [
+      {
+        "name": "action",
+        "required": false
+      },
+      {
+        "name": "file_path",
+        "required": false
+      },
+      {
+        "name": "favicon",
+        "required": false
+      },
+      {
+        "name": "icon",
+        "required": false
+      },
+      {
+        "name": "limit",
+        "required": false
+      },
+      {
+        "name": "page_token",
+        "required": false
+      },
+      {
+        "name": "search",
+        "required": false
+      },
+      {
+        "name": "scope",
+        "required": false
+      },
+      {
+        "name": "title",
+        "required": false
+      },
+      {
+        "name": "description",
+        "required": false
+      },
+      {
+        "name": "label",
+        "required": false
+      },
+      {
+        "name": "url",
+        "required": false
+      },
+      {
+        "name": "prompt",
+        "required": false
+      },
+      {
+        "name": "force",
+        "required": false
+      },
+      {
+        "name": "pin",
+        "required": false
+      },
+      {
+        "name": "out_dir",
+        "required": false
+      },
+      {
+        "name": "file_paths",
+        "required": false
+      },
+      {
+        "name": "asset_id",
+        "required": false
+      },
+      {
+        "name": "after",
+        "required": false
+      },
+      {
+        "name": "origin",
+        "required": false
+      },
+      {
+        "name": "capabilities",
+        "required": false
+      },
+      {
+        "name": "contract",
+        "required": false
+      }
+    ]
+  },
+  "PushNotificationInput": {
+    "line": 3402,
+    "properties": [
+      {
+        "name": "message",
+        "required": true
+      },
+      {
+        "name": "status",
+        "required": false
+      }
+    ]
+  },
+  "EnterWorktreeInput": {
+    "line": 3409,
+    "properties": [
+      {
+        "name": "name",
+        "required": false
+      },
+      {
+        "name": "path",
+        "required": false
+      }
+    ]
+  },
+  "ExitWorktreeInput": {
+    "line": 3419,
+    "properties": [
+      {
+        "name": "action",
+        "required": true
+      },
+      {
+        "name": "discard_changes",
+        "required": false
+      }
+    ]
+  }
+}

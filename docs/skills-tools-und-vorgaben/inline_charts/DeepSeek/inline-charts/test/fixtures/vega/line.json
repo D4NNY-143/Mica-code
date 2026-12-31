@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Line chart of latency over time",
+  "data": {
+    "values": [
+      { "step": 1, "ms": 210 },
+      { "step": 2, "ms": 180 },
+      { "step": 3, "ms": 165 },
+      { "step": 4, "ms": 190 }
+    ]
+  },
+  "mark": { "type": "line", "point": true },
+  "encoding": {
+    "x": { "field": "step", "type": "ordinal" },
+    "y": { "field": "ms", "type": "quantitative" }
+  }
+}

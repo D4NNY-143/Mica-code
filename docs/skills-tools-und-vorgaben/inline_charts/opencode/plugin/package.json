@@ -1,0 +1,46 @@
+{
+  "name": "opencode-inline-charts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "OpenCode plugin: inline Mermaid and Vega/Vega-Lite charts in the OpenCode Desktop timeline, plus chart export as files.",
+  "license": "MIT",
+  "exports": {
+    ".": "./src/index.ts",
+    "./rpc": "./src/rpc.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "specs.md"
+  ],
+  "scripts": {
+    "build": "vite build",
+    "build:watch": "vite build --watch",
+    "harness": "vite build --config vite.harness.config.ts",
+    "mermaid:types": "node scripts/mermaid-types.mjs",
+    "typecheck": "tsc --noEmit",
+    "selfcheck": "node scripts/selfcheck.mjs"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.3.0",
+    "mermaid": "12.3.0",
+    "vega": "6.4.0",
+    "vega-lite": "6.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "effect": "4.1.0",
+    "esbuild": "0.28.2",
+    "solid-js": "1.9.19",
+    "typescript": "5.9.3",
+    "vega-embed": "7.3.0",
+    "vite": "7.3.8",
+    "vite-plugin-solid": "2.11.16"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}

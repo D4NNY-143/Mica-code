@@ -1,0 +1,25 @@
+# inline-charts — Host-Bundle-Patch.
+#
+# Eine Zeile: die Host-Hälfte des Pakets. Sie registriert vier Tools
+# (inline_mermaid, inline_vega, serve_mermaid, serve_vega) am Tool-Registry.
+# Die Client-Hälfte (lib/client.js) wird nicht hier eingetragen: sie kommt über
+# die `dsh.client`-Deklaration in package.json automatisch in den Boot-Graph
+# der Web-Oberfläche und wird als Browser-Modulzeile geladen.
+#
+# Der Pfad `@local/inline-charts` löst aus dem Verzeichnis des Pakets auf, das
+# den Patch mitbringt. Ein Patch ändert das Profilverzeichnis nicht.
+
+- insert:
+    - id: inline-charts
+      name: '@local/inline-charts'
+      config:
+        # Eingabegrenze in Bytes für Mermaid-Quelltext und Vega-Specs.
+        maxInputBytes: 262144
+        # Zielverzeichnis für serve_* relativ zum Session-Arbeitsverzeichnis.
+        outputDir: inline-charts
+        # Startet nach serve_* einen kurzlebigen Systembefehl (xdg-open bzw.
+        # `start ""` unter Windows), der sofort endet. Kein Server, kein Port.
+        openInBrowser: false
+        # Allowlist exakter Origins für vega `data.url`. Default leer bedeutet:
+        # jede externe Datenquelle wird abgelehnt, nur `data.values` ist erlaubt.
+        allowExternalData: []

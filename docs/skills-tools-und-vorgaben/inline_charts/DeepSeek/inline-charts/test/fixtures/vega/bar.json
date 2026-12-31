@@ -1,0 +1,17 @@
+{
+  "$schema": "https://vega.github.io/schema/vega-lite/v5.json",
+  "description": "Bar chart of tool calls per tool",
+  "data": {
+    "values": [
+      { "tool": "inline_mermaid", "calls": 12 },
+      { "tool": "inline_vega", "calls": 7 },
+      { "tool": "serve_mermaid", "calls": 3 },
+      { "tool": "serve_vega", "calls": 2 }
+    ]
+  },
+  "mark": "bar",
+  "encoding": {
+    "x": { "field": "tool", "type": "nominal", "axis": { "labelAngle": 0 } },
+    "y": { "field": "calls", "type": "quantitative" }
+  }
+}

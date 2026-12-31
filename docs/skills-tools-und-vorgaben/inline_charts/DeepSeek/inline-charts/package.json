@@ -1,0 +1,54 @@
+{
+  "name": "@local/inline-charts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Inline Mermaid and Vega/Vega-Lite charts for the DSH chat, plus self-contained offline HTML export.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "cordis.yml",
+    "lib",
+    "client",
+    "build",
+    "vendor",
+    "test",
+    "locale",
+    "docs",
+    "design-guidelines.md",
+    "sync-to-profile.ps1",
+    "icon.svg",
+    "README.md",
+    "specs.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "scripts": {
+    "build:vendor": "node ./build/build-vendor.mjs",
+    "build:client": "node ./build/build-client.mjs",
+    "build": "node ./build/build-vendor.mjs && node ./build/build-client.mjs",
+    "verify:design": "node ./build/verify-design-system.mjs",
+    "test": "node --test \"test/*.test.mjs\""
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "mermaid": "12.3.0",
+    "vega": "6.4.0",
+    "vega-embed": "7.3.0",
+    "vega-lite": "6.5.0"
+  }
+}

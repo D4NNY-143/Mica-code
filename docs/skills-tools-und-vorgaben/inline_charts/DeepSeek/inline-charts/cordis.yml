@@ -1,0 +1,24 @@
+# inline-charts — Overlay-Patch für einen Harness-Quell-Checkout.
+#
+# Aufruf aus dem Checkout-Root:
+#
+#   pnpm dsh web --patch ./inline-charts/cordis.yml
+#
+# Der Pfad in `name:` muss ABSOLUT sein. Die Zeile unten nennt dieses
+# Arbeitsverzeichnis; auf einem anderen Rechner wird sie auf den dortigen
+# absoluten Pfad dieses Ordners geändert (unter Linux/macOS z. B.
+# `/home/me/projekte/inline-charts`).
+#
+# Inhaltlich identisch mit `cordis.patch.yml`, das der Plugin-Manager der
+# installierten App als Bundle-Patch liest. Diese Datei existiert zusätzlich,
+# damit der in der Aufgabe genannte Aufruf `--patch ./inline-charts/cordis.yml`
+# unverändert funktioniert.
+
+- insert:
+    - id: inline-charts
+      name: 'C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts'
+      config:
+        maxInputBytes: 262144
+        outputDir: inline-charts
+        openInBrowser: false
+        allowExternalData: []

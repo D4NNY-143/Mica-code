@@ -1,0 +1,6 @@
+stateDiagram-v2
+    [*] --> Idle
+    Idle --> Rendering: tool result
+    Rendering --> Idle: card mounted
+    Rendering --> Failed: parse error
+    Failed --> [*]

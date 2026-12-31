@@ -1,0 +1,38 @@
+{
+  "$schema": "https://vega.github.io/schema/vega/v5.json",
+  "description": "Native Vega spec with inline values and an update expression",
+  "width": 240,
+  "height": 160,
+  "padding": 8,
+  "data": [
+    {
+      "name": "table",
+      "values": [
+        { "category": "a", "amount": 12 },
+        { "category": "b", "amount": 7 }
+      ]
+    }
+  ],
+  "scales": [
+    { "name": "xscale", "type": "band", "domain": { "data": "table", "field": "category" }, "range": "width" },
+    { "name": "yscale", "domain": { "data": "table", "field": "amount" }, "range": "height" }
+  ],
+  "axes": [
+    { "orient": "bottom", "scale": "xscale" },
+    { "orient": "left", "scale": "yscale" }
+  ],
+  "marks": [
+    {
+      "type": "rect",
+      "from": { "data": "table" },
+      "encode": {
+        "update": {
+          "x": { "scale": "xscale", "field": "category" },
+          "width": { "value": 24 },
+          "y": { "scale": "yscale", "field": "amount" },
+          "y2": { "scale": "yscale", "value": 0 }
+        }
+      }
+    }
+  ]
+}

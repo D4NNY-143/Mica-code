@@ -1,0 +1,249 @@
+{
+  "generatedAt": "2026-11-16T06:48:22.488Z",
+  "node": "v24.21.0",
+  "pins": {
+    "mermaid": "12.3.0",
+    "vega": "6.4.0",
+    "vega-lite": "6.5.0",
+    "vega-embed": "7.3.0",
+    "esbuild": "0.28.2"
+  },
+  "artifacts": [
+    {
+      "file": "vendor/mermaid.iife.js",
+      "bytes": 5378308,
+      "dynamicImportSites": 0,
+      "workerSites": 1
+    },
+    {
+      "file": "vendor/vega.iife.js",
+      "bytes": 861113,
+      "dynamicImportSites": 0,
+      "workerSites": 0
+    }
+  ],
+  "loadMs": {
+    "mermaid": 135,
+    "vega": 30
+  },
+  "versions": {
+    "mermaid": "12.3.0",
+    "vega": "6.4.0",
+    "vegaLite": "6.5.0",
+    "vegaEmbed": "7.3.0"
+  },
+  "registryIds": [],
+  "parseResults": {
+    "flowchart": {
+      "ok": true,
+      "result": "{\"diagramType\":\"flowchart-v2\",\"config\":{}}"
+    },
+    "sequence": {
+      "ok": true,
+      "result": "{\"diagramType\":\"sequence\",\"config\":{}}"
+    },
+    "class": {
+      "ok": true,
+      "result": "{\"diagramType\":\"classDiagram\",\"config\":{}}"
+    },
+    "er": {
+      "ok": true,
+      "result": "{\"diagramType\":\"er\",\"config\":{}}"
+    },
+    "gantt": {
+      "ok": true,
+      "result": "{\"diagramType\":\"gantt\",\"config\":{}}"
+    },
+    "state": {
+      "ok": true,
+      "result": "{\"diagramType\":\"stateDiagram\",\"config\":{}}"
+    },
+    "pie": {
+      "ok": true,
+      "result": "{\"diagramType\":\"pie\",\"config\":{}}"
+    }
+  },
+  "renderProbe": "render threw (DOM shim lacks layout): Cannot read properties of null (reading 'firstChild')",
+  "consoleEvents": [],
+  "tripwireEvents": [],
+  "allEvents": [],
+  "checks": [
+    {
+      "name": "namespace globalThis.__DSH_INLINE_CHARTS__ exists",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "__DSH_INLINE_CHARTS__.mermaid is an object",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "typeof mermaid.render === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "typeof mermaid.parse === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "typeof mermaid.initialize === \"function\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "typeof mermaid.detectType === \"function\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "typeof mermaid.getRegisteredDiagramsMetadata === \"function\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "typeof vega.parse === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "typeof vega.View === \"function\"",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "typeof vegaLite.compile === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "typeof vegaEmbed === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "typeof vegaEmbed.default === \"function\"",
+      "ok": true,
+      "detail": "function"
+    },
+    {
+      "name": "vegaEmbed.default === vegaEmbed (interop self-reference)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "mermaidVersion === 12.3.0",
+      "ok": true,
+      "detail": "12.3.0"
+    },
+    {
+      "name": "version.vega === 6.4.0",
+      "ok": true,
+      "detail": "6.4.0"
+    },
+    {
+      "name": "version.vegaLite === 6.5.0",
+      "ok": true,
+      "detail": "6.5.0"
+    },
+    {
+      "name": "version.vegaEmbed === 7.3.0",
+      "ok": true,
+      "detail": "7.3.0"
+    },
+    {
+      "name": "vega.version runtime export === 6.4.0",
+      "ok": true,
+      "detail": "vega.version=6.4.0"
+    },
+    {
+      "name": "vegaLite.version runtime export === 6.5.0",
+      "ok": true,
+      "detail": "vegaLite.version=6.5.0"
+    },
+    {
+      "name": "mermaid.parse(flowchart) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"flowchart-v2\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(sequence) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"sequence\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(class) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"classDiagram\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(er) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"er\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(gantt) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"gantt\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(state) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"stateDiagram\",\"config\":{}}"
+    },
+    {
+      "name": "mermaid.parse(pie) resolves offline via inlined chunk",
+      "ok": true,
+      "detail": "parse -> {\"diagramType\":\"pie\",\"config\":{}}"
+    },
+    {
+      "name": "vegaLite.compile(spec) produces a Vega spec",
+      "ok": true,
+      "detail": "1 mark(s)"
+    },
+    {
+      "name": "vega.parse(compiled) succeeds offline",
+      "ok": true,
+      "detail": "object"
+    },
+    {
+      "name": "vega.parse(pure Vega spec) succeeds offline",
+      "ok": true,
+      "detail": "ok"
+    },
+    {
+      "name": "vegaEmbed has no network side effects at module scope",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "zero network/worker/objectURL tripwire hits",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "zero dynamic-import tripwires",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "no `require`/`process` bindings in the vm context (proves they are not needed)",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "vendor/mermaid.iife.js: 0 dynamic import() outside the banner",
+      "ok": true,
+      "detail": "0"
+    },
+    {
+      "name": "vendor/vega.iife.js: 0 dynamic import() outside the banner",
+      "ok": true,
+      "detail": "0"
+    }
+  ],
+  "passed": 35,
+  "failed": 0
+}

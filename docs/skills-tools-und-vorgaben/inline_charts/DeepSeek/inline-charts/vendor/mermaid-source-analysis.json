@@ -1,0 +1,229 @@
+{
+  "generatedAt": "2026-11-16T06:25:23.235Z",
+  "mermaidVersion": "12.3.0",
+  "mermaidExports": {
+    ".": {
+      "types": "./dist/mermaid.d.ts",
+      "import": "./dist/mermaid.core.mjs",
+      "default": "./dist/mermaid.core.mjs"
+    },
+    "./*": "./*"
+  },
+  "entries": {
+    "mermaid.core.mjs": {
+      "file": "node_modules/mermaid/dist/mermaid.core.mjs",
+      "bytes": 55022,
+      "sha256": "fafa28691baf87948a63ec13009437278f25d43ca7d85e74b71f3b53897e1738",
+      "dynamicImports": 37,
+      "literalDynamicImports": 37,
+      "computedDynamicImports": 0,
+      "dynamicImportSamples": [
+        {
+          "offset": 1983,
+          "context": "import(\"./chunks/mermaid.core/c4Diagram-KJ2TOQU5.mjs\"); return { id, diagram: diagram2 }; }, \"loader\"); var plugin = { id, detector, loader }; var c4Det"
+        },
+        {
+          "offset": 2424,
+          "context": "import(\"./chunks/mermaid.core/flowDiagram-MALGAFMO.mjs\"); return { id: id2, diagram: diagram2 }; }, \"loader\"); var plugin2 = { id: id2, detector: detector"
+        },
+        {
+          "offset": 2909,
+          "context": "import(\"./chunks/mermaid.core/diagram-3B7GL73J.mjs\"); return { id: id3, diagram: diagram2 }; }, \"loader\"); var plugin3 = { id: id3, detector: detector3, "
+        },
+        {
+          "offset": 3381,
+          "context": "import(\"./chunks/mermaid.core/swimlanesDiagram-OMPLPG4O.mjs\"); return { id: id4, diagram: diagram2 }; }, \"loader\"); var plugin4 = { id: id4, detector: det"
+        },
+        {
+          "offset": 3843,
+          "context": "import(\"./chunks/mermaid.core/erDiagram-EYBAPDEH.mjs\"); return { id: id5, diagram: diagram2 }; }, \"loader\"); var plugin5 = { id: id5, detector: detector5,"
+        },
+        {
+          "offset": 4312,
+          "context": "import(\"./chunks/mermaid.core/gitGraphDiagram-STJD7YCW.mjs\"); return { id: id6, diagram: diagram2 }; }, \"loader\"); var plugin6 = { id: id6, detector: dete"
+        },
+        {
+          "offset": 4786,
+          "context": "import(\"./chunks/mermaid.core/ganttDiagram-23REXITY.mjs\"); return { id: id7, diagram: diagram2 }; }, \"loader\"); var plugin7 = { id: id7, detector: detecto"
+        },
+        {
+          "offset": 5250,
+          "context": "import(\"./chunks/mermaid.core/infoDiagram-KBXO4MBG.mjs\"); return { id: id8, diagram: diagram2 }; }, \"loader\"); var info = { id: id8, detector: detector8, "
+        },
+        {
+          "offset": 5669,
+          "context": "import(\"./chunks/mermaid.core/pieDiagram-J4AKIIQI.mjs\"); return { id: id9, diagram: diagram2 }; }, \"loader\"); var pie = { id: id9, detector: detector9, "
+        },
+        {
+          "offset": 6125,
+          "context": "import(\"./chunks/mermaid.core/quadrantDiagram-XTYBLID2.mjs\"); return { id: id10, diagram: diagram2 }; }, \"loader\"); var plugin8 = { id: id10, detector: de"
+        },
+        {
+          "offset": 6622,
+          "context": "import(\"./chunks/mermaid.core/xychartDiagram-GGNKY7IX.mjs\"); return { id: id11, diagram: diagram2 }; }, \"loader\"); var plugin9 = { id: id11, detector: det"
+        },
+        {
+          "offset": 7135,
+          "context": "import(\"./chunks/mermaid.core/requirementDiagram-Y7LWUY3S.mjs\"); return { id: id12, diagram: diagram2 }; }, \"loader\"); var plugin10 = { id: id12, detector"
+        }
+      ],
+      "staticSpecifiers": [
+        "./chunks/mermaid.core/chunk-HPSUCWAI.mjs",
+        "./chunks/mermaid.core/chunk-CFHHFPVC.mjs",
+        "./chunks/mermaid.core/chunk-DUW6YSOI.mjs",
+        "./chunks/mermaid.core/chunk-OHR5NZHT.mjs",
+        "./chunks/mermaid.core/chunk-M57EVK23.mjs",
+        "./chunks/mermaid.core/chunk-DQASFODM.mjs",
+        "./chunks/mermaid.core/chunk-LEVMRMFU.mjs",
+        "./chunks/mermaid.core/chunk-AXFCVDMN.mjs",
+        "./chunks/mermaid.core/chunk-X4PVCEUW.mjs",
+        "./chunks/mermaid.core/chunk-STOXU5M4.mjs",
+        "./chunks/mermaid.core/chunk-R3KSYZAL.mjs",
+        "./chunks/mermaid.core/chunk-J5ZVWO5B.mjs",
+        "./chunks/mermaid.core/chunk-6MUBBAK2.mjs",
+        "./chunks/mermaid.core/chunk-BG4553SI.mjs",
+        "./chunks/mermaid.core/chunk-X3CZISLH.mjs",
+        "./chunks/mermaid.core/chunk-Y2CYZVJY.mjs",
+        "ts-dedent",
+        "d3",
+        "stylis",
+        "dompurify",
+        "es-toolkit/compat"
+      ]
+    },
+    "mermaid.esm.mjs": {
+      "file": "node_modules/mermaid/dist/mermaid.esm.mjs",
+      "bytes": 67042,
+      "sha256": "729810febbb66f740dc7cfca0a60b219c1209025d592ac57a9da076d639f43e0",
+      "dynamicImports": 37,
+      "literalDynamicImports": 37,
+      "computedDynamicImports": 0,
+      "dynamicImportSamples": [
+        {
+          "offset": 2077,
+          "context": "import(\"./chunks/mermaid.esm/c4Diagram-R2GKZSVY.mjs\"); return { id, diagram: diagram2 }; }, \"loader\"); var plugin = { id, detector, loader }; var c4Dete"
+        },
+        {
+          "offset": 2517,
+          "context": "import(\"./chunks/mermaid.esm/flowDiagram-AHKBWH2O.mjs\"); return { id: id2, diagram: diagram2 }; }, \"loader\"); var plugin2 = { id: id2, detector: detector2"
+        },
+        {
+          "offset": 3001,
+          "context": "import(\"./chunks/mermaid.esm/diagram-AIXSHS4Z.mjs\"); return { id: id3, diagram: diagram2 }; }, \"loader\"); var plugin3 = { id: id3, detector: detector3, "
+        },
+        {
+          "offset": 3472,
+          "context": "import(\"./chunks/mermaid.esm/swimlanesDiagram-OWUBGFIA.mjs\"); return { id: id4, diagram: diagram2 }; }, \"loader\"); var plugin4 = { id: id4, detector: dete"
+        },
+        {
+          "offset": 3933,
+          "context": "import(\"./chunks/mermaid.esm/erDiagram-UF53PHK4.mjs\"); return { id: id5, diagram: diagram2 }; }, \"loader\"); var plugin5 = { id: id5, detector: detector5, "
+        },
+        {
+          "offset": 4401,
+          "context": "import(\"./chunks/mermaid.esm/gitGraphDiagram-FPID63QN.mjs\"); return { id: id6, diagram: diagram2 }; }, \"loader\"); var plugin6 = { id: id6, detector: detec"
+        },
+        {
+          "offset": 4874,
+          "context": "import(\"./chunks/mermaid.esm/ganttDiagram-S6AIVQGQ.mjs\"); return { id: id7, diagram: diagram2 }; }, \"loader\"); var plugin7 = { id: id7, detector: detector"
+        },
+        {
+          "offset": 5337,
+          "context": "import(\"./chunks/mermaid.esm/infoDiagram-3WZR43KA.mjs\"); return { id: id8, diagram: diagram2 }; }, \"loader\"); var info = { id: id8, detector: detector8, "
+        },
+        {
+          "offset": 5755,
+          "context": "import(\"./chunks/mermaid.esm/pieDiagram-6THGDAF7.mjs\"); return { id: id9, diagram: diagram2 }; }, \"loader\"); var pie = { id: id9, detector: detector9, l"
+        },
+        {
+          "offset": 6210,
+          "context": "import(\"./chunks/mermaid.esm/quadrantDiagram-ISEKWZEO.mjs\"); return { id: id10, diagram: diagram2 }; }, \"loader\"); var plugin8 = { id: id10, detector: det"
+        },
+        {
+          "offset": 6706,
+          "context": "import(\"./chunks/mermaid.esm/xychartDiagram-VNKBLJFS.mjs\"); return { id: id11, diagram: diagram2 }; }, \"loader\"); var plugin9 = { id: id11, detector: dete"
+        },
+        {
+          "offset": 7218,
+          "context": "import(\"./chunks/mermaid.esm/requirementDiagram-B3SC3GNW.mjs\"); return { id: id12, diagram: diagram2 }; }, \"loader\"); var plugin10 = { id: id12, detector:"
+        }
+      ],
+      "staticSpecifiers": [
+        "./chunks/mermaid.esm/chunk-DCGTWG2P.mjs",
+        "./chunks/mermaid.esm/chunk-5KIEVVVU.mjs",
+        "./chunks/mermaid.esm/chunk-BNYFOFJ6.mjs",
+        "./chunks/mermaid.esm/chunk-KUV5H3GH.mjs",
+        "./chunks/mermaid.esm/chunk-DJJ2HIRT.mjs",
+        "./chunks/mermaid.esm/chunk-NBCTWQX4.mjs",
+        "./chunks/mermaid.esm/chunk-YWW7ENDJ.mjs",
+        "./chunks/mermaid.esm/chunk-KCEAOOXO.mjs",
+        "./chunks/mermaid.esm/chunk-46A7OBX7.mjs",
+        "./chunks/mermaid.esm/chunk-MQLPJEA3.mjs",
+        "./chunks/mermaid.esm/chunk-UVJ2HR4M.mjs",
+        "./chunks/mermaid.esm/chunk-7VMYC3L4.mjs",
+        "./chunks/mermaid.esm/chunk-YMNL5UXF.mjs",
+        "./chunks/mermaid.esm/chunk-GKB7ML42.mjs",
+        "./chunks/mermaid.esm/chunk-VSULCTJ3.mjs",
+        "./chunks/mermaid.esm/chunk-OMSUSS74.mjs",
+        "./chunks/mermaid.esm/chunk-2RP5QIEU.mjs",
+        "./chunks/mermaid.esm/chunk-42YUCIBL.mjs",
+        ";\nvar SUPPORTS = "
+      ]
+    },
+    "mermaid.min.js": {
+      "file": "node_modules/mermaid/dist/mermaid.min.js",
+      "bytes": 5537838,
+      "sha256": "336df803d87a38b70a01e736e666c8f7601d2ce42f5e47c8fafe5d721074b9a3",
+      "dynamicImports": 0,
+      "literalDynamicImports": 0,
+      "computedDynamicImports": 0,
+      "dynamicImportSamples": [],
+      "setsGlobal": true,
+      "hasSourceMappingURL": false
+    }
+  },
+  "chunkFileCount": 173,
+  "chunkTotalBytes": 14667241,
+  "chunkLargest": [
+    {
+      "name": "chunks/mermaid.esm/elk-JD43GPKC.mjs",
+      "bytes": 3764686
+    },
+    {
+      "name": "chunks/mermaid.esm/chunk-EGU2BUMN.mjs",
+      "bytes": 1228011
+    },
+    {
+      "name": "chunks/mermaid.esm/chunk-DX7VINTE.mjs",
+      "bytes": 1019295
+    },
+    {
+      "name": "chunks/mermaid.esm/katex-FPMQW4R3.mjs",
+      "bytes": 503038
+    },
+    {
+      "name": "chunks/mermaid.esm/architectureDiagram-3P7FEQTY.mjs",
+      "bytes": 433798
+    },
+    {
+      "name": "chunks/mermaid.esm/usecaseDiagram-UVUTOZN2.mjs",
+      "bytes": 392436
+    },
+    {
+      "name": "chunks/mermaid.esm/chunk-OMSUSS74.mjs",
+      "bytes": 377638
+    },
+    {
+      "name": "chunks/mermaid.esm/swimlanes-2NVYGPNL.mjs",
+      "bytes": 317698
+    },
+    {
+      "name": "chunks/mermaid.core/swimlanes-UMQ2AFYF.mjs",
+      "bytes": 317605
+    },
+    {
+      "name": "chunks/mermaid.core/chunk-BG4553SI.mjs",
+      "bytes": 276712
+    }
+  ]
+}

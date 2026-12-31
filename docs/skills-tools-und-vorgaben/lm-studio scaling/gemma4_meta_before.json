@@ -1,0 +1,328 @@
+[
+ {
+  "key": "general.architecture",
+  "type": "str",
+  "value": "gemma4"
+ },
+ {
+  "key": "general.type",
+  "type": "str",
+  "value": "model"
+ },
+ {
+  "key": "general.sampling.top_k",
+  "type": "i32",
+  "value": 64
+ },
+ {
+  "key": "general.sampling.top_p",
+  "type": "f32",
+  "value": 0.949999988079071
+ },
+ {
+  "key": "general.sampling.temp",
+  "type": "f32",
+  "value": 1.0
+ },
+ {
+  "key": "general.name",
+  "type": "str",
+  "value": "Google_Gemma 4 12B It Qat Q4_0 Unquantized"
+ },
+ {
+  "key": "general.finetune",
+  "type": "str",
+  "value": "it-qat-unquantized"
+ },
+ {
+  "key": "general.basename",
+  "type": "str",
+  "value": "google_gemma-4"
+ },
+ {
+  "key": "general.size_label",
+  "type": "str",
+  "value": "12B"
+ },
+ {
+  "key": "gemma4.block_count",
+  "type": "u32",
+  "value": 48
+ },
+ {
+  "key": "gemma4.context_length",
+  "type": "u32",
+  "value": 262144
+ },
+ {
+  "key": "gemma4.embedding_length",
+  "type": "u32",
+  "value": 3840
+ },
+ {
+  "key": "gemma4.feed_forward_length",
+  "type": "u32",
+  "value": 15360
+ },
+ {
+  "key": "gemma4.attention.head_count",
+  "type": "u32",
+  "value": 16
+ },
+ {
+  "key": "gemma4.attention.head_count_kv",
+  "type": "arr",
+  "value": {
+   "array_len": 48,
+   "head": [
+    8,
+    8,
+    8,
+    8,
+    8,
+    1,
+    8,
+    8
+   ],
+   "unique": [
+    "1",
+    "8"
+   ]
+  }
+ },
+ {
+  "key": "gemma4.rope.freq_base",
+  "type": "f32",
+  "value": 1000000.0
+ },
+ {
+  "key": "gemma4.rope.freq_base_swa",
+  "type": "f32",
+  "value": 10000.0
+ },
+ {
+  "key": "gemma4.attention.layer_norm_rms_epsilon",
+  "type": "f32",
+  "value": 9.999999974752427e-07
+ },
+ {
+  "key": "gemma4.attention.key_length",
+  "type": "u32",
+  "value": 512
+ },
+ {
+  "key": "gemma4.attention.value_length",
+  "type": "u32",
+  "value": 512
+ },
+ {
+  "key": "gemma4.final_logit_softcapping",
+  "type": "f32",
+  "value": 30.0
+ },
+ {
+  "key": "gemma4.attention.sliding_window",
+  "type": "u32",
+  "value": 1024
+ },
+ {
+  "key": "gemma4.attention.shared_kv_layers",
+  "type": "u32",
+  "value": 0
+ },
+ {
+  "key": "gemma4.embedding_length_per_layer_input",
+  "type": "u32",
+  "value": 0
+ },
+ {
+  "key": "gemma4.attention.sliding_window_pattern",
+  "type": "arr",
+  "value": {
+   "array_len": 48,
+   "head": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    false,
+    true,
+    true
+   ],
+   "unique": [
+    "False",
+    "True"
+   ]
+  }
+ },
+ {
+  "key": "gemma4.attention.key_length_swa",
+  "type": "u32",
+  "value": 256
+ },
+ {
+  "key": "gemma4.attention.value_length_swa",
+  "type": "u32",
+  "value": 256
+ },
+ {
+  "key": "gemma4.rope.dimension_count",
+  "type": "u32",
+  "value": 512
+ },
+ {
+  "key": "gemma4.rope.dimension_count_swa",
+  "type": "u32",
+  "value": 256
+ },
+ {
+  "key": "tokenizer.ggml.suppress_tokens",
+  "type": "arr",
+  "value": {
+   "array_len": 2,
+   "head": [
+    258883,
+    258882
+   ],
+   "unique": [
+    "258882",
+    "258883"
+   ]
+  }
+ },
+ {
+  "key": "tokenizer.ggml.model",
+  "type": "str",
+  "value": "gemma4"
+ },
+ {
+  "key": "tokenizer.ggml.tokens",
+  "type": "arr",
+  "value": {
+   "array_len": 262144,
+   "head": [
+    "<pad>",
+    "<eos>",
+    "<bos>",
+    "<unk>",
+    "<mask>",
+    "[multimodal]",
+    "<unused0>",
+    "<unused1>"
+   ],
+   "unique": null
+  }
+ },
+ {
+  "key": "tokenizer.ggml.scores",
+  "type": "arr",
+  "value": {
+   "array_len": 262144,
+   "head": [
+    -1000.0,
+    -1000.0,
+    -1000.0,
+    -1000.0,
+    -1000.0,
+    -1000.0,
+    -1000.0,
+    -1000.0
+   ],
+   "unique": [
+    "-1000.0"
+   ]
+  }
+ },
+ {
+  "key": "tokenizer.ggml.token_type",
+  "type": "arr",
+  "value": {
+   "array_len": 262144,
+   "head": [
+    3,
+    3,
+    3,
+    3,
+    3,
+    1,
+    1,
+    1
+   ],
+   "unique": [
+    "1",
+    "3",
+    "4",
+    "6"
+   ]
+  }
+ },
+ {
+  "key": "tokenizer.ggml.merges",
+  "type": "arr",
+  "value": {
+   "array_len": 514906,
+   "head": [
+    "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n",
+    "▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ ▁",
+    "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \t",
+    "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n\n",
+    "▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ ▁▁",
+    "\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t \t\t",
+    "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n \n",
+    "▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁ ▁"
+   ],
+   "unique": null
+  }
+ },
+ {
+  "key": "tokenizer.ggml.bos_token_id",
+  "type": "u32",
+  "value": 2
+ },
+ {
+  "key": "tokenizer.ggml.eos_token_id",
+  "type": "u32",
+  "value": 1
+ },
+ {
+  "key": "tokenizer.ggml.unknown_token_id",
+  "type": "u32",
+  "value": 3
+ },
+ {
+  "key": "tokenizer.ggml.padding_token_id",
+  "type": "u32",
+  "value": 0
+ },
+ {
+  "key": "tokenizer.ggml.mask_token_id",
+  "type": "u32",
+  "value": 4
+ },
+ {
+  "key": "tokenizer.chat_template",
+  "type": "str",
+  "value": "{#\n  Template: Google Gemma 4 Canonical Chat Template\n  Author: Google Gemma Engineering Team\n  Published: 2026-07-09\n  Context: Fixed tool-calling loops, turn closures, and thinking content-ordering....[gekürzt]"
+ },
+ {
+  "key": "tokenizer.ggml.add_space_prefix",
+  "type": "bool",
+  "value": false
+ },
+ {
+  "key": "tokenizer.ggml.add_bos_token",
+  "type": "bool",
+  "value": true
+ },
+ {
+  "key": "general.quantization_version",
+  "type": "u32",
+  "value": 2
+ },
+ {
+  "key": "general.file_type",
+  "type": "u32",
+  "value": 2
+ }
+]

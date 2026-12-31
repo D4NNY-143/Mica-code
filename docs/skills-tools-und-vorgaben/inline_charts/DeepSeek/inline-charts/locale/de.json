@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Inline-Diagramme",
+    "description": "Zeichnet Mermaid-Diagramme und Vega-/Vega-Lite-Charts als lebende Visualisierung mitten in der Antwort, nicht als Text oder ASCII-Grafik: ein ```mermaid-, ```vega- oder ```vega-lite-Zaun in einer Antwort wird an Ort und Stelle zum interaktiven Chart, mit Tooltips, Klick-/Legendenfilter und Ziehen zum Zoomen, plus SVG-/PNG-Export. Zusätzlich vier Tools (inline_mermaid, inline_vega, serve_mermaid, serve_vega), um eine Quelle vor dem Zeichnen zu validieren oder eine eigenständige Offline-HTML-Datei in den Workspace zu schreiben. Diagramme folgen dem hellen/dunklen UI-Theme. Alles ist gebündelt und offline: kein CDN, kein Server, kein Hintergrundprozess.",
+    "detail": "docs/DETAIL.md"
+  }
+}

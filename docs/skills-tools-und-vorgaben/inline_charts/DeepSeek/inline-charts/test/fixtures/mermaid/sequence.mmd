@@ -1,0 +1,8 @@
+sequenceDiagram
+    participant U as User
+    participant W as Web UI
+    participant H as Harness
+    U->>W: ask a question
+    W->>H: tool call inline_mermaid
+    H-->>W: canonical value
+    W-->>U: rendered card

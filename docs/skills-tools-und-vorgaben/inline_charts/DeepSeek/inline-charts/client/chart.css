@@ -1,0 +1,645 @@
+/* ==========================================================================
+   inline-charts — the shared design system (tokens, card, tooltip, motion).
+
+   WHY THIS FILE EXISTS
+   The two renderers used to draw with library defaults: hairline axes, square
+   bars, a three-pixel tooltip and nodes with hard corners. Technically correct,
+   visually raw. This stylesheet is the ONE place that defines the chart family:
+   soft radii, quiet shadows, one restrained palette, and motion that is felt
+   rather than watched.
+
+   HOW IT IS DELIVERED
+   The file is authored here and spliced into `client/chart-style.js` by
+   `build/build-client.mjs` at its css marker line. The client half injects it as
+   ONE `<style data-inline-charts>` element per page, ref-counted by the cards.
+
+   CONSTRAINTS (enforced by the build)
+     - no external resource reference, no at-rule that pulls a resource in, no
+       absolute URL: the page stays offline;
+     - concrete fallback values everywhere, because the injected element must
+       render correctly even if the host page publishes no design tokens;
+     - the per-theme chart colours arrive as custom properties from
+       `client/chart-theme.js` (`chartThemeCssVariables`), so the CSS and the
+       Mermaid/Vega palettes are the same decision, not two copies.
+
+   LAYERS
+     1. tokens (light + dark)
+     2. the card container
+     3. controls, status line, skeleton
+     4. the styled Vega tooltip (vega-tooltip default styles are turned off)
+     5. entrance motion for Vega marks and Mermaid nodes
+     6. reduced-motion and small-viewport fallbacks
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. Tokens
+   -------------------------------------------------------------------------- */
+
+:root,
+[data-inline-charts-theme='light'],
+#vg-tooltip-element.light-theme,
+#vg-tooltip-element:not(.dark-theme) {
+  --chart-radius: 14px;
+  --chart-radius-md: 10px;
+  --chart-radius-sm: 8px;
+  --chart-radius-pill: 999px;
+  --chart-font: Inter, 'Inter var', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --chart-font-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+  --chart-duration: 460ms;
+  --chart-duration-fast: 200ms;
+  --chart-ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+  --chart-stagger: 26ms;
+  --chart-blur: 14px;
+  --chart-min-height: 200px;
+
+  --chart-surface: var(--dsw-alias-card-fill, var(--dsw-alias-bg-layer-1, rgba(255, 255, 255, 0.94)));
+  --chart-surface-2: rgba(15, 23, 42, 0.045);
+  --chart-surface-3: rgba(15, 23, 42, 0.075);
+  --chart-border: rgba(15, 23, 42, 0.1);
+  --chart-border-soft: rgba(15, 23, 42, 0.06);
+  --chart-ink: #131a24;
+  --chart-ink-dim: #55607a;
+  --chart-ink-faint: #78849a;
+  --chart-grid: rgba(15, 23, 42, 0.07);
+  --chart-accent: #c97a12;
+  --chart-accent-soft: rgba(201, 122, 18, 0.12);
+  --chart-accent-line: rgba(201, 122, 18, 0.4);
+  --chart-error: #bf3a30;
+  --chart-error-soft: rgba(191, 58, 48, 0.08);
+  --chart-error-line: rgba(191, 58, 48, 0.28);
+  --chart-focus: #1f7ae0;
+
+  --chart-shadow: 0 1px 2px rgba(15, 23, 42, 0.05), 0 14px 30px -20px rgba(15, 23, 42, 0.4);
+  --chart-shadow-soft: 0 1px 1px rgba(15, 23, 42, 0.04), 0 8px 20px -16px rgba(15, 23, 42, 0.35);
+  --chart-shadow-tip: 0 16px 34px -12px rgba(15, 23, 42, 0.35);
+  --chart-tip-bg: rgba(255, 255, 255, 0.92);
+  --chart-tip-ink: #131a24;
+  --chart-tip-dim: #55607a;
+  --chart-tip-border: rgba(15, 23, 42, 0.1);
+
+  /* The eight categorical steps, light mode (Okabe-Ito derived). The live
+     values are written per card by `chartThemeCssVariables`. */
+  --chart-c1: #c97a12;
+  --chart-c2: #1f7fb8;
+  --chart-c3: #00896b;
+  --chart-c4: #a85c86;
+  --chart-c5: #c4551b;
+  --chart-c6: #a88600;
+  --chart-c7: #2c4b8f;
+  --chart-c8: #4a5568;
+}
+
+[data-inline-charts-theme='dark'],
+#vg-tooltip-element.dark-theme {
+  --chart-surface: var(--dsw-alias-card-fill, var(--dsw-alias-bg-layer-1, rgba(22, 28, 38, 0.92)));
+  --chart-surface-2: rgba(255, 255, 255, 0.05);
+  --chart-surface-3: rgba(255, 255, 255, 0.085);
+  --chart-border: rgba(255, 255, 255, 0.09);
+  --chart-border-soft: rgba(255, 255, 255, 0.06);
+  --chart-ink: #e9eef6;
+  --chart-ink-dim: #a7b2c4;
+  --chart-ink-faint: #7e8a9e;
+  --chart-grid: rgba(255, 255, 255, 0.08);
+  --chart-accent: #f2a33c;
+  --chart-accent-soft: rgba(242, 163, 60, 0.16);
+  --chart-accent-line: rgba(242, 163, 60, 0.45);
+  --chart-error: #f4736c;
+  --chart-error-soft: rgba(244, 115, 108, 0.12);
+  --chart-error-line: rgba(244, 115, 108, 0.32);
+  --chart-focus: #6fa8f5;
+
+  --chart-shadow: 0 1px 1px rgba(0, 0, 0, 0.32), 0 18px 40px -24px rgba(0, 0, 0, 0.8);
+  --chart-shadow-soft: 0 1px 1px rgba(0, 0, 0, 0.28), 0 12px 28px -20px rgba(0, 0, 0, 0.7);
+  --chart-shadow-tip: 0 18px 38px -14px rgba(0, 0, 0, 0.7);
+  --chart-tip-bg: rgba(26, 33, 45, 0.94);
+  --chart-tip-ink: #e9eef6;
+  --chart-tip-dim: #a7b2c4;
+  --chart-tip-border: rgba(255, 255, 255, 0.1);
+
+  --chart-c1: #f2a33c;
+  --chart-c2: #5aa9e6;
+  --chart-c3: #3fbf9b;
+  --chart-c4: #d98bb4;
+  --chart-c5: #e8773f;
+  --chart-c6: #d9be4a;
+  --chart-c7: #8aa8ef;
+  --chart-c8: #a7b2c4;
+}
+
+/* A page without an explicit card theme still follows the OS. The card itself
+   always carries `data-inline-charts-theme`, measured from its own surface. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-inline-charts-theme='light']) {
+    --chart-surface: var(--dsw-alias-card-fill, var(--dsw-alias-bg-layer-1, rgba(22, 28, 38, 0.92)));
+    --chart-surface-2: rgba(255, 255, 255, 0.05);
+    --chart-surface-3: rgba(255, 255, 255, 0.085);
+    --chart-border: rgba(255, 255, 255, 0.09);
+    --chart-ink: #e9eef6;
+    --chart-ink-dim: #a7b2c4;
+    --chart-ink-faint: #7e8a9e;
+    --chart-grid: rgba(255, 255, 255, 0.08);
+    --chart-shadow-soft: 0 1px 1px rgba(0, 0, 0, 0.28), 0 12px 28px -20px rgba(0, 0, 0, 0.7);
+    --chart-tip-bg: rgba(26, 33, 45, 0.94);
+    --chart-tip-ink: #e9eef6;
+    --chart-tip-dim: #a7b2c4;
+    --chart-tip-border: rgba(255, 255, 255, 0.1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. The card
+   -------------------------------------------------------------------------- */
+
+[data-inline-charts-card] {
+  position: relative;
+  margin: 8px 0;
+  padding: 12px 14px 14px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius);
+  background: var(--chart-surface);
+  color: var(--chart-ink);
+  box-shadow: var(--chart-shadow-soft);
+  font-family: var(--chart-font);
+  font-size: 13px;
+  line-height: 1.5;
+  overflow: hidden;
+  transition: box-shadow var(--chart-duration-fast) var(--chart-ease),
+    border-color var(--chart-duration-fast) var(--chart-ease);
+  animation: ic-card-in var(--chart-duration) var(--chart-ease) both;
+}
+
+[data-inline-charts-card]:hover {
+  box-shadow: var(--chart-shadow);
+}
+
+[data-inline-charts-card] .ic-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  margin-bottom: 10px;
+}
+
+[data-inline-charts-card] .ic-badge {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border: 1px solid var(--chart-accent-line);
+  border-radius: var(--chart-radius-pill);
+  background: var(--chart-accent-soft);
+  color: var(--chart-accent);
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+}
+
+[data-inline-charts-card][data-inline-charts-tone='error'] .ic-badge {
+  border-color: var(--chart-error-line);
+  background: var(--chart-error-soft);
+  color: var(--chart-error);
+}
+
+[data-inline-charts-card] .ic-title {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  font-weight: 600;
+  font-size: 13.5px;
+  letter-spacing: -0.005em;
+  color: var(--chart-ink);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-inline-charts-card][data-inline-charts-tone='error'] .ic-title {
+  color: var(--chart-error);
+}
+
+[data-inline-charts-card] .ic-detail {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  color: var(--chart-ink-faint);
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+[data-inline-charts-card] .ic-spacer {
+  flex: 1 1 auto;
+}
+
+[data-inline-charts-card] .ic-actions {
+  display: flex;
+  flex: 0 0 auto;
+  gap: 6px;
+}
+
+[data-inline-charts-card] .ic-btn {
+  padding: 3px 9px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-sm);
+  background: transparent;
+  color: var(--chart-ink);
+  font: inherit;
+  font-size: 12px;
+  line-height: 1.6;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background var(--chart-duration-fast) var(--chart-ease),
+    border-color var(--chart-duration-fast) var(--chart-ease),
+    transform var(--chart-duration-fast) var(--chart-ease);
+}
+
+[data-inline-charts-card] .ic-btn:hover:not(:disabled) {
+  border-color: var(--chart-accent-line);
+  background: var(--chart-surface-2);
+  color: var(--chart-accent);
+}
+
+[data-inline-charts-card] .ic-btn:active:not(:disabled) {
+  transform: translateY(1px);
+}
+
+[data-inline-charts-card] .ic-btn:focus-visible {
+  outline: 2px solid var(--chart-focus);
+  outline-offset: 2px;
+}
+
+[data-inline-charts-card] .ic-btn:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+/* --------------------------------------------------------------------------
+   3. Body, status line, skeleton
+   -------------------------------------------------------------------------- */
+
+[data-inline-charts-card] .ic-body {
+  position: relative;
+  border-radius: var(--chart-radius-md);
+  overflow-x: auto;
+  overflow-y: hidden;
+  /* Isolate the chart's own DOM from the card layout: vega-embed and Mermaid
+     both measure and resize their root while rendering. */
+  contain: layout paint;
+}
+
+[data-inline-charts-card] .ic-body--pending {
+  min-height: var(--chart-min-height);
+}
+
+[data-inline-charts-card] .ic-body::-webkit-scrollbar {
+  height: 8px;
+  width: 8px;
+}
+
+[data-inline-charts-card] .ic-body::-webkit-scrollbar-thumb {
+  background: var(--dsh-scrollbar-thumb, var(--chart-surface-3));
+  border-radius: var(--chart-radius-sm);
+}
+
+[data-inline-charts-card] .ic-body::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+[data-inline-charts-card] .ic-body svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+[data-inline-charts-card] .ic-status {
+  color: var(--chart-ink-dim);
+  font-size: 12.5px;
+}
+
+[data-inline-charts-card] .ic-status--error {
+  color: var(--chart-error);
+}
+
+/* A chart-shaped placeholder instead of an empty box: the card keeps its height
+   while the engine loads, so the answer text never jumps. */
+[data-inline-charts-card] .ic-skeleton {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 22px 14px 18px;
+  border-radius: var(--chart-radius-md);
+  pointer-events: none;
+}
+
+[data-inline-charts-card] .ic-skeleton i {
+  flex: 1 1 0;
+  border-radius: var(--chart-radius-sm) var(--chart-radius-sm) 3px 3px;
+  background: var(--chart-surface-2);
+  animation: ic-skeleton-pulse 1.8s var(--chart-ease) infinite;
+}
+
+[data-inline-charts-card] .ic-skeleton i:nth-child(1) { height: 34%; animation-delay: 0ms; }
+[data-inline-charts-card] .ic-skeleton i:nth-child(2) { height: 62%; animation-delay: 90ms; }
+[data-inline-charts-card] .ic-skeleton i:nth-child(3) { height: 44%; animation-delay: 180ms; }
+[data-inline-charts-card] .ic-skeleton i:nth-child(4) { height: 82%; animation-delay: 270ms; }
+[data-inline-charts-card] .ic-skeleton i:nth-child(5) { height: 56%; animation-delay: 360ms; }
+
+/* ---- friendly error card ---- */
+
+[data-inline-charts-card] .ic-error {
+  margin-top: 2px;
+  padding: 10px 12px;
+  border: 1px solid var(--chart-error-line);
+  border-radius: var(--chart-radius-md);
+  background: var(--chart-error-soft);
+}
+
+[data-inline-charts-card] .ic-error__head {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--chart-error);
+  font-weight: 600;
+}
+
+[data-inline-charts-card] .ic-error__head::before {
+  content: '';
+  flex: 0 0 auto;
+  width: 7px;
+  height: 7px;
+  border-radius: var(--chart-radius-pill);
+  background: currentColor;
+}
+
+[data-inline-charts-card] .ic-error__message {
+  margin-top: 5px;
+  color: var(--chart-ink-dim);
+  font-size: 12.5px;
+}
+
+[data-inline-charts-card] .ic-error summary {
+  margin-top: 8px;
+  color: var(--chart-ink-dim);
+  font-size: 12px;
+  cursor: pointer;
+}
+
+[data-inline-charts-card] .ic-error summary:focus-visible {
+  outline: 2px solid var(--chart-focus);
+  outline-offset: 2px;
+}
+
+[data-inline-charts-card] .ic-error pre,
+[data-inline-charts-card] pre {
+  margin: 8px 0 0;
+  padding: 9px 10px;
+  border-radius: var(--chart-radius-sm);
+  background: var(--chart-surface-2);
+  color: var(--chart-ink);
+  font-family: var(--chart-font-mono);
+  font-size: 12px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow: auto;
+  max-height: 320px;
+}
+
+/* vega-embed's own menu, brought into the same family. */
+[data-inline-charts-card] .vega-actions {
+  padding: 4px;
+  border: 1px solid var(--chart-border);
+  border-radius: var(--chart-radius-md);
+  background: var(--chart-tip-bg);
+  box-shadow: var(--chart-shadow-tip);
+  backdrop-filter: blur(var(--chart-blur)) saturate(1.2);
+  font-family: var(--chart-font);
+  font-size: 12px;
+}
+
+[data-inline-charts-card] .vega-actions a {
+  display: block;
+  padding: 5px 12px;
+  border-radius: var(--chart-radius-sm);
+  color: var(--chart-ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+[data-inline-charts-card] .vega-actions a:hover {
+  background: var(--chart-surface-2);
+  color: var(--chart-accent);
+}
+
+/* --------------------------------------------------------------------------
+   4. The Vega tooltip
+   vega-embed runs with `disableDefaultStyle: true`, so everything the tooltip
+   needs is here: position, visibility, theme and the entrance it fades in with.
+   -------------------------------------------------------------------------- */
+
+#vg-tooltip-element {
+  position: fixed;
+  z-index: 1000;
+  visibility: hidden;
+  max-width: 320px;
+  padding: 8px 11px;
+  border: 1px solid var(--chart-tip-border);
+  border-radius: var(--chart-radius-md);
+  background: var(--chart-tip-bg);
+  color: var(--chart-tip-ink);
+  box-shadow: var(--chart-shadow-tip);
+  backdrop-filter: blur(var(--chart-blur)) saturate(1.25);
+  font-family: var(--chart-font);
+  font-size: 12px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+  white-space: pre-line;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateY(3px);
+  transition: opacity var(--chart-duration-fast) var(--chart-ease),
+    transform var(--chart-duration-fast) var(--chart-ease);
+}
+
+#vg-tooltip-element.visible {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+}
+
+#vg-tooltip-element h2 {
+  margin: 0 0 6px;
+  color: var(--chart-tip-ink);
+  font-size: 12.5px;
+  font-weight: 600;
+}
+
+#vg-tooltip-element table {
+  border-spacing: 0;
+}
+
+#vg-tooltip-element td {
+  padding: 1px 0;
+  vertical-align: top;
+}
+
+#vg-tooltip-element td.key {
+  max-width: 180px;
+  padding-right: 8px;
+  color: var(--chart-tip-dim);
+  text-align: right;
+}
+
+#vg-tooltip-element td.value {
+  max-width: 300px;
+  color: var(--chart-tip-ink);
+  font-weight: 600;
+  text-align: left;
+}
+
+/* --------------------------------------------------------------------------
+   5. Entrance motion
+   Only `opacity` and `transform` are animated, and only on the first paint of
+   a chart. `--ic-delay` carries the per-mark stagger set by `chart-motion.js`.
+   -------------------------------------------------------------------------- */
+
+@keyframes ic-card-in {
+  from { opacity: 0; transform: translateY(5px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes ic-grow-y {
+  from { transform: scaleY(0.001); }
+  to { transform: scaleY(1); }
+}
+
+@keyframes ic-grow-x {
+  from { transform: scaleX(0.001); }
+  to { transform: scaleX(1); }
+}
+
+@keyframes ic-fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ic-node-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes ic-skeleton-pulse {
+  0%, 100% { opacity: 0.55; }
+  50% { opacity: 1; }
+}
+
+/* Bars grow out of their baseline. Per element, `chart-motion.js` records the
+   growth axis it measured from the mark's own box. */
+[data-inline-charts-motion='live'] g[class*='mark-rect'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-bar'] > path {
+  transform-box: fill-box;
+  transform-origin: bottom center;
+  animation: ic-grow-y var(--chart-duration) var(--chart-ease) both;
+  animation-delay: var(--ic-delay, 0ms);
+}
+
+[data-inline-charts-motion='live'] g[class*='mark-rect'] > path[data-ic-grow='x'],
+[data-inline-charts-motion='live'] g[class*='mark-bar'] > path[data-ic-grow='x'] {
+  transform-origin: left center;
+  animation-name: ic-grow-x;
+}
+
+/* Marks Vega positions with a transform attribute may only fade: a CSS
+   transform would replace the translate that places them. */
+[data-inline-charts-motion='live'] g[class*='mark-line'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-area'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-symbol'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-arc'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-trail'] > path {
+  animation: ic-fade var(--chart-duration) var(--chart-ease) both;
+  animation-delay: var(--ic-delay, 0ms);
+}
+
+/* The line itself draws: `chart-motion.js` measures the path and animates the
+   dash offset, then hands the attribute back to Vega. */
+[data-inline-charts-motion='live'] g[class*='mark-line'] > path[data-ic-draw] {
+  transition: stroke-dashoffset var(--chart-duration) var(--chart-ease);
+}
+
+[data-inline-charts-animating] g[class*='mark-'] > path {
+  will-change: transform, opacity;
+}
+
+/* Marks respond to the pointer: the hovered one keeps full weight, its
+   siblings fade back so the reader's focus is unambiguous. */
+[data-inline-charts-motion='live'] g[class*='mark-rect'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-bar'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-arc'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-symbol'] > path,
+[data-inline-charts-motion='live'] g[class*='mark-area'] > path {
+  transition: opacity var(--chart-duration-fast) var(--chart-ease);
+}
+
+[data-inline-charts-motion='live']:has(g[class*='mark-rect']:hover) g[class*='mark-rect'] > path,
+[data-inline-charts-motion='live']:has(g[class*='mark-arc']:hover) g[class*='mark-arc'] > path,
+[data-inline-charts-motion='live']:has(g[class*='mark-symbol']:hover) g[class*='mark-symbol'] > path,
+[data-inline-charts-motion='live']:has(g[class*='mark-area']:hover) g[class*='mark-area'] > path {
+  opacity: 0.38;
+}
+
+[data-inline-charts-motion='live'] g[class*='mark-rect'] > path:hover,
+[data-inline-charts-motion='live'] g[class*='mark-bar'] > path:hover,
+[data-inline-charts-motion='live'] g[class*='mark-arc'] > path:hover,
+[data-inline-charts-motion='live'] g[class*='mark-symbol'] > path:hover,
+[data-inline-charts-motion='live'] g[class*='mark-area'] > path:hover {
+  opacity: 1;
+}
+
+/* Mermaid nodes arrive one after the other. The diagram keeps its own edge
+   animation (`animate` in the init options); this is only the entrance. */
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node {
+  animation: ic-node-in var(--chart-duration) var(--chart-ease) both;
+}
+
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(1) { animation-delay: 0ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(2) { animation-delay: 30ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(3) { animation-delay: 60ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(4) { animation-delay: 90ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(5) { animation-delay: 120ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(6) { animation-delay: 150ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(7) { animation-delay: 180ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(8) { animation-delay: 210ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(9) { animation-delay: 240ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(10) { animation-delay: 270ms; }
+[data-inline-charts-card='mermaid'] .ic-body g.nodes > g.node:nth-child(n + 11) { animation-delay: 300ms; }
+
+/* --------------------------------------------------------------------------
+   6. Reduced motion
+   The animation layer is decoration; the chart is already complete without it.
+   -------------------------------------------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+  [data-inline-charts-card],
+  [data-inline-charts-card] *,
+  #vg-tooltip-element {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  #vg-tooltip-element {
+    transform: none;
+    opacity: 1;
+  }
+}
+
+@media (max-width: 520px) {
+  [data-inline-charts-card] {
+    padding: 10px 10px 12px;
+    border-radius: var(--chart-radius-md);
+  }
+
+  [data-inline-charts-card] .ic-detail {
+    display: none;
+  }
+}

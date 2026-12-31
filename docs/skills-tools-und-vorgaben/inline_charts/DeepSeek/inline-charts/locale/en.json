@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Inline charts",
+    "description": "Renders Mermaid diagrams and Vega/Vega-Lite charts as live visuals inside the answer, not as text or ASCII art: a ```mermaid, ```vega or ```vega-lite fenced block in a reply becomes an interactive chart in place, with tooltips, click/legend filtering and drag-to-zoom, plus SVG/PNG export. Also exposes four tools (inline_mermaid, inline_vega, serve_mermaid, serve_vega) to validate a source before drawing it, or to write a self-contained offline HTML file into the workspace. Charts follow the light/dark UI theme. Everything is bundled and offline: no CDN, no server, no background process.",
+    "detail": "docs/DETAIL.md"
+  }
+}

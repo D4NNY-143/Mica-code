@@ -1,0 +1,14 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "plugins": [
+    {
+      "package": "./plugins/opencode-inline-charts",
+      "options": {
+        "exportDir": ".opencode/charts",
+        "baseNameLength": 8,
+        "defaultDownload": true,
+        "mermaidTheme": "auto"
+      }
+    }
+  ]
+}

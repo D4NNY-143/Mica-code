@@ -1,0 +1,5 @@
+flowchart TD
+    A[Client] --> B{Token valid?}
+    B -->|yes| C[Load session]
+    B -->|no| D[Return 401]
+    C --> E[Stream response]

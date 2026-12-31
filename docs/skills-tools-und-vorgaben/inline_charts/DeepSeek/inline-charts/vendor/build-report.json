@@ -1,0 +1,454 @@
+{
+  "generatedAt": "2026-11-16T06:29:22.778Z",
+  "node": "v24.21.0",
+  "nodeBinary": "C:\\Users\\D4NNY_143\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+  "esbuild": "0.28.2",
+  "minify": true,
+  "mermaidStrategyRequested": "auto",
+  "mermaidStrategyUsed": "esm-core-iife",
+  "strategyAttempts": [
+    {
+      "strategy": "esm-core-iife",
+      "dynamicImports": 0,
+      "bytes": 5378308
+    }
+  ],
+  "mermaidUmdSource": null,
+  "peerChecks": {
+    "vega": {
+      "fromVegaEmbed": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
+      "fromRoot": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
+      "sameInstance": true
+    },
+    "vega-lite": {
+      "fromVegaEmbed": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
+      "fromRoot": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
+      "sameInstance": true
+    }
+  },
+  "resolvedInstalls": {
+    "mermaid": {
+      "version": "12.3.0",
+      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\mermaid@12.3.0\\node_modules\\mermaid"
+    },
+    "vega": {
+      "version": "6.4.0",
+      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega"
+    },
+    "vega-lite": {
+      "version": "6.5.0",
+      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite"
+    },
+    "vega-embed": {
+      "version": "7.3.0",
+      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-embed@7.3.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0\\node_modules\\vega-embed"
+    },
+    "esbuild": {
+      "version": "0.28.2",
+      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\esbuild@0.28.2\\node_modules\\esbuild"
+    }
+  },
+  "analysis": {
+    "mermaid": {
+      "file": "vendor/mermaid.iife.js",
+      "bytes": 5378308,
+      "sha256": "22e3743db2933c4ad25d6414c856f7c3714c4140e6ad21fccd418e9406de85f1",
+      "bytesPretty": "5.13 MiB (5378308 bytes)",
+      "lines": 4356,
+      "dynamicImports": 0,
+      "literalDynamicImports": 0,
+      "computedDynamicImports": 0,
+      "dynamicImportSites": [],
+      "importMetaSites": [],
+      "newWorker": 1,
+      "importScripts": 0,
+      "createObjectURL": 0,
+      "revokeObjectURL": 0,
+      "navigatorRefs": [
+        {
+          "offset": 3988363,
+          "sample": "navigator.userAgent.indexOf(\"Windows\")>=0);let u=/^\\w[\\w\\d+.-]*$/,h=/^\\//,d=/^\\/\\//;function g(Q,q){if(!Q.scheme&&q)thro"
+        }
+      ],
+      "navigatorRefCount": 1,
+      "documentCurrentScript": 0,
+      "fetchSites": [
+        {
+          "offset": 366297,
+          "sample": "}fetch(){return this.nextToken==null&&(this.nextToken=this.gullet.expandNextToken()),this.nextToken}switchMode(r){this.m"
+        },
+        {
+          "offset": 653299,
+          "sample": " fetch(t,r).then(S8n)}function wur(t){return function(r,i,a){return arguments.length===2&&typeof i==\"function\"&&(a=i,i=v"
+        }
+      ],
+      "fetchCount": 2,
+      "xhrCount": 0,
+      "requireSites": [],
+      "requireCount": 0,
+      "workerUrlAssignments": [],
+      "workerFactoryAssignments": [],
+      "elkGuardNoWorkerOptions": true,
+      "elkGuardFakeWorker": true,
+      "httpUrlSites": [
+        {
+          "offset": 78577,
+          "sample": "http://www.w3.org/1998/Math/MathML\",gn=\"http://www.w3.org/2000/svg\",ri=\"http://www.w3.org/1999/xhtml\",En=ri,si=!1,xn=nul"
+        },
+        {
+          "offset": 78617,
+          "sample": "http://www.w3.org/2000/svg\",ri=\"http://www.w3.org/1999/xhtml\",En=ri,si=!1,xn=null,fi=zu({},[Vn,gn,ri],BVe),Ua=dg(zu({},["
+        },
+        {
+          "offset": 78649,
+          "sample": "http://www.w3.org/1999/xhtml\",En=ri,si=!1,xn=null,fi=zu({},[Vn,gn,ri],BVe),Ua=dg(zu({},[\"mi\",\"mo\",\"mn\",\"ms\",\"mtext\"])),Y"
+        },
+        {
+          "offset": 85562,
+          "sample": "http://www.w3.org/1999/xhtml\"><head></head><body>'+Rt+\"</body></html>\");let xi=Q?re(Rt):Rt;if(En===ri)try{Sr=new y().par"
+        },
+        {
+          "offset": 108462,
+          "sample": "http://www.w3.org/1998/Math/MathML\"),a&&y.setAttribute(\"display\",\"block\");var v=o?\"katex\":\"katex-mathml\";return Ai([v],["
+        },
+        {
+          "offset": 150042,
+          "sample": "http://www.w3.org/2000/svg\",i=document.createElementNS(r,\"svg\");for(var a of Object.keys(this.attributes))i.setAttribute"
+        },
+        {
+          "offset": 150304,
+          "sample": "http://www.w3.org/2000/svg\"';for(var i of Object.keys(this.attributes))r+=\" \"+i+'=\"'+oy(this.attributes[i])+'\"';r+=\">\";f"
+        },
+        {
+          "offset": 150634,
+          "sample": "http://www.w3.org/2000/svg\",i=document.createElementNS(r,\"path\");return this.alternate?i.setAttribute(\"d\",this.alternate"
+        },
+        {
+          "offset": 150996,
+          "sample": "http://www.w3.org/2000/svg\",i=document.createElementNS(r,\"line\");for(var a of Object.keys(this.attributes))i.setAttribut"
+        },
+        {
+          "offset": 244643,
+          "sample": "http://www.w3.org/1998/Math/MathML\",this.type);for(var i of Object.entries(this.attributes)){var a=i[0],o=i[1];r.setAttr"
+        },
+        {
+          "offset": 246267,
+          "sample": "http://www.w3.org/1998/Math/MathML\",\"mspace\");return r.setAttribute(\"width\",qi(this.width)),r}toMarkup(){return this.cha"
+        },
+        {
+          "offset": 588159,
+          "sample": "http://www.w3.org/1999/xlink\"';for(let a in r)i+=\" \"+a+'=\"'+r[a]+'\"';return'<svg xmlns=\"http://www.w3.org/2000/svg\"'+i+\""
+        }
+      ],
+      "httpUrlCount": 117,
+      "attributeUrlRefs": 16,
+      "attributeUrlSites": [
+        {
+          "offset": 148090,
+          "sample": "src=void 0,this.alt=void 0,this.classes=void 0,this.height=void 0,this.depth=void 0,this.maxFontSize=void 0,this.style=v"
+        },
+        {
+          "offset": 148232,
+          "sample": "src=r,this.classes=[\"mord\"],this.height=0,this.depth=0,this.maxFontSize=0,this.style=a}hasClass(r){return this.classes.i"
+        },
+        {
+          "offset": 148417,
+          "sample": "src=this.src,r.alt=this.alt,r.className=\"mord\",Object.assign(r.style,this.style),r}toMarkup(){var r='<img src=\"'+oy(this"
+        },
+        {
+          "offset": 148523,
+          "sample": "src=\"'+oy(this.src)+'\"'+(' alt=\"'+oy(this.alt)+'\"'),i=SWe(this.style);return i&&(r+=' style=\"'+oy(i)+'\"'),r+=\"'/>\",r}},F"
+        },
+        {
+          "offset": 785001,
+          "sample": "src=h.text):i.push(o);continue}if(o=this.tokenizer.fences(r)){r=r.substring(o.raw.length),i.push(o);continue}if(o=this.t"
+        },
+        {
+          "offset": 785693,
+          "sample": "src=h.text):this.tokens.links[o.tag]||(this.tokens.links[o.tag]={href:o.href,title:o.title},i.push(o));continue}if(o=thi"
+        },
+        {
+          "offset": 786390,
+          "sample": "src=h.text):i.push(o),a=u.length!==r.length,r=r.substring(o.raw.length);continue}if(o=this.tokenizer.text(r)){r=r.substr"
+        },
+        {
+          "offset": 786669,
+          "sample": "src=h.text):i.push(o);continue}if(r){let h=\"Infinite loop on byte: \"+r.charCodeAt(0);if(this.options.silent){console.err"
+        },
+        {
+          "offset": 791582,
+          "sample": "href=\"'+t+'\"';return r&&(u+=' title=\"'+fE(r)+'\"'),u+=\">\"+a+\"</a>\",u}image({href:t,title:r,text:i,tokens:a}){a&&(i=this.p"
+        },
+        {
+          "offset": 791803,
+          "sample": "src=\"${t}\" alt=\"${i}\"`;return r&&(u+=` title=\"${fE(r)}\"`),u+=\">\",u}text(t){return\"tokens\"in t&&t.tokens?this.parser.pars"
+        },
+        {
+          "offset": 886659,
+          "sample": "src=r?.img??\"\",await a.decode();let o=Number(a.naturalWidth.toString().replace(\"px\",\"\")),u=Number(a.naturalHeight.toStri"
+        },
+        {
+          "offset": 2768654,
+          "sample": "src===o);if(h.length===0)continue;let d=!1,g=0;for(let A of h){let _=i(A.dst);_==null||_===u?d=!0:g++}if(g===0||d)contin"
+        }
+      ],
+      "externalUrlAttributeRefs": [],
+      "newImageSites": [],
+      "scriptTagRefs": 0,
+      "setsNamespaceGlobal": true,
+      "bareProcessRefs": [
+        {
+          "offset": 3988304,
+          "sample": "=process.platform===\"win32\":typeof navigator==\"object\"&&(o=navigator.userAgent.indexOf(\"Windows\")>=0);let u=/^\\w[\\w\\d+.-"
+        }
+      ],
+      "bareProcessRefCount": 1,
+      "minified": true
+    },
+    "vega": {
+      "file": "vendor/vega.iife.js",
+      "bytes": 861113,
+      "sha256": "bfbce057e9848cee019f7a9da750ed9087df987816452746fb48007ef9ff0b82",
+      "bytesPretty": "0.82 MiB (861113 bytes)",
+      "lines": 228,
+      "dynamicImports": 0,
+      "literalDynamicImports": 0,
+      "computedDynamicImports": 0,
+      "dynamicImportSites": [],
+      "importMetaSites": [],
+      "newWorker": 0,
+      "importScripts": 0,
+      "createObjectURL": 1,
+      "revokeObjectURL": 0,
+      "navigatorRefs": [],
+      "navigatorRefCount": 0,
+      "documentCurrentScript": 0,
+      "fetchSites": [
+        {
+          "offset": 55600,
+          "sample": " fetch(e,n);return i.ok?ie(i[r])?i[r]():i.text():T(i.status+\"\"+i.statusText)}var VB=e=>e!=null&&e===e,XB=e=>e===\"true\"||"
+        }
+      ],
+      "fetchCount": 1,
+      "xhrCount": 0,
+      "requireSites": [],
+      "requireCount": 0,
+      "workerUrlAssignments": [],
+      "workerFactoryAssignments": [],
+      "elkGuardNoWorkerOptions": false,
+      "elkGuardFakeWorker": false,
+      "httpUrlSites": [
+        {
+          "offset": 164792,
+          "sample": "http://www.w3.org/2000/svg\",\"g\")),kg.setAttribute(\"transform\",e),!(e=kg.transform.baseVal.consolidate()))?lv:(e=e.matrix"
+        },
+        {
+          "offset": 234308,
+          "sample": "http://www.w3.org/2000/svg\",\"xmlns:xlink\":\"http://www.w3.org/1999/xlink\",version:\"1.1\"};function w2(e,t){var n=e.image;r"
+        },
+        {
+          "offset": 234351,
+          "sample": "http://www.w3.org/1999/xlink\",version:\"1.1\"};function w2(e,t){var n=e.image;return(!n||e.url&&e.url!==n.url)&&(n={comple"
+        },
+        {
+          "offset": 255726,
+          "sample": "http://www.w3.org/2000/xmlns/\",Mt=Kc.xmlns,Zc=class extends Us{constructor(t){super(t),this._dirtyID=0,this._dirty=[],th"
+        },
+        {
+          "offset": 563929,
+          "sample": "https://github.com/vega/vega-lite/issues/2415).\";function tse(e){return`Unrecognized parse \"${e}\".`}function UT(e,t,n){r"
+        },
+        {
+          "offset": 801495,
+          "sample": "https://vega.github.io/schema/vega/v6.json\",...e.description?{description:e.description}:{},...h,...u?{title:u}:{},...l?"
+        },
+        {
+          "offset": 859883,
+          "sample": "https://vega.github.io/editor/\",k=a===!0||a.editor!==!1;if(k&&!pme(E))u.warn(`Ignoring the editor action since editorUrl"
+        },
+        {
+          "offset": 860888,
+          "sample": "https://github.com/Starcounter-Jack/JSON-Patch * (c) 2017-2022 Joachim Wester * MIT licensed *) (*! * http"
+        },
+        {
+          "offset": 861004,
+          "sample": "https://github.com/Starcounter-Jack/JSON-Patch * (c) 2017-2021 Joachim Wester * MIT license *) */ "
+        }
+      ],
+      "httpUrlCount": 9,
+      "attributeUrlRefs": 10,
+      "attributeUrlSites": [
+        {
+          "offset": 55251,
+          "sample": "href=e,t.target&&(r.target=t.target+\"\"),t.rel&&(r.rel=t.rel+\"\"),t.context===\"image\"&&t.crossOrigin&&(r.crossOrigin=t.cro"
+        },
+        {
+          "offset": 224710,
+          "sample": "src=a,o}).catch(i=>(jc(n),{complete:!1,width:0,height:0,src:i&&i.url||\"\"}))}ready(){let t=this;return new Promise(n=>{fu"
+        },
+        {
+          "offset": 263993,
+          "sample": "href=null,(this._hrefs||(this._hrefs={}))[n]=i})}return null}attr(t,n,r,i){let a={},o=(s,u,l,f)=>{a[f||s]=u};return Arra"
+        },
+        {
+          "offset": 818363,
+          "sample": "src=\"${new URL(t(o),r||location.href).href}\">`);let u=Object.keys(s);if(u.length>0){i+=\"<table>\";for(let l of u){let f=s"
+        },
+        {
+          "offset": 834843,
+          "sample": "src=[],l=t.safeSrc=[],f=t.t={},c=0,d=\"[a-zA-Z0-9-]\",h=[[\"\\\\s\",1],[\"\\\\d\",i],[d,r]],p=m=>{for(let[y,b]of h)m=m.split(`${y}"
+        },
+        {
+          "offset": 859228,
+          "sample": "href=\"#\",M.target=\"_blank\",M.download=`${l}.${_}`,M.addEventListener(\"mousedown\",async function(O){O.preventDefault();le"
+        },
+        {
+          "offset": 859381,
+          "sample": "href=$}),S.append(M)}}if(a===!0||a.source!==!1){let _=document.createElement(\"a\");_.text=o.SOURCE_ACTION,_.href=\"#\",_.ad"
+        },
+        {
+          "offset": 859488,
+          "sample": "href=\"#\",_.addEventListener(\"click\",function(C){cL(Hh(t),n.sourceHeader??\"\",n.sourceFooter??\"\",c),C.preventDefault()}),S"
+        },
+        {
+          "offset": 859727,
+          "sample": "href=\"#\",_.addEventListener(\"click\",function(C){cL(Hh(d),n.sourceHeader??\"\",n.sourceFooter??\"\",\"vega\"),C.preventDefault("
+        },
+        {
+          "offset": 860110,
+          "sample": "href=\"#\",_.addEventListener(\"click\",function(C){dme(window,E,{config:i,mode:p?\"vega\":c,renderer:s,spec:Hh(p?d:t)}),C.pre"
+        }
+      ],
+      "externalUrlAttributeRefs": [],
+      "newImageSites": [],
+      "scriptTagRefs": 0,
+      "setsNamespaceGlobal": true,
+      "bareProcessRefs": [
+        {
+          "offset": 834532,
+          "sample": "&process.env&&process.env.NODE_DEBUG&&/\\bsemver\\b/i.test(process.env.NODE_DEBUG)?(...t)=>console.error(\"SEMVER\",...t):()"
+        },
+        {
+          "offset": 834545,
+          "sample": "&process.env.NODE_DEBUG&&/\\bsemver\\b/i.test(process.env.NODE_DEBUG)?(...t)=>console.error(\"SEMVER\",...t):()=>{}),tA}var "
+        },
+        {
+          "offset": 834588,
+          "sample": "(process.env.NODE_DEBUG)?(...t)=>console.error(\"SEMVER\",...t):()=>{}),tA}var KI;function _A(){return KI||(KI=1,(function"
+        }
+      ],
+      "bareProcessRefCount": 3,
+      "minified": true
+    }
+  },
+  "mermaidDiagramMarkers": {
+    "flowchart-v2": true,
+    "sequenceDiagram": true,
+    "classDiagram": true,
+    "erDiagram": true,
+    "gantt": true,
+    "stateDiagram-v2": true,
+    "pie": true,
+    "gitGraph": true,
+    "mindmap": true,
+    "timeline": true,
+    "quadrantChart": true,
+    "xychart": true,
+    "sankey": true,
+    "packet": true,
+    "kanban": true,
+    "architecture": true
+  },
+  "assertions": [
+    {
+      "name": "mermaid: contains no dynamic import()",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "mermaid: contains no import.meta",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "mermaid: sets globalThis.__DSH_INLINE_CHARTS__",
+      "ok": true,
+      "detail": "namespace marker missing"
+    },
+    {
+      "name": "mermaid: no <script> tags inside",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "mermaid: no src=/href= assignment to an absolute URL",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "mermaid: no workerUrl assigned anywhere",
+      "ok": true,
+      "detail": "0 assignment(s)"
+    },
+    {
+      "name": "vega: contains no dynamic import()",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "vega: contains no import.meta",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "vega: sets globalThis.__DSH_INLINE_CHARTS__",
+      "ok": true,
+      "detail": "namespace marker missing"
+    },
+    {
+      "name": "vega: no <script> tags inside",
+      "ok": true,
+      "detail": "0 site(s)"
+    },
+    {
+      "name": "vega: no src=/href= assignment to an absolute URL",
+      "ok": true,
+      "detail": "[]"
+    },
+    {
+      "name": "vega: no workerUrl assigned anywhere",
+      "ok": true,
+      "detail": "0 assignment(s)"
+    },
+    {
+      "name": "mermaid: elkjs Worker branch guarded (no workerUrl/workerFactory passed by mermaid)",
+      "ok": true,
+      "detail": "guards present: noWorkerOptions=true, fakeWorker=true"
+    },
+    {
+      "name": "mermaid: layout loaders inlined (elk + cose-bilkent registered eagerly)",
+      "ok": true,
+      "detail": "layout loaders use literal dynamic import() and must be inlined like diagram loaders"
+    },
+    {
+      "name": "mermaid: all diagram-type markers inlined",
+      "ok": true,
+      "detail": "missing: none"
+    }
+  ],
+  "judgements": {
+    "newWorker": "elkjs (bundled inside mermaid as elk.bundled.js) is the only source. Its ELK class throws unless a workerUrl or workerFactory is supplied, and only creates a native Worker when workerUrl !== undefined && workerFactory === undefined. mermaid itself calls `new ELK()` with no arguments (dist/chunks/mermaid.core/elk-XV6XMXQE.mjs:895) and the bundled build installs its own in-process fake worker, so the native Worker branch is unreachable for mermaid usage. Regression guards: the artifact contains no `workerUrl:` property assignment and still contains the elk guards checked below. vega contains no Worker at all.",
+    "fetchCount": "No module-scope fetch. In mermaid, every `fetch(` hit is KaTeX's Tokenizer.fetch() method (a token reader, not the network API) plus none other; in vega, the single hit is vega-loader's HTTP path `load.url` -> `fetch(uri, {http})`, which runs only when a spec requests external data (`data.url`, `url` marks). The host half rejects data.url/file:/http(s) sources before the client ever renders, and for inline `data.values` the loader is never called. build/verify-vendor.mjs replaces fetch with a recorder and asserts zero calls while every mermaid diagram type parses and a Vega-Lite spec compiles + parses.",
+    "httpUrlCount": "String literals only, never fetches at render time: JSON-Schema `$schema` ids (https://vega.github.io/schema/...), KaTeX/mermaid documentation URLs in comments and error-message text, and XML/SVG namespace URI constants. Verified by the fetch recorder.",
+    "createObjectURL": "User-initiated export only: vega's `new Blob(...)` + `window.URL.createObjectURL(...)` helper is reached through vega-embed export actions (PNG/SVG download) and through the serve_* page buttons. Never on the render path. mermaid has none.",
+    "navigatorRefs": "Capability sniffing only (userAgent/platform/language) for feature detection; no network API.",
+    "documentCurrentScript": "Absent in both artifacts in these pinned versions, so neither bundle depends on being loaded by a <script> tag (they run under new Function(...) as the DSH runtime requires).",
+    "requireCount": "UMD/browser shims of bundled libraries probe `typeof require`; they are inside `typeof require === \"function\"` guards and never call it in the browser.",
+    "xhrCount": "vega-loader XHR path, same reachability condition as fetch: external data only, which the host blocks. Zero during the recorded verification run.",
+    "bareProcessRefCount": "`process.env.NODE_ENV`-style probes inside library shims; esbuild leaves them but they are guarded by `typeof process !== \"undefined\"`. verify-vendor.mjs runs the artifacts in a vm context with NO `process` binding, which proves the guard holds.",
+    "attributeUrlRefs": "Ordinary DOM/SVG work, not network: mermaid assigns SVG attributes (`href`, `xlink:href`) on elements it creates and marked/KaTeX build `href=\"...\"`/`src=\"...\"` markup strings for labels. The build hard-fails only if such an assignment carries an absolute `//host` or scheme URL (externalUrlAttributeRefs must stay 0).",
+    "newImageSites": "RESIDUAL, USER-CONTENT-DRIVEN: mermaid's image shape (`A@{ img: \"...\" }`) and KaTeX `\\includegraphics` create an Image and assign a URL taken from the diagram source, then await decode(). Those are the only paths in the mermaid artifact that can reach the network during a render, and they require the user to write an image URL into the diagram. They are NOT chunk loads: every diagram implementation is already in the bundle. Standard flowchart/sequence/class/ER/gantt/state/pie/journey/mindmap/timeline/quadrant/xychart/block/gitGraph sources never touch it. Recommended host hardening (specs.md §5 already rejects `click ` and `%%{init`): reject `img:`/`includegraphics`/`http://`/`https://`/`//` inside a mermaid source unless inlineCharts.allowExternalData allows the origin.",
+    "xhrCountAndHttpUrls": "See the fetch judgement: vega-loader HTTP path, reachable only for external data, which the host blocks; every other http(s) string is a schema id or a documentation/namespace constant."
+  },
+  "totalBytes": 6239421
+}
