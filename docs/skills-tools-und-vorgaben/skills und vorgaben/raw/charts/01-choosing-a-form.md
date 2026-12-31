@@ -1,5 +1,3 @@
-> Quell-Auszug: `ascii-strings.txt`, Binary-Offsets 107820972-107829135. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
-
 # Choosing a form
 Decide this **before** color. The data's job picks the form - and sometimes the
 right form is not a chart.

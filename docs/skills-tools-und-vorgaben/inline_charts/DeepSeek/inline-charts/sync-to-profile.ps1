@@ -7,7 +7,7 @@
 # only the profile copy is what the running Host loads. This script makes the
 # direction explicit: project source -> installed plugin.
 #
-# Usage:  powershell -NoProfile -File .\sync-to-profile.ps1
+# Usage:  powershell -NoProfile -File .\sync-to-profile.ps1 [-Target <plugin-dir>]
 #         powershell -NoProfile -File .\sync-to-profile.ps1 -DryRun
 #         powershell -NoProfile -File .\sync-to-profile.ps1 -Verify   # exit 1 on drift
 #
@@ -16,13 +16,17 @@
 [CmdletBinding()]
 param(
     [switch]$DryRun,
-    [switch]$Verify
+    [switch]$Verify,
+    [string]$Target
 )
 
 $ErrorActionPreference = 'Stop'
 
 $source = Split-Path -Parent $MyInvocation.MyCommand.Path
-$target = Join-Path $env:USERPROFILE '.dsh\profiles\desktop\plugins\inline-charts'
+if (-not $Target) {
+    $Target = Join-Path $HOME '.dsh\profiles\desktop\plugins\inline-charts'
+}
+$target = $Target.TrimEnd('\', '/')
 
 if (-not (Test-Path $target)) {
     Write-Error "Target plugin directory not found: $target"

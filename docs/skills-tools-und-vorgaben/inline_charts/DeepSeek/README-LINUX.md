@@ -248,9 +248,9 @@ Mermaid-Init). Danach `node build/build-client.mjs` und die Seite neu laden.
 
 | Symptom / Datei | Ursache und Abhilfe |
 |---|---|
-| `cordis.yml` enthält `name: 'C:\Users\…'` | Nur für den Start aus einem Quell-Checkout (`pnpm dsh web --patch ./inline-charts/cordis.yml`). Auf den absoluten Linux-Pfad ändern, z. B. `/home/du/projekte/inline-charts`. Für die normale Installation irrelevant. |
+| `cordis.yml` enthält `name: '<ABSOLUTER_PFAD_ZU_DIESEM_ORDNER>'` | Nur für den Start aus einem Quell-Checkout (`pnpm dsh web --patch ./inline-charts/cordis.yml`). Vorher den Platzhalter durch den absoluten Pfad dieses Ordners ersetzen, z. B. `/home/du/projekte/inline-charts`. Für die normale Installation irrelevant. |
 | `sync-to-profile.ps1` | Windows-PowerShell-Hilfsskript (kopiert Arbeitsquelle → installiertes Profil). Unter Linux nicht nötig; die Installation macht der Plugin-Manager. |
-| `README.md`, `vendor/README.md`, `build/build-vendor.mjs` nennen `C:\…node.exe` | Nur Kommentare/Beispiele, kein Code-Pfad. |
+| `README.md`, `vendor/README.md`, `build/build-vendor.mjs` nennen `node ./build/build-vendor.mjs` | Nur Kommentare/Beispiele, kein Code-Pfad. |
 | Zäune bleiben Codeblock | Client-Hälfte nicht geladen: Seite neu laden, prüfen ob die Plugin-Zeile aktiv ist, `lib/client.js` muss vorhanden sein. |
 | „Mermaid could not render" | Syntaxfehler im Diagramm; die Karte zeigt Meldung + Quelle. `click`-Direktiven, `%%{init}%%`, externe URLs und Bilder sind absichtlich gesperrt. |
 | Charts ohne Farbe/Rundung | Eine veraltete `lib/client.js` liegt im Paket — neu bauen (`node build/build-client.mjs`). |

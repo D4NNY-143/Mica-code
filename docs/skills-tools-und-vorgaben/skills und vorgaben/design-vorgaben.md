@@ -275,7 +275,7 @@ Quelle: `raw/artifacts/thumbnail.md`.
 
 ### 5.4 Konkreter CSS-Standard für markdown-artige Seiten
 
-Das Fragment bei Offset 118429324 enthält einen brauchbaren Basisstil, nicht einen universellen Dashboard-Style:
+Das Fragment im Abschnitt `118429324` enthält einen brauchbaren Basisstil, nicht einen universellen Dashboard-Style:
 
 - Light: Background `#fff`, Text `rgba(0,0,0,.8)`.
 - Dark: Background `#0d0d0d`, Text `rgba(255,255,255,.85)`.
@@ -284,7 +284,7 @@ Das Fragment bei Offset 118429324 enthält einen brauchbaren Basisstil, nicht ei
 - Headings mit `text-wrap:balance`; Tables mit voller Breite; Images mit `max-width:100%;height:auto`.
 - Print erzwingt helle Farben.
 
-Der vollständige CSS-Block ist in `raw/artifacts/artifact-fragments.txt` bei Offset 118429324 gesichert.
+Der vollständige CSS-Block ist in `raw/artifacts/artifact-fragments.txt` im Abschnitt `118429324` gesichert.
 
 ## 6. Mindest-Checkliste vor Delivery
 

@@ -106,7 +106,9 @@ Die optionalen qpdf-, Info-ZIP- und Tesseract-Fallbacks sind ohne Konfiguration 
 | `tools/licenses/` | Deno-, Pyodide- und Wheel-Lizenzen mit Quell- und Hash-Nachweisen |
 | `tools/runtime-manifest.json` | Versionen, offizielle Quellen und SHA-256-Werte der Laufzeiten |
 | `scripts/` | Offline-Build und Staging für Windows und Linux |
-| `docs/skills-tools-und-vorgaben/` | Kuratierte Vorgaben, Skills und Werkzeuge: `skills und vorgaben` (System-Prompt, Design-/Office-/Harness-Regeln, sieben Skill-Pakete), Inline-Charts, LM-Studio-Helfer, Tokenverbrauch und Hybrid-Referenz |
+| `docs/skills-tools-und-vorgaben/` | Kuratierte Vorgaben, Skills und Werkzeuge: `skills und vorgaben` (`AGENTS.md`, Design-/Office-/Harness-Regeln, sieben Skills), `System-Prompt`, Inline-Charts, LM-Studio-Helfer, Tokenverbrauch und Hybrid-Referenz |
+
+Dieselben Vorgaben, Skills und Werkzeuge stehen als eigenständiges Import-Repository unter [D4NNY-143/Mica-Code-prompts](https://github.com/D4NNY-143/Mica-Code-prompts) bereit — mit `IMPORT.md`, `import/import.mjs` und direkter Installation für OpenCode, DeepSeek Harness, Cline oder generische Ziele.
 
 Rust-Compiler, Linker, MSVC-/Linux-Systembibliotheken und sonstige Betriebssystem-Buildvoraussetzungen sind **nicht** Bestandteil des Bundles.
 

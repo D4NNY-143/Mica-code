@@ -39,7 +39,7 @@ auflösen kann — bei einem anderen Ablageort also die Zeile anpassen:
 ```yaml
 - insert:
     - id: inline-charts
-      name: 'C:\Users\<user>\Projektordner\Dsh\inline-charts'
+      name: '<ABSOLUTER_PFAD_ZU_DIESEM_ORDNER>'
       config:
         maxInputBytes: 262144
         outputDir: inline-charts
@@ -54,11 +54,11 @@ Dort wird das Verzeichnis als Bundle installiert: **Plugins → Add plugin** und
 den **absoluten** Pfad zu diesem Ordner wählen, oder über den Plugin-Manager
 `install_bundle` mit dem absoluten Pfad aufrufen. Danach die Seite neu laden.
 
-Absolute Pfade:
+Der absolute Pfad zu diesem Ordner (Beispiel):
 
 ```text
-C:\Users\<user>\Projektordner\Dsh\inline-charts\cordis.patch.yml
-C:\Users\<user>\Projektordner\Dsh\inline-charts
+<PFAD_ZUM_REPO>/inline_charts/DeepSeek/inline-charts/cordis.patch.yml
+<PFAD_ZUM_REPO>/inline_charts/DeepSeek/inline-charts
 ```
 
 ### Nach der Installation

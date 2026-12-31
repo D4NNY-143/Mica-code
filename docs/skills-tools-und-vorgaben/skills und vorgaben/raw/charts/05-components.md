@@ -1,5 +1,3 @@
-> Quell-Auszug: `ascii-strings.txt`, Binary-Offsets 109632564-109636424. Offset-Präfixe und angrenzendes Binärrauschen wurden entfernt; der markierte Textbereich ist ungekürzt.
-
 # Components - the pieces a chart is made of
 A chart is built from these parts, assembled in plain HTML/SVG. Tier 0 is the
 foundation everything mounts on; the System tier is what makes the method

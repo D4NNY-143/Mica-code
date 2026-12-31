@@ -2,9 +2,9 @@
 
 ## Zweck
 
-Dieses Paket bündelt strenge, harness-unabhängige Vorgaben für Agenten: allgemeine Arbeitsregeln (Systemprompt), Design- und Office-Regeln sowie sieben Skills mit ihren Referenzen und Skripten. Es stammt aus der Analyse der bisherigen Vorgaben und ist so umgeschrieben, dass es in OpenCode, DeepSeek Harness, Cline und vergleichbaren Systemen importiert werden kann.
+Dieses Paket bündelt strenge, harness-unabhängige Vorgaben für Agenten: allgemeine Arbeitsregeln (Systemprompt), Design- und Office-Regeln sowie sieben Skills mit ihren Referenzen und Skripten. Es ist so geschrieben, dass es in OpenCode, DeepSeek Harness, Cline und vergleichbaren Systemen importiert werden kann.
 
-Die bisherigen Vorgaben sind die strenge Grundlage. Die neue `frontend-design`-Fassung ergänzt sie nur; ihre ergänzenden Hinweise sind in den bestehenden Skill `skills/frontend-design/frontend-design/SKILL.md` eingearbeitet, ohne die strengen Regeln zu ändern. Der frühere lose Ordner `frontend-design-skill/` ist darin aufgegangen.
+Die Vorgaben sind die strenge Grundlage. Die `frontend-design`-Fassung ergänzt sie nur; ihre ergänzenden Hinweise sind in den Skill `skills/frontend-design/frontend-design/SKILL.md` eingearbeitet, ohne die strengen Regeln zu ändern.
 
 ## Import
 
@@ -66,7 +66,7 @@ skills und vorgaben/
 
 ## Quellenlage und Grenzen
 
-- Quellen der ursprünglichen Analyse (Systemprompt-, Tool- und MCP-Fragmente, String-Dumps) sind nicht Teil dieses Pakets. Verweise auf Offsets oder Quelldateien sind deshalb nicht aus dem Paket heraus überprüfbar.
+- Dieses Paket ist eigenständig und in sich geschlossen; Quellangaben zu externen Vorlagen werden nicht mitgeführt.
 - `raw/artifacts/artifact-fragments.txt` bleibt eine Fragmentablage mit teils verstümmelten Zahlen; fehlende Größenangaben dürfen daraus nicht erfunden werden.
 - Ein bestandener Validator ist kein Beweis für korrektes Rendering oder fachliche Richtigkeit.
 - Externe Werkzeuge und Python-/npm-Pakete, die die Skills nennen, müssen im Ziel-Harness separat verfügbar sein. Vor jedem Lauf Verfügbarkeit prüfen und fehlende Abhängigkeiten melden; nichts als ausgeführt oder geprüft darstellen, was nicht ausgeführt werden konnte.

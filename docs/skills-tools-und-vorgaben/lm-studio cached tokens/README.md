@@ -24,9 +24,9 @@ start-hidden.vbs
 
 Der Proxy lauscht auf **127.0.0.1:1235** und leitet an **127.0.0.1:1234** weiter.
 
-Autostart: auf diesem Rechner bereits eingerichtet — eine Verknüpfung
-`LMStudio Cache Proxy.lnk` liegt im Startup-Ordner des Benutzers und startet
-`start-hidden.vbs` bei der Anmeldung. Auf einem anderen Rechner einmalig:
+Autostart: `install-autostart.ps1` legt eine Verknüpfung `LMStudio Cache Proxy.lnk` im
+Startup-Ordner des Benutzers an, die `start-hidden.vbs` bei der Anmeldung startet.
+Einmalig ausführen:
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File install-autostart.ps1

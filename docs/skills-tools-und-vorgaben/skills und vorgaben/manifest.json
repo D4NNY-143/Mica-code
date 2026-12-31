@@ -4,7 +4,7 @@
   "algorithm": "SHA-256",
   "manifest_self_excluded": true,
   "file_count": 243,
-  "total_bytes": 3838293,
+  "total_bytes": 3837005,
   "files": [
     {
       "path": "AGENTS.md",
@@ -13,8 +13,8 @@
     },
     {
       "path": "design-vorgaben.md",
-      "bytes": 21256,
-      "sha256": "b5f84ab663c040a00f0d9350625d0c0b269d4c595d91181e7ef5c5feaf15d2ed"
+      "bytes": 21264,
+      "sha256": "3901950d1a4bba25360481b53e58c0606a8675af08073a2db5f702fc800c8666"
     },
     {
       "path": "harness-vorgaben.md",
@@ -33,43 +33,43 @@
     },
     {
       "path": "raw/artifacts/artifact-fragments.txt",
-      "bytes": 19307,
-      "sha256": "a884c0cfb6b88d814376c868bba8ef706bf77c542feb2342bfca55a083dd853f"
+      "bytes": 19287,
+      "sha256": "4bf0b8f7547587cf7ede2eb1ebfad59ae0b4ac5f2e8e8adf98bfdce4b438127b"
     },
     {
       "path": "raw/artifacts/thumbnail.md",
-      "bytes": 653,
-      "sha256": "3811845573c9cf91900757724bf36ede1e105674bbb9710f0183cd31dfb24d16"
+      "bytes": 546,
+      "sha256": "3f8ed2c57f2f817aab87a2b77c482953c569223734a5331c15f745a88a556031"
     },
     {
       "path": "raw/charts/01-choosing-a-form.md",
-      "bytes": 5356,
-      "sha256": "74339410049838969a9750d503235e121d8a40dc5525bffb3eba72d1f358ab65"
+      "bytes": 5173,
+      "sha256": "356c1da078d1316c101cf32a33853f20b620663ee35d77316e5ba3d179cff6a1"
     },
     {
       "path": "raw/charts/02-anti-patterns.md",
-      "bytes": 6568,
-      "sha256": "80579925265db62e9ea2dd38fea23a47cecfa513e1b1e2f5493b7440642d8526"
+      "bytes": 6385,
+      "sha256": "9aa59aaf81e65a58661bb93c1ebe335f88e896d10f62af2157232eae0ccf455c"
     },
     {
       "path": "raw/charts/03-marks-and-anatomy.md",
-      "bytes": 8184,
-      "sha256": "c2318410d14b14d9bff43e51703ffe08c3bf6dadc2d47f6d5b5e12eabc58f0de"
+      "bytes": 8001,
+      "sha256": "0372b152e997ae1ac1d8c3a05bb22431efccc6ba48179ff2520780a02ccebb45"
     },
     {
       "path": "raw/charts/04-interaction.md",
-      "bytes": 3984,
-      "sha256": "15a8c308e718c424368b79327279c9a79d98048d26cfd5ea12014f3446f62aed"
+      "bytes": 3801,
+      "sha256": "352c0227fe8029c2dbaf42a1cb07afe935b5dadae3f2df4b99931a4ad5f343ab"
     },
     {
       "path": "raw/charts/05-components.md",
-      "bytes": 2515,
-      "sha256": "6198421a7517d301fb3a0eeada55b2bcabe868771b62a816a8e446c63c2b74d1"
+      "bytes": 2332,
+      "sha256": "5bb754e98874ed9c4055de7690aa96ccf6bcc063659306f17fc83b4d7e3322f3"
     },
     {
       "path": "README.md",
-      "bytes": 4620,
-      "sha256": "0b83fc4d754cf027cd91166975078da5beb8eb34e1af2f2f9fc11d085c8bcdb0"
+      "bytes": 4366,
+      "sha256": "bdbd714ad7502e2259efeb6711fec10489914df3f8c2e8512117926d2167310a"
     },
     {
       "path": "skills/docx/docx/scripts/__init__.py",

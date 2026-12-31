@@ -4,7 +4,7 @@
  *   vendor/mermaid.iife.js  ->  globalThis.__DSH_INLINE_CHARTS__.mermaid (+ .mermaidVersion)
  *   vendor/vega.iife.js     ->  globalThis.__DSH_INLINE_CHARTS__.vega = { vega, vegaLite, vegaEmbed, version }
  *
- * EXACT BUILD COMMAND (from the package root, e.g. inline-charts/):
+ * EXACT BUILD COMMAND (from the package root):
  *
  *   node ./build/build-vendor.mjs
  *
