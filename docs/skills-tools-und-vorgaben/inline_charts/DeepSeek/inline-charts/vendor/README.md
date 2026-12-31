@@ -38,7 +38,7 @@ Resolved bundles: **mermaid 12.3.0**, **vega 6.4.0**, **vega-lite 6.5.0**, **veg
 Run from this package's root (`inline-charts/`), after `pnpm install --ignore-scripts`:
 
 ```sh
-"C:\Users\D4NNY_143\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe" ./build/build-vendor.mjs
+node ./build/build-vendor.mjs
 ```
 
 ```sh

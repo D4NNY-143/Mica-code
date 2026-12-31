@@ -22,7 +22,7 @@ param(
 $ErrorActionPreference = 'Stop'
 
 $source = Split-Path -Parent $MyInvocation.MyCommand.Path
-$target = 'C:\Users\D4NNY_143\.dsh\profiles\desktop\plugins\inline-charts'
+$target = Join-Path $env:USERPROFILE '.dsh\profiles\desktop\plugins\inline-charts'
 
 if (-not (Test-Path $target)) {
     Write-Error "Target plugin directory not found: $target"

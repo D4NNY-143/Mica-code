@@ -1,5 +1,5 @@
 {
- "file": "C:\\Users\\D4NNY_143\\.lmstudio\\models\\lmstudio-community\\gemma-4-12B-it-QAT-GGUF\\gemma-4-12B-it-QAT-Q4_0.gguf",
+ "file": "%USERPROFILE%\\.lmstudio\\models\\lmstudio-community\\gemma-4-12B-it-QAT-GGUF\\gemma-4-12B-it-QAT-Q4_0.gguf",
  "sha256_before": null,
  "patched": [
   {

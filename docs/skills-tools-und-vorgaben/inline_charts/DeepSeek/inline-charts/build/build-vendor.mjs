@@ -4,10 +4,9 @@
  *   vendor/mermaid.iife.js  ->  globalThis.__DSH_INLINE_CHARTS__.mermaid (+ .mermaidVersion)
  *   vendor/vega.iife.js     ->  globalThis.__DSH_INLINE_CHARTS__.vega = { vega, vegaLite, vegaEmbed, version }
  *
- * EXACT BUILD COMMAND (from the package root C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts):
+ * EXACT BUILD COMMAND (from the package root, e.g. inline-charts/):
  *
- *   "C:\Users\D4NNY_143\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\node\bin\node.exe" \
- *     ./build/build-vendor.mjs
+ *   node ./build/build-vendor.mjs
  *
  *   (or, with pnpm on PATH: pnpm run build:vendor)
  *
@@ -632,7 +631,7 @@ Resolved bundles: **mermaid ${installed.mermaid.version}**, **vega ${installed.v
 Run from this package's root (\`inline-charts/\`), after \`pnpm install --ignore-scripts\`:
 
 \`\`\`sh
-"C:\\Users\\D4NNY_143\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe" ./build/build-vendor.mjs
+node ./build/build-vendor.mjs
 \`\`\`
 
 \`\`\`sh

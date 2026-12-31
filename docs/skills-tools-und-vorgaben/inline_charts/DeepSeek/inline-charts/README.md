@@ -39,7 +39,7 @@ auflösen kann — bei einem anderen Ablageort also die Zeile anpassen:
 ```yaml
 - insert:
     - id: inline-charts
-      name: 'C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts'
+      name: 'C:\Users\<user>\Projektordner\Dsh\inline-charts'
       config:
         maxInputBytes: 262144
         outputDir: inline-charts
@@ -57,8 +57,8 @@ den **absoluten** Pfad zu diesem Ordner wählen, oder über den Plugin-Manager
 Absolute Pfade:
 
 ```text
-C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts\cordis.patch.yml
-C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts
+C:\Users\<user>\Projektordner\Dsh\inline-charts\cordis.patch.yml
+C:\Users\<user>\Projektordner\Dsh\inline-charts
 ```
 
 ### Nach der Installation

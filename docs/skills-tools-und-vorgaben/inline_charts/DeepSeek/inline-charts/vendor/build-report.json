@@ -1,7 +1,7 @@
 {
   "generatedAt": "2026-11-16T06:29:22.778Z",
   "node": "v24.21.0",
-  "nodeBinary": "C:\\Users\\D4NNY_143\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
+  "nodeBinary": "C:\\Users\\<user>\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\node\\bin\\node.exe",
   "esbuild": "0.28.2",
   "minify": true,
   "mermaidStrategyRequested": "auto",
@@ -16,36 +16,36 @@
   "mermaidUmdSource": null,
   "peerChecks": {
     "vega": {
-      "fromVegaEmbed": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
-      "fromRoot": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
+      "fromVegaEmbed": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
+      "fromRoot": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega",
       "sameInstance": true
     },
     "vega-lite": {
-      "fromVegaEmbed": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
-      "fromRoot": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
+      "fromVegaEmbed": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
+      "fromRoot": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite",
       "sameInstance": true
     }
   },
   "resolvedInstalls": {
     "mermaid": {
       "version": "12.3.0",
-      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\mermaid@12.3.0\\node_modules\\mermaid"
+      "dir": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\mermaid@12.3.0\\node_modules\\mermaid"
     },
     "vega": {
       "version": "6.4.0",
-      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega"
+      "dir": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega@6.4.0\\node_modules\\vega"
     },
     "vega-lite": {
       "version": "6.5.0",
-      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite"
+      "dir": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-lite@6.5.0_vega@6.4.0\\node_modules\\vega-lite"
     },
     "vega-embed": {
       "version": "7.3.0",
-      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-embed@7.3.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0\\node_modules\\vega-embed"
+      "dir": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\vega-embed@7.3.0_vega-lite@6.5.0_vega@6.4.0__vega@6.4.0\\node_modules\\vega-embed"
     },
     "esbuild": {
       "version": "0.28.2",
-      "dir": "C:\\Users\\D4NNY_143\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\esbuild@0.28.2\\node_modules\\esbuild"
+      "dir": "C:\\Users\\<user>\\Projektordner\\Dsh\\inline-charts\\node_modules\\.pnpm\\esbuild@0.28.2\\node_modules\\esbuild"
     }
   },
   "analysis": {

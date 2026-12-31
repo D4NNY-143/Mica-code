@@ -1,6 +1,6 @@
 {
-  "source": "C:/Users/D4NNY_143/Downloads/skills, tools und vorgaben/claude",
-  "root": "C:/Users/D4NNY_143/Downloads/skills, tools und vorgaben/claude",
+  "source": ".",
+  "root": ".",
   "algorithm": "SHA-256",
   "manifest_self_excluded": true,
   "file_count": 243,

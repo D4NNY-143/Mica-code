@@ -16,7 +16,7 @@
 
 - insert:
     - id: inline-charts
-      name: 'C:\Users\D4NNY_143\Projektordner\Dsh\inline-charts'
+      name: 'C:\Users\<user>\Projektordner\Dsh\inline-charts'
       config:
         maxInputBytes: 262144
         outputDir: inline-charts
