@@ -1,28 +1,28 @@
-# Portables Vorgaben-, Skill- und Systemprompt-Paket
+# Portable Rules, Skills, and System Prompt Package
 
-## Zweck
+## Purpose
 
-Dieses Paket bündelt strenge, harness-unabhängige Vorgaben für Agenten: allgemeine Arbeitsregeln (Systemprompt), Design- und Office-Regeln sowie sieben Skills mit ihren Referenzen und Skripten. Es ist so geschrieben, dass es in OpenCode, DeepSeek Harness, Cline und vergleichbaren Systemen importiert werden kann.
+This package bundles strict, harness-independent rules for agents: general working rules (system prompt), design and office rules, and seven skills with their references and scripts. It is written so it can be imported into OpenCode, DeepSeek Harness, Cline, and comparable systems.
 
-Die Vorgaben sind die strenge Grundlage. Die `frontend-design`-Fassung ergänzt sie nur; ihre ergänzenden Hinweise sind in den Skill `skills/frontend-design/frontend-design/SKILL.md` eingearbeitet, ohne die strengen Regeln zu ändern.
+The rules are the strict foundation. The `frontend-design` variant supplements them only; its supplementary hints are incorporated into the skill `skills/frontend-design/SKILL.md` without changing the strict rules.
 
 ## Import
 
-- **Systemprompt oder allgemeine Vorgabe:** `AGENTS.md` als Systemprompt, globale Instruktion oder Projektdatei (`AGENTS.md`) importieren oder in die Custom Instructions kopieren.
-- **Regeldateien:** `harness-vorgaben.md`, `design-vorgaben.md`, `office-vorgaben.md` (relativ zu diesem Ordner referenzieren oder mitgeben).
-- **Skills:** Die sieben Skills liegen als `skills/<name>/<name>/SKILL.md` vor. Für Harnesse mit Skill-Ordner den jeweiligen Skill-Ordner dorthin kopieren (z. B. OpenCode: `~/.config/opencode/skills/<name>/SKILL.md`; Cline und DeepSeek Harness: in den dort konfigurierten Skills-/Rules-Ordner). Den Pfad dieses Ordners in die Instruktionsdatei aufnehmen.
-- **Ohne Funktionen:** Harnesse ohne Artefakt-, Publish-, Connector- oder MCP-Funktionen verwenden die in den Vorgaben genannten neutralen Ersatzwege (lokale Dateien, Pfadübergabe, Meldung fehlender Werkzeuge). Es werden keine nicht vorhandenen Werkzeuge erfunden.
+- **System prompt or general rule:** Import `AGENTS.md` as system prompt, global instruction, or project file (`AGENTS.md`) or copy it into the Custom Instructions.
+- **Rule files:** `harness-vorgaben.md`, `design-vorgaben.md`, `office-vorgaben.md` (referenced relative to this folder or passed along).
+- **Skills:** The seven skills are located as `skills/<name>/SKILL.md`. For harnesses with a skill folder, copy the respective skill folder there (e.g. OpenCode: `~/.config/opencode/skills/<name>/SKILL.md`; Cline and DeepSeek Harness: into the configured skills/rules folder). Take the path of this folder into the instruction file.
+- **Without functions:** Harnesses without artifact, publish, connector, or MCP functions use the neutral replacement paths named in the rules (local files, path passing, reporting missing tools). No non-existent tools are invented.
 
-## Inhalt
+## Contents
 
 ```text
 skills und vorgaben/
-├── AGENTS.md                  Systemprompt / allgemeine Vorgabe (Import-Einstieg)
-├── README.md                  dieser Index
-├── design-vorgaben.md         Design-Regeln für HTML, Charts, Design-Systeme
-├── harness-vorgaben.md        Arbeitsweise, Tools, MCP, Skills, Trust Boundaries
-├── office-vorgaben.md         PDF-/Office-Regeln und visuelle QA
-├── manifest.json              SHA-256- und Größenmanifest (alle Dateien außer sich selbst)
+├── AGENTS.md                  System prompt / general rule (import entry)
+├── README.md                  this index
+├── design-vorgaben.md         Design rules for HTML, charts, design systems
+├── harness-vorgaben.md        Working method, tools, MCP, skills, trust boundaries
+├── office-vorgaben.md         PDF/office rules and visual QA
+├── manifest.json              SHA-256 and size manifest (all files except itself)
 ├── mcp/
 │   └── tool-schema-summary.json
 ├── raw/
@@ -46,27 +46,27 @@ skills und vorgaben/
     └── xlsx/
 ```
 
-## Empfohlene Lesereihenfolge
+## Recommended Reading Order
 
-1. `AGENTS.md` als Einstieg und Systemprompt.
-2. `harness-vorgaben.md` für Arbeitsweise, Tools, MCP, Skills und Trust Boundaries.
-3. `design-vorgaben.md` für gestalterische Mindestanforderungen.
-4. `office-vorgaben.md` für DOCX/PPTX/XLSX/PDF und Pflichtprüfung durch Rendern.
-5. Erst bei Detailfragen in `raw/` und `skills/` nachsehen.
+1. `AGENTS.md` as entry and system prompt.
+2. `harness-vorgaben.md` for working method, tools, MCP, skills, and trust boundaries.
+3. `design-vorgaben.md` for design minimum requirements.
+4. `office-vorgaben.md` for DOCX/PPTX/XLSX/PDF and mandatory rendering check.
+5. For details, look in `raw/` and `skills/` first.
 
-## Geltung
+## Validity
 
-- Die Vorgaben sind strenge Regeln; der konkrete Nutzerauftrag geht nur vor, wenn er ausdrücklich von ihnen abweicht.
-- Funktionen, die ein Harness nicht anbietet, werden nicht nachgebildet; die genannte neutrale Ersatzregel gilt.
-- Die Skills sind für ihre Aufgaben und Dateiformate maßgeblich; Routing-Regeln stehen in `harness-vorgaben.md` §4.3.
+- The rules are strict rules; the concrete user request takes precedence only if it expressly deviates from them.
+- Functions a harness does not offer are not recreated; the named neutral replacement rule applies.
+- The skills are authoritative for their tasks and file formats; routing rules are in `harness-vorgaben.md` §4.3.
 
-## Integrität
+## Integrity
 
-`manifest.json` enthält für jede Datei außer sich selbst den SHA-256-Hash und die Bytegröße. Nach Änderungen muss es neu erzeugt werden, damit es den aktuellen Stand dieses Ordners prüft.
+`manifest.json` contains the SHA-256 hash and byte size for every file except itself. After changes it must be regenerated so it checks the current state of this folder.
 
-## Quellenlage und Grenzen
+## Sources and Limits
 
-- Dieses Paket ist eigenständig und in sich geschlossen; Quellangaben zu externen Vorlagen werden nicht mitgeführt.
-- `raw/artifacts/artifact-fragments.txt` bleibt eine Fragmentablage mit teils verstümmelten Zahlen; fehlende Größenangaben dürfen daraus nicht erfunden werden.
-- Ein bestandener Validator ist kein Beweis für korrektes Rendering oder fachliche Richtigkeit.
-- Externe Werkzeuge und Python-/npm-Pakete, die die Skills nennen, müssen im Ziel-Harness separat verfügbar sein. Vor jedem Lauf Verfügbarkeit prüfen und fehlende Abhängigkeiten melden; nichts als ausgeführt oder geprüft darstellen, was nicht ausgeführt werden konnte.
+- This package is standalone and self-contained; references to external templates are not carried along.
+- `raw/artifacts/artifact-fragments.txt` remains a fragment collection with partly truncated numbers; missing size information must not be invented from it.
+- A passing validator is no proof of correct rendering or technical correctness.
+- External tools and Python/npm packages named by the skills must be available separately in the target harness. Check availability before each run and report missing dependencies; nothing is presented as executed or checked that could not be executed.

@@ -1,0 +1,13 @@
+{
+ "file": "%USERPROFILE%\\.lmstudio\\models\\lmstudio-community\\gemma-4-12B-it-QAT-GGUF\\gemma-4-12B-it-QAT-Q4_0.gguf",
+ "sha256_before": null,
+ "patched": [
+  {
+   "key": "gemma4.context_length",
+   "vstart": 506,
+   "len": 4,
+   "orig_value": 262144,
+   "orig_hex": "00000400"
+  }
+ ]
+}

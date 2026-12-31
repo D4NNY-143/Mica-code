@@ -1,1225 +1,1585 @@
-{
+﻿{
   "source": ".",
   "root": ".",
   "algorithm": "SHA-256",
   "manifest_self_excluded": true,
-  "file_count": 243,
-  "total_bytes": 3837005,
+  "file_count": 315,
+  "total_bytes": 11087358,
   "files": [
     {
       "path": "AGENTS.md",
-      "bytes": 5253,
-      "sha256": "11112cfdf207a19ef4d823d1fecc195e6151542dda2a73ed9e8e6442d2a19c75"
-    },
+      "bytes": 5246,
+      "sha256": "7F9412185DE849B32CB92060EC3E87AB8329933B420C3661E8B21DEDA67418D9",
+    }
     {
       "path": "design-vorgaben.md",
-      "bytes": 21264,
-      "sha256": "3901950d1a4bba25360481b53e58c0606a8675af08073a2db5f702fc800c8666"
-    },
+      "bytes": 22522,
+      "sha256": "C2D9F29525F77A9EB87FF8CCF3E0DB6842738B68AE057CDCD94EC7A341A71B75",
+    }
+    {
+      "path": "docs/readmes/inline-charts.md",
+      "bytes": 2171,
+      "sha256": "4E6A6846AE400F9EBA0B79E7F1A535B073BF5B6D8FD04EDFB2A675A4A77049D9",
+    }
+    {
+      "path": "docs/readmes/prompt-to-image.md",
+      "bytes": 1114,
+      "sha256": "B5E31ABE571779BCE143FEAE6CCB71D0BE02F9AFA27CAAFFC1B551F3BC4E3E97",
+    }
+    {
+      "path": "docs/readmes/prompt-to-image-suite.md",
+      "bytes": 3081,
+      "sha256": "53FA4EB86510FEBC788D25C3472B8224FC88BE30D7EB39D10C12DDFB4385A97B",
+    }
+    {
+      "path": "docs/readmes/serve-artifact.md",
+      "bytes": 782,
+      "sha256": "E3EF1BE6D5CDAAF0C5C144C3A11A739E2067B133C1FC7D863FDD9EAFE2A9C1FC",
+    }
+    {
+      "path": "docs/readmes/serve-inline.md",
+      "bytes": 630,
+      "sha256": "9E8882131EF56D293EA9905B9AE942E9B61F5284628623EE31FACA07D05D76A4",
+    }
+    {
+      "path": "docs/readmes/tools.md",
+      "bytes": 963,
+      "sha256": "C870E038ED8CEBBEF26C6E3EB2AD21BC74DA4368A73D7211C9873C1F2380FCCD",
+    }
+    {
+      "path": "docs/Tokenverbrauch.md",
+      "bytes": 8164,
+      "sha256": "F431D76D10A2E55A0A144DE9D46E59CE7F139C2E004CEAED6C2EAD9177BFD4A7",
+    }
     {
       "path": "harness-vorgaben.md",
-      "bytes": 11780,
-      "sha256": "0e282df73622def7f1c19a55bbd624dac8c2d5fb0c75b9fb00682922c1b82469"
-    },
+      "bytes": 13142,
+      "sha256": "50D633E676819DF54E1CE05CF275335A85E145A2B29F90FAB27BEAFE2E8C41C0",
+    }
     {
       "path": "mcp/tool-schema-summary.json",
       "bytes": 14236,
-      "sha256": "cdcd210beb47c5468c4246d2fff595dd303ef0e26c122ccaddfd0bcee4f8a31d"
-    },
+      "sha256": "CDCD210BEB47C5468C4246D2FFF595DD303EF0E26C122CCADDFD0BCEE4F8A31D",
+    }
     {
       "path": "office-vorgaben.md",
-      "bytes": 13300,
-      "sha256": "541d025cbb8c3118c0daef8435d5c5dc59a6bbf319d92f677b9009a2989af89c"
-    },
+      "bytes": 13260,
+      "sha256": "D3356C23B178DA1EF9AD5567FCD27E3702F0240BEEA2CB012E72667951AAC5BC",
+    }
+    {
+      "path": "plugins/inline-charts/mcp.json",
+      "bytes": 279,
+      "sha256": "6CA1726EBCE68CA2DFE7597A064234EFA99CB0A7490ACA1A3E39204D3678311A",
+    }
+    {
+      "path": "plugins/inline-charts/plugin.json",
+      "bytes": 289,
+      "sha256": "6C5899C7F88307F954A1CD536C48C962B6156DD3241B072F7A94BA35FF95CBB6",
+    }
+    {
+      "path": "plugins/inline-charts/server.mjs",
+      "bytes": 14817,
+      "sha256": "BD2454E40E572F2571201225A196D58468BB471F83AF44826AD95589670F44AA",
+    }
+    {
+      "path": "plugins/inline-charts/view/app.js",
+      "bytes": 14888,
+      "sha256": "481EBE3448FAA219CA4C7C6B4A238AD4ECDF8033EDB5F2ED54AD8817E90EB190",
+    }
+    {
+      "path": "plugins/inline-charts/view/app-bars.js",
+      "bytes": 9699,
+      "sha256": "3987B94826B3544E4E7BD3A7F7192D348C454E3E6AC8B2F86EE30623906ADC8E",
+    }
+    {
+      "path": "plugins/inline-charts/view/extapps.iife.js",
+      "bytes": 261409,
+      "sha256": "620D1BAF6CF3447A023F40B7F5859875F78583494F6B59B7E9A6D743236A79CF",
+    }
+    {
+      "path": "plugins/inline-charts/view/mermaid.min.js",
+      "bytes": 2661855,
+      "sha256": "BF855332D909C8A5EC994C173E012110DEA009FF1FC5D562CD736A76D4971BC5",
+    }
+    {
+      "path": "plugins/inline-charts/view/style.css",
+      "bytes": 6476,
+      "sha256": "8C3D14513E9DCF5152455C850CCBF968705C8591860C5668ECCB9F102B7FA7F8",
+    }
+    {
+      "path": "plugins/inline-charts/view/template.html",
+      "bytes": 529,
+      "sha256": "24C0E3E98DA5614F3F0237C8BE131832B5D4022B3E9BBEA79460B69A971D60AE",
+    }
+    {
+      "path": "plugins/inline-charts/view/vega.iife.js",
+      "bytes": 924738,
+      "sha256": "2746D454E91E9039CAF44C5058204749F13ACC9EB187BADF538CCEB611D30545",
+    }
     {
       "path": "raw/artifacts/artifact-fragments.txt",
       "bytes": 19287,
-      "sha256": "4bf0b8f7547587cf7ede2eb1ebfad59ae0b4ac5f2e8e8adf98bfdce4b438127b"
-    },
+      "sha256": "4BF0B8F7547587CF7EDE2EB1EBFAD59AE0B4AC5F2E8E8ADF98BFDCE4B438127B",
+    }
     {
       "path": "raw/artifacts/thumbnail.md",
       "bytes": 546,
-      "sha256": "3f8ed2c57f2f817aab87a2b77c482953c569223734a5331c15f745a88a556031"
-    },
+      "sha256": "3F8ED2C57F2F817AAB87A2B77C482953C569223734A5331C15F745A88A556031",
+    }
     {
       "path": "raw/charts/01-choosing-a-form.md",
       "bytes": 5173,
-      "sha256": "356c1da078d1316c101cf32a33853f20b620663ee35d77316e5ba3d179cff6a1"
-    },
+      "sha256": "356C1DA078D1316C101CF32A33853F20B620663EE35D77316E5BA3D179CFF6A1",
+    }
     {
       "path": "raw/charts/02-anti-patterns.md",
       "bytes": 6385,
-      "sha256": "9aa59aaf81e65a58661bb93c1ebe335f88e896d10f62af2157232eae0ccf455c"
-    },
+      "sha256": "9AA59AAF81E65A58661BB93C1EBE335F88E896D10F62AF2157232EAE0CCF455C",
+    }
     {
       "path": "raw/charts/03-marks-and-anatomy.md",
       "bytes": 8001,
-      "sha256": "0372b152e997ae1ac1d8c3a05bb22431efccc6ba48179ff2520780a02ccebb45"
-    },
+      "sha256": "0372B152E997AE1AC1D8C3A05BB22431EFCCC6BA48179FF2520780A02CCEBB45",
+    }
     {
       "path": "raw/charts/04-interaction.md",
       "bytes": 3801,
-      "sha256": "352c0227fe8029c2dbaf42a1cb07afe935b5dadae3f2df4b99931a4ad5f343ab"
-    },
+      "sha256": "352C0227FE8029C2DBAF42A1CB07AFE935B5DADAE3F2DF4B99931A4AD5F343AB",
+    }
     {
       "path": "raw/charts/05-components.md",
       "bytes": 2332,
-      "sha256": "5bb754e98874ed9c4055de7690aa96ccf6bcc063659306f17fc83b4d7e3322f3"
-    },
+      "sha256": "5BB754E98874ED9C4055DE7690AA96CCF6BCC063659306F17FC83B4D7E3322F3",
+    }
     {
       "path": "README.md",
-      "bytes": 4366,
-      "sha256": "bdbd714ad7502e2259efeb6711fec10489914df3f8c2e8512117926d2167310a"
-    },
+      "bytes": 4074,
+      "sha256": "52A5682693F40B8AECEA7D36250FDFB180E4326B43FAE018D27AB4A5878ABFFC",
+    }
     {
-      "path": "skills/docx/docx/scripts/__init__.py",
+      "path": "skills/docx/scripts/__init__.py",
       "bytes": 1,
-      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
-    },
+      "sha256": "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B",
+    }
     {
-      "path": "skills/docx/docx/scripts/accept_changes.py",
+      "path": "skills/docx/scripts/accept_changes.py",
       "bytes": 4051,
-      "sha256": "0c991d2bc7304a1248e9f3bf9b1498f0b6e76641fc457e7cbd73c99b4eef3a74"
-    },
+      "sha256": "0C991D2BC7304A1248E9F3BF9B1498F0B6E76641FC457E7CBD73C99B4EEF3A74",
+    }
     {
-      "path": "skills/docx/docx/scripts/comment.py",
+      "path": "skills/docx/scripts/comment.py",
       "bytes": 14052,
-      "sha256": "b9dfb3feb9d1d53e830cdd7809d40c352925e1394c9fbe9548b9201cb080e3c0"
-    },
+      "sha256": "B9DFB3FEB9D1D53E830CDD7809D40C352925E1394C9FBE9548B9201CB080E3C0",
+    }
     {
-      "path": "skills/docx/docx/scripts/merge_runs.py",
+      "path": "skills/docx/scripts/merge_runs.py",
       "bytes": 9398,
-      "sha256": "3ab367fd7fba4647943d0aa5e65203b15458551410f5ffc821d902616a4b9f40"
-    },
+      "sha256": "3AB367FD7FBA4647943D0AA5E65203B15458551410F5FFC821D902616A4B9F40",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/helpers/__init__.py",
+      "path": "skills/docx/scripts/office/helpers/__init__.py",
       "bytes": 4042,
-      "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
-    },
+      "sha256": "5C456FFC522900399B5F9402F92D66AAF2D9F87655D236C69F60BF07F4FD7C9B",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/helpers/pptx_chart.py",
+      "path": "skills/docx/scripts/office/helpers/pptx_chart.py",
       "bytes": 9938,
-      "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
-    },
+      "sha256": "AED734E9A6C743AE712FC228C868BF0F6ABCFB6A53549EEFB19081B15D240FDA",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/helpers/pptx_slide.py",
+      "path": "skills/docx/scripts/office/helpers/pptx_slide.py",
       "bytes": 3352,
-      "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
-    },
+      "sha256": "06FE06953BF038826B85ECC142F4DC9299A37FA0C4E4DD9B00B10486DF33524D",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/helpers/pptx_theme.py",
+      "path": "skills/docx/scripts/office/helpers/pptx_theme.py",
       "bytes": 3510,
-      "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
-    },
+      "sha256": "EBB54C56E9C13807F5F98F0CAE22D47CDD0162DA8525EAA664E3F2C8C8D6BB03",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
       "bytes": 1963,
-      "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
-    },
+      "sha256": "9E0B7209FC69AB11987900404540969976000C5EBE4D4F58C43DC3842886BF3A",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
       "bytes": 2515,
-      "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
-    },
+      "sha256": "451958454E8588DFC7CD945981ADA142CA06FF3307937F5700DF059C2B307FA8",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
       "bytes": 2856,
-      "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
-    },
+      "sha256": "6DE111E11403F7CD49027400755BAE0EA1CABEF2815F09BD40A24F0017613B24",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "path": "skills/docx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
       "bytes": 1344,
-      "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
-    },
+      "sha256": "F565ADFEF5A502044ABC3A9153E157EDC25AF78304D335994AFB958874B15E26",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
       "bytes": 74984,
-      "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
-    },
+      "sha256": "41B93BD8857CC68B1E43BE2806A872D736A9BDD6566900062D8FDB57D7BBB354",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
       "bytes": 6956,
-      "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
-    },
+      "sha256": "3FD0586F2637B98BB9886F0E0B67D89E1CC987C2D158CC7DEB5F5B9890CED412",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
       "bytes": 51302,
-      "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
-    },
+      "sha256": "29B254EE0D10414A8504B5A08149C7BAEC35A60D5FF607D6B3F492AA36815F40",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
       "bytes": 624,
-      "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
-    },
+      "sha256": "5CB76DABD8B97D1E9308A1700B90C20139BE4D50792D21A7F09789F5CCCD6026",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
       "bytes": 152039,
-      "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
-    },
+      "sha256": "5375417F0F5394B8DD1A7035B9679151F19A6B65DF309DEC10CFB4A420CB00E9",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
       "bytes": 1231,
-      "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
-    },
+      "sha256": "5D389D42BEFBEBD91945D620242347CAECD3367F9A3A7CF8D97949507AE1F53C",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
       "bytes": 8862,
-      "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
-    },
+      "sha256": "B4532B6D258832953FBB3EE4C711F4FE25D3FAF46A10644B2505F17010D01E88",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
       "bytes": 14795,
-      "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
-    },
+      "sha256": "BDAD416B096B61D37B71603B2C949484F9070C830BDAEBA93BF35E15C8900614",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
       "bytes": 83612,
-      "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
-    },
+      "sha256": "D173C3E5D61E42E2E3A97226C632FD2AB7CC481FC4E492365B87024AB546DAFF",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
       "bytes": 1269,
-      "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
-    },
+      "sha256": "3C6709101C6AAA82888DF5D8795C33F9E857196790EB320D9194E64BE2B6BDD8",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
       "bytes": 7328,
-      "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
-    },
+      "sha256": "0B364451DC36A48DD6DAE0F3B6ADA05FD9B71E5208211F8EE5537D7E51A587E2",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
       "bytes": 6382,
-      "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
-    },
+      "sha256": "E2ABACBB9A55CE1365F8961BC1B1395BBC811E512B111000D8C333F98458DECE",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
       "bytes": 1248,
-      "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
-    },
+      "sha256": "0EF4BB354FF44B923564C4DDBDDA5987919D220225129EC94614A618CEAFC281",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
       "bytes": 880,
-      "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
-    },
+      "sha256": "0D103B99A4A8652F8871552A69D42D2A3760AC6A5E3EF02D979C4273257FF6A4",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
       "bytes": 2608,
-      "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
-    },
+      "sha256": "9C085407751B9061C1F996F6C39CE58451BE22A8D334F09175F0E89E42736285",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
       "bytes": 3507,
-      "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
-    },
+      "sha256": "BC92E36CCD233722D4C5869BEC71DDC7B12E2DF56059942CCE5A39065CC9C368",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
       "bytes": 7507,
-      "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
-    },
+      "sha256": "7B5B7413E2C895B1E148E82E292A117D53C7EC65B0696C992EDCA57B61B4A74B",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
       "bytes": 23313,
-      "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
-    },
+      "sha256": "3213EF1631606250F5010B42CAD7EF716F7C59426367798E33C374C0EC391D3A",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
       "bytes": 1367,
-      "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
-    },
+      "sha256": "12264F3C03D738311CD9237D212F1C07479E70F0CBE1AE725D29B36539AEF637",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
       "bytes": 242277,
-      "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
-    },
+      "sha256": "BEFFEED56945C22A77440122C8BDC426F3FCBE7F3B12EA0976C770D1F8D54578",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
       "bytes": 26148,
-      "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
-    },
+      "sha256": "F5EE623B08B6A66935E5ACED2F5D8AD0FC71BF9E8E833CD490150C0FA94B8763",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
       "bytes": 25279,
-      "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
-    },
+      "sha256": "585BEDC1313B40888DCC544CB74CD939A105EE674F3B1D3AA1CC6D34F70FF155",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
       "bytes": 535,
-      "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
-    },
+      "sha256": "133C9F64A5C5D573B78D0A474122B22506D8EADB5E063F67CDBBB8FA2F161D0E",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
       "bytes": 5712,
-      "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
-    },
+      "sha256": "6BDEB169C3717EB01108853BD9FC5A3750FB1FA5B82ABBDD854D49855A40F519",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
       "bytes": 4010,
-      "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
-    },
+      "sha256": "475DCAE1E7D1EA46232DB6F8481040C15E53A52A3C256831D3DF204212B0E831",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
       "bytes": 171367,
-      "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
-    },
+      "sha256": "C2DD9F61F892DEAE6ACD8D20771EA79B12018AF25F3BF8D06639C8542D218CFD",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "path": "skills/docx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
       "bytes": 4646,
-      "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
-    },
+      "sha256": "A539AA2FB154FA50E0F5CC97E6AD7CBC66F8EC3E3746F61EC6A8B0D5D15ECDF2",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/mce/mc.xsd",
+      "path": "skills/docx/scripts/office/schemas/mce/mc.xsd",
       "bytes": 3127,
-      "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
-    },
+      "sha256": "3A37E461ECF5A8670FDEC34029703401F8728AB9C96EC1739A6AE58D55212413",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-2010.xsd",
       "bytes": 26549,
-      "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
-    },
+      "sha256": "568B26EE156CB9549AA439CA2158965F77B7C1602B7E0316F40AC6CF586E35F2",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-2012.xsd",
       "bytes": 3745,
-      "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
-    },
+      "sha256": "0FA75578A000439A7988BA0C59FDC69F774BBD416CBACC14D07125B3F686CB74",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-2018.xsd",
       "bytes": 901,
-      "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
-    },
+      "sha256": "BE0FF793A22DD31384650C3A4DA14C2FA8062751C2E97B0E5EE852BDA13C60AD",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
       "bytes": 1778,
-      "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
-    },
+      "sha256": "FDDC2B880CABB9005AEBBC7E783E53C19FEC1C03DF7D0E2F2076A33A0FDFD081",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
       "bytes": 1002,
-      "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
-    },
+      "sha256": "127CA209FA73D7CB708449CB355C871867948A96E4A74F7BF5811EF62D17991D",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
       "bytes": 600,
-      "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
-    },
+      "sha256": "842E7163409C8D74F4D7088A8BC99500D80BC75332681A0980055B08F374A604",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "path": "skills/docx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
       "bytes": 745,
-      "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
-    },
+      "sha256": "16F6F8072249F431370723C2CD8974672E0D9C897E00E97DD918079DF934871B",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/soffice.py",
+      "path": "skills/docx/scripts/office/soffice.py",
       "bytes": 9100,
-      "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
-    },
+      "sha256": "BCFA227707681FFBECC0F0AF5C4E7155407B3BAAF5CEC5CDD41387C97CDD40C7",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/symbol_fonts.py",
+      "path": "skills/docx/scripts/office/symbol_fonts.py",
       "bytes": 859,
-      "sha256": "72c02eab3aeb187ef5c5796a779e131a1a306afee9ef564c75ad74a84ae0a442"
-    },
+      "sha256": "72C02EAB3AEB187EF5C5796A779E131A1A306AFEE9EF564C75AD74A84AE0A442",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validate.py",
+      "path": "skills/docx/scripts/office/validate.py",
       "bytes": 7955,
-      "sha256": "525984583762b9652489d7840d35064460a329b3b1cf68e5db1fe1f9cc4e6a8f"
-    },
+      "sha256": "525984583762B9652489D7840D35064460A329B3B1CF68E5DB1FE1F9CC4E6A8F",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validators/__init__.py",
+      "path": "skills/docx/scripts/office/validators/__init__.py",
       "bytes": 336,
-      "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
-    },
+      "sha256": "83E0F035C5ABEA238D3F2C3968AFBD511ED022B527B7C9CB60A9434CC34FF987",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validators/base.py",
+      "path": "skills/docx/scripts/office/validators/base.py",
       "bytes": 34550,
-      "sha256": "f6ebe0bdc1e5b99f7fe6efa8cde4a8ca8e7b9500a78bb864abda171b91189194"
-    },
+      "sha256": "F6EBE0BDC1E5B99F7FE6EFA8CDE4A8CA8E7B9500A78BB864ABDA171B91189194",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validators/docx.py",
+      "path": "skills/docx/scripts/office/validators/docx.py",
       "bytes": 19745,
-      "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
-    },
+      "sha256": "7B0F1A23C9CD9FF07187D9D7D359F62317F94A5E389D63FD19766E1688A195A2",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validators/pptx.py",
+      "path": "skills/docx/scripts/office/validators/pptx.py",
       "bytes": 21058,
-      "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
-    },
+      "sha256": "3A100EC5F00AE183BCA67F4AAA8E3E902CAEE60254E141B8120F32C53D85CEE7",
+    }
     {
-      "path": "skills/docx/docx/scripts/office/validators/redlining.py",
+      "path": "skills/docx/scripts/office/validators/redlining.py",
       "bytes": 19909,
-      "sha256": "db4b72ed4bc938ac0c23a5af38e13da74452142c85c5a7b287e7da14db049e5b"
-    },
+      "sha256": "DB4B72ED4BC938AC0C23A5AF38E13DA74452142C85C5A7B287E7DA14DB049E5B",
+    }
     {
-      "path": "skills/docx/docx/scripts/templates/comments.xml",
+      "path": "skills/docx/scripts/templates/comments.xml",
       "bytes": 2603,
-      "sha256": "a08ba83ee8790ac9e3dc61921f4988f19edd7e06ac09d6f1897a877c1581818d"
-    },
+      "sha256": "A08BA83EE8790AC9E3DC61921F4988F19EDD7E06AC09D6F1897A877C1581818D",
+    }
     {
-      "path": "skills/docx/docx/scripts/templates/commentsExtended.xml",
+      "path": "skills/docx/scripts/templates/commentsExtended.xml",
       "bytes": 2611,
-      "sha256": "544eeecfeceed4b468fff163cd9c366d33641c8b8ab691ce002576197846afe8"
-    },
+      "sha256": "544EEECFECEED4B468FFF163CD9C366D33641C8B8AB691CE002576197846AFE8",
+    }
     {
-      "path": "skills/docx/docx/scripts/templates/commentsExtensible.xml",
+      "path": "skills/docx/scripts/templates/commentsExtensible.xml",
       "bytes": 2707,
-      "sha256": "bad10b3283e6ad6e7ef6d1ca5169683721ed690ee331282c65df04017e080631"
-    },
+      "sha256": "BAD10B3283E6AD6E7EF6D1CA5169683721ED690EE331282C65DF04017E080631",
+    }
     {
-      "path": "skills/docx/docx/scripts/templates/commentsIds.xml",
+      "path": "skills/docx/scripts/templates/commentsIds.xml",
       "bytes": 2619,
-      "sha256": "db20f9616e004ec42ef736e80c2384e45db0f8d1194d31dc8b37c7d6ecdd6420"
-    },
+      "sha256": "DB20F9616E004EC42EF736E80C2384E45DB0F8D1194D31DC8B37C7D6ECDD6420",
+    }
     {
-      "path": "skills/docx/docx/scripts/templates/people.xml",
+      "path": "skills/docx/scripts/templates/people.xml",
       "bytes": 115,
-      "sha256": "056f63aa1197fd8c9dda980c9f1b9ff016fd5fa4a462df8aec5f384f39d23e37"
-    },
+      "sha256": "056F63AA1197FD8C9DDA980C9F1B9FF016FD5FA4A462DF8AEC5F384F39D23E37",
+    }
     {
-      "path": "skills/docx/docx/SKILL.md",
+      "path": "skills/docx/SKILL.md",
       "bytes": 9493,
-      "sha256": "55454b0371c90f6ed7fcb745ba438a99bc00cc9aefba01091ef3eff0c0210038"
-    },
+      "sha256": "55454B0371C90F6ED7FCB745BA438A99BC00CC9AEFBA01091EF3EFF0C0210038",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/design-system-guide.md",
+      "path": "skills/draft-design-system/design-system-guide.md",
       "bytes": 15259,
-      "sha256": "d896f3bdd6be4439e73c6ee74fdd76b219c08dd2d997ab78ff78ebcb69d5276d"
-    },
+      "sha256": "D896F3BDD6BE4439E73C6EE74FDD76B219C08DD2D997AB78FF78EBCB69D5276D",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/reference/cover.md",
+      "path": "skills/draft-design-system/reference/cover.md",
       "bytes": 6698,
-      "sha256": "d5957e8a4c430a87d8d3c5f28526d0f966dfc28f539039f25252becb32528e3d"
-    },
+      "sha256": "D5957E8A4C430A87D8D3C5F28526D0F966DFC28F539039F25252BECB32528E3D",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/reference/craft.md",
+      "path": "skills/draft-design-system/reference/craft.md",
       "bytes": 11280,
-      "sha256": "278d89a19cfdbe3883950680a36f7287e30de2336b4af45e17fc9668a4ef87d9"
-    },
+      "sha256": "278D89A19CFDBE3883950680A36F7287E30DE2336B4AF45E17FC9668A4EF87D9",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/reference/format.md",
+      "path": "skills/draft-design-system/reference/format.md",
       "bytes": 12739,
-      "sha256": "5ec951492ac962159ed721ab9baeb27e71dded611e86d453dd1f2364270e9b9d"
-    },
+      "sha256": "5EC951492AC962159ED721AB9BAEB27E71DDED611E86D453DD1F2364270E9B9D",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/assets/Icons/cup.svg",
+      "path": "skills/draft-design-system/samples/example/assets/Icons/cup.svg",
       "bytes": 283,
-      "sha256": "7b07960ce2a6b7f71cb5c166e6c841d1d935ea98065585c092bc92ba458c7873"
-    },
+      "sha256": "7B07960CE2A6B7F71CB5C166E6C841D1D935EA98065585C092BC92BA458C7873",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/assets/Icons/README.md",
+      "path": "skills/draft-design-system/samples/example/assets/Icons/README.md",
       "bytes": 56,
-      "sha256": "1162f3cf84146f008fe54961eaaf1410978b92cd7f4b3bda2af0b52837a57636"
-    },
+      "sha256": "1162F3CF84146F008FE54961EAAF1410978B92CD7F4B3BDA2AF0B52837A57636",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/assets/Logos/ember-mark.svg",
+      "path": "skills/draft-design-system/samples/example/assets/Logos/ember-mark.svg",
       "bytes": 180,
-      "sha256": "e0c8d4bcaabe919bcf32120d6e0da3ff767f06cbe8d589d8fd3dc6593da279a0"
-    },
+      "sha256": "E0C8D4BCAABE919BCF32120D6E0DA3FF767F06CBE8D589D8FD3DC6593DA279A0",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/assets/Logos/ember-wordmark.svg",
+      "path": "skills/draft-design-system/samples/example/assets/Logos/ember-wordmark.svg",
       "bytes": 223,
-      "sha256": "7850ab933bcd03387d2f749879a66e465625667b8fd26a9dde10d527fdf3a40f"
-    },
+      "sha256": "7850AB933BCD03387D2F749879A66E465625667B8FD26A9DDE10D527FDF3A40F",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/assets/Logos/README.md",
+      "path": "skills/draft-design-system/samples/example/assets/Logos/README.md",
       "bytes": 78,
-      "sha256": "ab22aada52dfadb36c762c8fe7038e88d2699ddfa69242a3966bd3119e3536c6"
-    },
+      "sha256": "AB22AADA52DFADB36C762C8FE7038E88D2699DDFA69242A3966BD3119E3536C6",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/Badge/preview.html",
+      "path": "skills/draft-design-system/samples/example/components/Badge/preview.html",
       "bytes": 467,
-      "sha256": "4838c93b3bc11f6b5bb179ab51ac64328bb0ec6c53ef7588326db9a961ec06ef"
-    },
+      "sha256": "4838C93B3BC11F6B5BB179AB51AC64328BB0EC6C53EF7588326DB9A961EC06EF",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/Badge/README.md",
+      "path": "skills/draft-design-system/samples/example/components/Badge/README.md",
       "bytes": 134,
-      "sha256": "65782dcef0ac190fc72ad01c384135ea2eeb6c3a96ad3b8beb95c2b54edd5e40"
-    },
+      "sha256": "65782DCEF0AC190FC72AD01C384135EA2EEB6C3A96AD3B8BEB95C2B54EDD5E40",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/bundle.css",
+      "path": "skills/draft-design-system/samples/example/components/bundle.css",
       "bytes": 962,
-      "sha256": "33d49ff6a31ee81b778de9f4d61f6ea073da824a41d8f993ed60fbf849e670f3"
-    },
+      "sha256": "33D49FF6A31EE81B778DE9F4D61F6EA073DA824A41D8F993ED60FBF849E670F3",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/bundle.js",
+      "path": "skills/draft-design-system/samples/example/components/bundle.js",
       "bytes": 1368,
-      "sha256": "60c511d7f77cbc21328f5a502af387a19cb7756d20f34e8c69b3bd5a820dcb41"
-    },
+      "sha256": "60C511D7F77CBC21328F5A502AF387A19CB7756D20F34E8C69B3BD5A820DCB41",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/Button/preview.html",
+      "path": "skills/draft-design-system/samples/example/components/Button/preview.html",
       "bytes": 435,
-      "sha256": "846c7f0bb7d6c35c2a6ef34fe231bfd41b4bb2b4125eca90ea9d59bd49879d07"
-    },
+      "sha256": "846C7F0BB7D6C35C2A6EF34FE231BFD41B4BB2B4125ECA90EA9D59BD49879D07",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/Button/README.md",
+      "path": "skills/draft-design-system/samples/example/components/Button/README.md",
       "bytes": 154,
-      "sha256": "c348b01904a4988e5597ce23e55bb92bd385225141971da41779d7440220202b"
-    },
+      "sha256": "C348B01904A4988E5597CE23E55BB92BD385225141971DA41779D7440220202B",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/Cover/preview.html",
+      "path": "skills/draft-design-system/samples/example/components/Cover/preview.html",
       "bytes": 3971,
-      "sha256": "223fde814eb46f8ef542f7ca5fd5bfa3800c1c4d30a3409525db23662891404c"
-    },
+      "sha256": "223FDE814EB46F8EF542F7CA5FD5BFA3800C1C4D30A3409525DB23662891404C",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/index.d.ts",
+      "path": "skills/draft-design-system/samples/example/components/index.d.ts",
       "bytes": 486,
-      "sha256": "ffd91ab97e1151d57dd7878f896a40bc55b6e9deb12247a01fccf15ca9bf2a58"
-    },
+      "sha256": "FFD91AB97E1151D57DD7878F896A40BC55B6E9DEB12247A01FCCF15CA9BF2A58",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/components/src/index.tsx",
+      "path": "skills/draft-design-system/samples/example/components/src/index.tsx",
       "bytes": 710,
-      "sha256": "f764c65902a3ee12b90b88d226ef4f251f37261b65e44d3b93e992d64d14cdba"
-    },
+      "sha256": "F764C65902A3EE12B90B88D226EF4F251F37261B65E44D3B93E992D64D14CDBA",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/manifest.json",
+      "path": "skills/draft-design-system/samples/example/manifest.json",
       "bytes": 120,
-      "sha256": "720b60fbbaf8f9ca208625c5f9094eb112f029ac73ab32e4a88294b99e6c63df"
-    },
+      "sha256": "720B60FBBAF8F9CA208625C5F9094EB112F029AC73AB32E4A88294B99E6C63DF",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/README.md",
+      "path": "skills/draft-design-system/samples/example/README.md",
       "bytes": 898,
-      "sha256": "90e1771b6ed828fc98e8ff179ab7849d08abd03d96e8adc8061dcd4a62ebbb55"
-    },
+      "sha256": "90E1771B6ED828FC98E8FF179AB7849D08ABD03D96E8ADC8061DCD4A62EBBB55",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/example/tokens.json",
+      "path": "skills/draft-design-system/samples/example/tokens.json",
       "bytes": 5933,
-      "sha256": "68f5e58c19853bef9b4b84ae15dd3feee06ca7676ad0563690b7b6a949697146"
-    },
+      "sha256": "68F5E58C19853BEF9B4B84AE15DD3FEEE06CA7676AD0563690B7B6A949697146",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Icons/alert.svg",
+      "path": "skills/draft-design-system/samples/seazar/assets/Icons/alert.svg",
       "bytes": 241,
-      "sha256": "595835b4257080c13328a2197aa713dd8384183d902c0433dfa40f1ee27b3ef9"
-    },
+      "sha256": "595835B4257080C13328A2197AA713DD8384183D902C0433DFA40F1EE27B3EF9",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Icons/check.svg",
+      "path": "skills/draft-design-system/samples/seazar/assets/Icons/check.svg",
       "bytes": 224,
-      "sha256": "883b8d317562be1e7acf82faa1e188cfdaa77dab9f5c81a314258990ec609547"
-    },
+      "sha256": "883B8D317562BE1E7ACF82FAA1E188CFDAA77DAB9F5C81A314258990EC609547",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Icons/cross.svg",
+      "path": "skills/draft-design-system/samples/seazar/assets/Icons/cross.svg",
       "bytes": 221,
-      "sha256": "6ec3836078708b97fe129638841ae91f95c3e77120bb89c7a772da735b8ffc3c"
-    },
+      "sha256": "6EC3836078708B97FE129638841AE91F95C3E77120BB89C7A772DA735B8FFC3C",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Icons/info.svg",
+      "path": "skills/draft-design-system/samples/seazar/assets/Icons/info.svg",
       "bytes": 269,
-      "sha256": "285dada82a9ce736bebf511409e64fd172a198ec9cb348cb1002b9201f72c0f8"
-    },
+      "sha256": "285DADA82A9CE736BEBF511409E64FD172A198EC9CB348CB1002B9201F72C0F8",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Icons/README.md",
+      "path": "skills/draft-design-system/samples/seazar/assets/Icons/README.md",
       "bytes": 455,
-      "sha256": "24d4da1dc1f66b6295d8f8a375b1297de6e1149cfce135322452d4694462dcf8"
-    },
+      "sha256": "24D4DA1DC1F66B6295D8F8A375B1297DE6E1149CFCE135322452D4694462DCF8",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Logos/README.md",
+      "path": "skills/draft-design-system/samples/seazar/assets/Logos/README.md",
       "bytes": 152,
-      "sha256": "9d85a361e851ede4ac220473275880564b41c009a788511ae08f681b3aae4aa6"
-    },
+      "sha256": "9D85A361E851EDE4AC220473275880564B41C009A788511AE08F681B3AAE4AA6",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/assets/Logos/seazar-mark.svg",
+      "path": "skills/draft-design-system/samples/seazar/assets/Logos/seazar-mark.svg",
       "bytes": 208,
-      "sha256": "1b1b11f327b22d80ec0e87e0e99aed40279612f7e6f0cf9be19cbf4ff7a1318a"
-    },
+      "sha256": "1B1B11F327B22D80EC0E87E0E99AED40279612F7E6F0CF9BE19CBF4FF7A1318A",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/bundle.css",
+      "path": "skills/draft-design-system/samples/seazar/components/bundle.css",
       "bytes": 2171,
-      "sha256": "9bf75c8ef24443524994f11fc25667d23c57b362cd80dde70ba12784e50124e3"
-    },
+      "sha256": "9BF75C8EF24443524994F11FC25667D23C57B362CD80DDE70BA12784E50124E3",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/bundle.js",
+      "path": "skills/draft-design-system/samples/seazar/components/bundle.js",
       "bytes": 2633,
-      "sha256": "4d6a5e201879b9cf861ba8a9dfa188a2fe9d9fb040a51ea8c91027879a4da8c0"
-    },
+      "sha256": "4D6A5E201879B9CF861BA8A9DFA188A2FE9D9FB040A51EA8C91027879A4DA8C0",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/Button/preview.html",
+      "path": "skills/draft-design-system/samples/seazar/components/Button/preview.html",
       "bytes": 450,
-      "sha256": "781ae9430874817832203767c9550f7617e003268823a352da81651b9ee0ea6d"
-    },
+      "sha256": "781AE9430874817832203767C9550F7617E003268823A352DA81651B9EE0EA6D",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/Button/README.md",
+      "path": "skills/draft-design-system/samples/seazar/components/Button/README.md",
       "bytes": 506,
-      "sha256": "23cfbc3a8585fcc989dc0d620ad073f2f203a38e61d7316f924f46c6741a65e7"
-    },
+      "sha256": "23CFBC3A8585FCC989DC0D620AD073F2F203A38E61D7316F924F46C6741A65E7",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/Field/preview.html",
+      "path": "skills/draft-design-system/samples/seazar/components/Field/preview.html",
       "bytes": 665,
-      "sha256": "088197abb0648df9a5a284e3e5ed9b589f9f3ce4d2275d6fab49051e06f8c75a"
-    },
+      "sha256": "088197ABB0648DF9A5A284E3E5ED9B589F9F3CE4D2275D6FAB49051E06F8C75A",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/Field/README.md",
+      "path": "skills/draft-design-system/samples/seazar/components/Field/README.md",
       "bytes": 982,
-      "sha256": "3634243e65ed70f676e3c405cf73a027ca1e100ec47d1cab91e4f8083a0cedff"
-    },
+      "sha256": "3634243E65ED70F676E3C405CF73A027CA1E100EC47D1CAB91E4F8083A0CEDFF",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/index.d.ts",
+      "path": "skills/draft-design-system/samples/seazar/components/index.d.ts",
       "bytes": 811,
-      "sha256": "06f08e5da325f3d5a7f06a64878bf42dc469fa22b97080f6df9149c112f34b85"
-    },
+      "sha256": "06F08E5DA325F3D5A7F06A64878BF42DC469FA22B97080F6DF9149C112F34B85",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/src/index.tsx",
+      "path": "skills/draft-design-system/samples/seazar/components/src/index.tsx",
       "bytes": 3014,
-      "sha256": "1a6bf380b871d324f68e9783da42e02bd28e348d55e79b2b22cc579119e372d8"
-    },
+      "sha256": "1A6BF380B871D324F68E9783DA42E02BD28E348D55E79B2B22CC579119E372D8",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/StatusChip/preview.html",
+      "path": "skills/draft-design-system/samples/seazar/components/StatusChip/preview.html",
       "bytes": 594,
-      "sha256": "8c44b6fcc7c3375604505c7b2deb891258218f12779d465ec861052de023c1a8"
-    },
+      "sha256": "8C44B6FCC7C3375604505C7B2DEB891258218F12779D465EC861052DE023C1A8",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/components/StatusChip/README.md",
+      "path": "skills/draft-design-system/samples/seazar/components/StatusChip/README.md",
       "bytes": 575,
-      "sha256": "3c0ec08d6e3ae486782f834d9a8beff3b1eea722ec0fbde9a6e0820a94091ebe"
-    },
+      "sha256": "3C0EC08D6E3AE486782F834D9A8BEFF3B1EEA722EC0FBDE9A6E0820A94091EBE",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/manifest.json",
+      "path": "skills/draft-design-system/samples/seazar/manifest.json",
       "bytes": 120,
-      "sha256": "720b60fbbaf8f9ca208625c5f9094eb112f029ac73ab32e4a88294b99e6c63df"
-    },
+      "sha256": "720B60FBBAF8F9CA208625C5F9094EB112F029AC73AB32E4A88294B99E6C63DF",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/README.md",
+      "path": "skills/draft-design-system/samples/seazar/README.md",
       "bytes": 4518,
-      "sha256": "3a697a437c5d812912c3c38a46a1a0665f7436c30fb8e25fdfff53fb4ba9b805"
-    },
+      "sha256": "3A697A437C5D812912C3C38A46A1A0665F7436C30FB8E25FDFFF53FB4BA9B805",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/samples/seazar/tokens.json",
+      "path": "skills/draft-design-system/samples/seazar/tokens.json",
       "bytes": 11291,
-      "sha256": "a17410b515e73b1a36d6b3b9164575bb1fcd8b0931ecb7f5f5b2c8bdfcf5bfa6"
-    },
+      "sha256": "A17410B515E73B1A36D6B3B9164575BB1FCD8B0931ECB7F5F5B2C8BDFCF5BFA6",
+    }
     {
-      "path": "skills/draft-design-system/draft-design-system/SKILL.md",
+      "path": "skills/draft-design-system/SKILL.md",
       "bytes": 11944,
-      "sha256": "aaba476e674ec6784d9833d815e5d13729601cfb0ec229b18ae6e3e5d8461f12"
-    },
+      "sha256": "AABA476E674EC6784D9833D815E5D13729601CFB0EC229B18AE6E3E5D8461F12",
+    }
     {
-      "path": "skills/frontend-design/frontend-design/SKILL.md",
+      "path": "skills/frontend-design/SKILL.md",
       "bytes": 10850,
-      "sha256": "493a37b686d3b54cb5b70a9d906bbfb23a80f2b1945e7737494cb15fee365d59"
-    },
+      "sha256": "493A37B686D3B54CB5B70A9D906BBFB23A80F2B1945E7737494CB15FEE365D59",
+    }
+    {
+      "path": "skills/inline-charts/references/design.md",
+      "bytes": 13002,
+      "sha256": "1FE4BD928174A5BCFFF5C9CECEE6F572430A1399AB35A28D7BE11C6B4BD86DCB",
+    }
+    {
+      "path": "skills/inline-charts/references/design-vorgaben.md",
+      "bytes": 21378,
+      "sha256": "CFD2AF46D778096760DF98D817B9C3A378901B2CCABB90B506A81BF8BAD84B55",
+    }
+    {
+      "path": "skills/inline-charts/references/haltung.md",
+      "bytes": 8740,
+      "sha256": "4429B403B62AB6999C778FAAB7F7A99DB4A34074E8FBC6BDB7A289ACD6E7A22A",
+    }
+    {
+      "path": "skills/inline-charts/references/mermaid-typen.md",
+      "bytes": 5075,
+      "sha256": "1969E5B47911270819630CA4D4EB0831C9C941F06FC4FC0F75C0427A2AA98A61",
+    }
+    {
+      "path": "skills/inline-charts/references/vega-lite-muster.md",
+      "bytes": 15307,
+      "sha256": "D5EFF6568258E8463BF77AFDDCF7F373F113F6C33CEC665F1EA3F0A39F95CB3E",
+    }
+    {
+      "path": "skills/inline-charts/SKILL.md",
+      "bytes": 14594,
+      "sha256": "5D18B28E782173A036159D6E96E6409AC096D7387F022C21A2A7E5204A99C2DD",
+    }
     {
       "path": "skills/manifest.json",
       "bytes": 5253,
-      "sha256": "9f6ea306b1be18c7be7363fc3d96af3410b10ff7c544a157043baac82df88e99"
-    },
+      "sha256": "9F6EA306B1BE18C7BE7363FC3D96AF3410B10FF7C544A157043BAAC82DF88E99",
+    }
     {
-      "path": "skills/pdf-reading/pdf-reading/REFERENCE.md",
-      "bytes": 5267,
-      "sha256": "d09ed567a14d471cd9eed2005e77e117fb573e7577d256919845979ca4721d9b"
-    },
-    {
-      "path": "skills/pdf-reading/pdf-reading/SKILL.md",
-      "bytes": 12153,
-      "sha256": "bcd2b511a9a6c7ab6c694f0987c990ce44f41adacb7ab0197e24c784295ef1ad"
-    },
-    {
-      "path": "skills/pdf/pdf/FORMS.md",
+      "path": "skills/pdf/FORMS.md",
       "bytes": 11857,
-      "sha256": "d5df5757e23634cd8a1a37e092af6c3b3b63afb3fd3ce86337fce9017cc3ee9f"
-    },
+      "sha256": "D5DF5757E23634CD8A1A37E092AF6C3B3B63AFB3FD3CE86337FCE9017CC3EE9F",
+    }
     {
-      "path": "skills/pdf/pdf/REFERENCE.md",
+      "path": "skills/pdf/REFERENCE.md",
       "bytes": 17008,
-      "sha256": "72ee78103e1f7d591930474177989439bfcecabad467fbad6b3912ea5ef46cd2"
-    },
+      "sha256": "72EE78103E1F7D591930474177989439BFCECABAD467FBAD6B3912EA5EF46CD2",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/check_bounding_boxes.py",
+      "path": "skills/pdf/scripts/check_bounding_boxes.py",
       "bytes": 2774,
-      "sha256": "0ced522402dd7b3c82a0be9518cf4e485fa9cc0467d7beab6ddb04cb36fcc3e1"
-    },
+      "sha256": "0CED522402DD7B3C82A0BE9518CF4E485FA9CC0467D7BEAB6DDB04CB36FCC3E1",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/check_fillable_fields.py",
+      "path": "skills/pdf/scripts/check_fillable_fields.py",
       "bytes": 268,
-      "sha256": "1fe10b9980a5493c9bbec8c20630c603eaa475b45403751c08f26738736647b8"
-    },
+      "sha256": "1FE10B9980A5493C9BBEC8C20630C603EAA475B45403751C08F26738736647B8",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/convert_pdf_to_images.py",
+      "path": "skills/pdf/scripts/convert_pdf_to_images.py",
       "bytes": 1058,
-      "sha256": "577d369e0937181ca70d104ff8d51f7d5e9a08edf278aa5528d58f1d5cd90a49"
-    },
+      "sha256": "577D369E0937181CA70D104FF8D51F7D5E9A08EDF278AA5528D58F1D5CD90A49",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/create_validation_image.py",
+      "path": "skills/pdf/scripts/create_validation_image.py",
       "bytes": 1258,
-      "sha256": "8fa9fd7962c9f940045b81cf6b991e7c1057c1838e3f9cc6d305007a222ffebf"
-    },
+      "sha256": "8FA9FD7962C9F940045B81CF6B991E7C1057C1838E3F9CC6D305007A222FFEBF",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/extract_form_field_info.py",
+      "path": "skills/pdf/scripts/extract_form_field_info.py",
       "bytes": 4449,
-      "sha256": "66f3e5cf3e56df6274c5d807b851ed0a4e79c76e8ef602d102356284d9e958e0"
-    },
+      "sha256": "66F3E5CF3E56DF6274C5D807B851ED0A4E79C76E8EF602D102356284D9E958E0",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/extract_form_structure.py",
+      "path": "skills/pdf/scripts/extract_form_structure.py",
       "bytes": 3945,
-      "sha256": "6814e3fe8f78c2b16d766c132b5a727ff7a31b71d76a7d46bd6e40fe50bc97c5"
-    },
+      "sha256": "6814E3FE8F78C2B16D766C132B5A727FF7A31B71D76A7D46BD6E40FE50BC97C5",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/fill_fillable_fields.py",
+      "path": "skills/pdf/scripts/fill_fillable_fields.py",
       "bytes": 3862,
-      "sha256": "db371d436c18f51da9323a341f4f09a8fbdefb146e618cee60b7cd3e47c09491"
-    },
+      "sha256": "DB371D436C18F51DA9323A341F4F09A8FBDEFB146E618CEE60B7CD3E47C09491",
+    }
     {
-      "path": "skills/pdf/pdf/scripts/fill_pdf_form_with_annotations.py",
+      "path": "skills/pdf/scripts/fill_pdf_form_with_annotations.py",
       "bytes": 11161,
-      "sha256": "9db6f715846514234cb3c7f0696f273d91f5022da015f3e212bc65b54d86b1ce"
-    },
+      "sha256": "9DB6F715846514234CB3C7F0696F273D91F5022DA015F3E212BC65B54D86B1CE",
+    }
     {
-      "path": "skills/pdf/pdf/SKILL.md",
+      "path": "skills/pdf/SKILL.md",
       "bytes": 8332,
-      "sha256": "ce37f3ab0a1f6aa850551f2d2b99f4d1f1d5ebc7c549cfd01a650b1e29fdf1db"
-    },
+      "sha256": "CE37F3AB0A1F6AA850551F2D2B99F4D1F1D5EBC7C549CFD01A650B1E29FDF1DB",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/__init__.py",
+      "path": "skills/pdf-reading/REFERENCE.md",
+      "bytes": 5267,
+      "sha256": "D09ED567A14D471CD9EED2005E77E117FB573E7577D256919845979CA4721D9B",
+    }
+    {
+      "path": "skills/pdf-reading/SKILL.md",
+      "bytes": 12153,
+      "sha256": "BCD2B511A9A6C7AB6C694F0987C990CE44F41ADACB7AB0197E24C784295EF1AD",
+    }
+    {
+      "path": "skills/pptx/scripts/__init__.py",
       "bytes": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
-    },
+      "sha256": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/add_slide.py",
+      "path": "skills/pptx/scripts/add_slide.py",
       "bytes": 18831,
-      "sha256": "23a4c66a9f43e651189cbc9f82ba0a8271d19dc8d44cf0c426dda66f7eb6a93a"
-    },
+      "sha256": "23A4C66A9F43E651189CBC9F82BA0A8271D19DC8D44CF0C426DDA66F7EB6A93A",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/apply_theme.js",
+      "path": "skills/pptx/scripts/apply_theme.js",
       "bytes": 7291,
-      "sha256": "e440b33c43f2e707076cb64b57ca926ce886564b115c19ee23ac487bdb1a6259"
-    },
+      "sha256": "E440B33C43F2E707076CB64B57CA926CE886564B115C19EE23AC487BDB1A6259",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/clean.py",
+      "path": "skills/pptx/scripts/clean.py",
       "bytes": 10479,
-      "sha256": "08383e8a2935de0704d591aa39cadda19da4efc201b9970049a94fc3c926f8d4"
-    },
+      "sha256": "08383E8A2935DE0704D591AA39CADDA19DA4EFC201B9970049A94FC3C926F8D4",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/helpers/__init__.py",
+      "path": "skills/pptx/scripts/office/helpers/__init__.py",
       "bytes": 4042,
-      "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
-    },
+      "sha256": "5C456FFC522900399B5F9402F92D66AAF2D9F87655D236C69F60BF07F4FD7C9B",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/helpers/pptx_chart.py",
+      "path": "skills/pptx/scripts/office/helpers/pptx_chart.py",
       "bytes": 9938,
-      "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
-    },
+      "sha256": "AED734E9A6C743AE712FC228C868BF0F6ABCFB6A53549EEFB19081B15D240FDA",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/helpers/pptx_slide.py",
+      "path": "skills/pptx/scripts/office/helpers/pptx_slide.py",
       "bytes": 3352,
-      "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
-    },
+      "sha256": "06FE06953BF038826B85ECC142F4DC9299A37FA0C4E4DD9B00B10486DF33524D",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/helpers/pptx_theme.py",
+      "path": "skills/pptx/scripts/office/helpers/pptx_theme.py",
       "bytes": 3510,
-      "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
-    },
+      "sha256": "EBB54C56E9C13807F5F98F0CAE22D47CDD0162DA8525EAA664E3F2C8C8D6BB03",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
       "bytes": 1963,
-      "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
-    },
+      "sha256": "9E0B7209FC69AB11987900404540969976000C5EBE4D4F58C43DC3842886BF3A",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
       "bytes": 2515,
-      "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
-    },
+      "sha256": "451958454E8588DFC7CD945981ADA142CA06FF3307937F5700DF059C2B307FA8",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
       "bytes": 2856,
-      "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
-    },
+      "sha256": "6DE111E11403F7CD49027400755BAE0EA1CABEF2815F09BD40A24F0017613B24",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
       "bytes": 1344,
-      "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
-    },
+      "sha256": "F565ADFEF5A502044ABC3A9153E157EDC25AF78304D335994AFB958874B15E26",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
       "bytes": 74984,
-      "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
-    },
+      "sha256": "41B93BD8857CC68B1E43BE2806A872D736A9BDD6566900062D8FDB57D7BBB354",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
       "bytes": 6956,
-      "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
-    },
+      "sha256": "3FD0586F2637B98BB9886F0E0B67D89E1CC987C2D158CC7DEB5F5B9890CED412",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
       "bytes": 51302,
-      "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
-    },
+      "sha256": "29B254EE0D10414A8504B5A08149C7BAEC35A60D5FF607D6B3F492AA36815F40",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
       "bytes": 624,
-      "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
-    },
+      "sha256": "5CB76DABD8B97D1E9308A1700B90C20139BE4D50792D21A7F09789F5CCCD6026",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
       "bytes": 152039,
-      "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
-    },
+      "sha256": "5375417F0F5394B8DD1A7035B9679151F19A6B65DF309DEC10CFB4A420CB00E9",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
       "bytes": 1231,
-      "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
-    },
+      "sha256": "5D389D42BEFBEBD91945D620242347CAECD3367F9A3A7CF8D97949507AE1F53C",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
       "bytes": 8862,
-      "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
-    },
+      "sha256": "B4532B6D258832953FBB3EE4C711F4FE25D3FAF46A10644B2505F17010D01E88",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
       "bytes": 14795,
-      "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
-    },
+      "sha256": "BDAD416B096B61D37B71603B2C949484F9070C830BDAEBA93BF35E15C8900614",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
       "bytes": 83612,
-      "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
-    },
+      "sha256": "D173C3E5D61E42E2E3A97226C632FD2AB7CC481FC4E492365B87024AB546DAFF",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
       "bytes": 1269,
-      "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
-    },
+      "sha256": "3C6709101C6AAA82888DF5D8795C33F9E857196790EB320D9194E64BE2B6BDD8",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
       "bytes": 7328,
-      "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
-    },
+      "sha256": "0B364451DC36A48DD6DAE0F3B6ADA05FD9B71E5208211F8EE5537D7E51A587E2",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
       "bytes": 6382,
-      "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
-    },
+      "sha256": "E2ABACBB9A55CE1365F8961BC1B1395BBC811E512B111000D8C333F98458DECE",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
       "bytes": 1248,
-      "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
-    },
+      "sha256": "0EF4BB354FF44B923564C4DDBDDA5987919D220225129EC94614A618CEAFC281",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
       "bytes": 880,
-      "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
-    },
+      "sha256": "0D103B99A4A8652F8871552A69D42D2A3760AC6A5E3EF02D979C4273257FF6A4",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
       "bytes": 2608,
-      "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
-    },
+      "sha256": "9C085407751B9061C1F996F6C39CE58451BE22A8D334F09175F0E89E42736285",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
       "bytes": 3507,
-      "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
-    },
+      "sha256": "BC92E36CCD233722D4C5869BEC71DDC7B12E2DF56059942CCE5A39065CC9C368",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
       "bytes": 7507,
-      "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
-    },
+      "sha256": "7B5B7413E2C895B1E148E82E292A117D53C7EC65B0696C992EDCA57B61B4A74B",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
       "bytes": 23313,
-      "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
-    },
+      "sha256": "3213EF1631606250F5010B42CAD7EF716F7C59426367798E33C374C0EC391D3A",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
       "bytes": 1367,
-      "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
-    },
+      "sha256": "12264F3C03D738311CD9237D212F1C07479E70F0CBE1AE725D29B36539AEF637",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
       "bytes": 242277,
-      "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
-    },
+      "sha256": "BEFFEED56945C22A77440122C8BDC426F3FCBE7F3B12EA0976C770D1F8D54578",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
       "bytes": 26148,
-      "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
-    },
+      "sha256": "F5EE623B08B6A66935E5ACED2F5D8AD0FC71BF9E8E833CD490150C0FA94B8763",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
       "bytes": 25279,
-      "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
-    },
+      "sha256": "585BEDC1313B40888DCC544CB74CD939A105EE674F3B1D3AA1CC6D34F70FF155",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
       "bytes": 535,
-      "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
-    },
+      "sha256": "133C9F64A5C5D573B78D0A474122B22506D8EADB5E063F67CDBBB8FA2F161D0E",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
       "bytes": 5712,
-      "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
-    },
+      "sha256": "6BDEB169C3717EB01108853BD9FC5A3750FB1FA5B82ABBDD854D49855A40F519",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
       "bytes": 4010,
-      "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
-    },
+      "sha256": "475DCAE1E7D1EA46232DB6F8481040C15E53A52A3C256831D3DF204212B0E831",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
       "bytes": 171367,
-      "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
-    },
+      "sha256": "C2DD9F61F892DEAE6ACD8D20771EA79B12018AF25F3BF8D06639C8542D218CFD",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "path": "skills/pptx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
       "bytes": 4646,
-      "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
-    },
+      "sha256": "A539AA2FB154FA50E0F5CC97E6AD7CBC66F8EC3E3746F61EC6A8B0D5D15ECDF2",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/mce/mc.xsd",
+      "path": "skills/pptx/scripts/office/schemas/mce/mc.xsd",
       "bytes": 3127,
-      "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
-    },
+      "sha256": "3A37E461ECF5A8670FDEC34029703401F8728AB9C96EC1739A6AE58D55212413",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2010.xsd",
       "bytes": 26549,
-      "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
-    },
+      "sha256": "568B26EE156CB9549AA439CA2158965F77B7C1602B7E0316F40AC6CF586E35F2",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2012.xsd",
       "bytes": 3745,
-      "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
-    },
+      "sha256": "0FA75578A000439A7988BA0C59FDC69F774BBD416CBACC14D07125B3F686CB74",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-2018.xsd",
       "bytes": 901,
-      "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
-    },
+      "sha256": "BE0FF793A22DD31384650C3A4DA14C2FA8062751C2E97B0E5EE852BDA13C60AD",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
       "bytes": 1778,
-      "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
-    },
+      "sha256": "FDDC2B880CABB9005AEBBC7E783E53C19FEC1C03DF7D0E2F2076A33A0FDFD081",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
       "bytes": 1002,
-      "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
-    },
+      "sha256": "127CA209FA73D7CB708449CB355C871867948A96E4A74F7BF5811EF62D17991D",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
       "bytes": 600,
-      "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
-    },
+      "sha256": "842E7163409C8D74F4D7088A8BC99500D80BC75332681A0980055B08F374A604",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "path": "skills/pptx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
       "bytes": 745,
-      "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
-    },
+      "sha256": "16F6F8072249F431370723C2CD8974672E0D9C897E00E97DD918079DF934871B",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/soffice.py",
+      "path": "skills/pptx/scripts/office/soffice.py",
       "bytes": 9100,
-      "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
-    },
+      "sha256": "BCFA227707681FFBECC0F0AF5C4E7155407B3BAAF5CEC5CDD41387C97CDD40C7",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/symbol_fonts.py",
+      "path": "skills/pptx/scripts/office/symbol_fonts.py",
       "bytes": 859,
-      "sha256": "72c02eab3aeb187ef5c5796a779e131a1a306afee9ef564c75ad74a84ae0a442"
-    },
+      "sha256": "72C02EAB3AEB187EF5C5796A779E131A1A306AFEE9EF564C75AD74A84AE0A442",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validate.py",
+      "path": "skills/pptx/scripts/office/validate.py",
       "bytes": 7955,
-      "sha256": "525984583762b9652489d7840d35064460a329b3b1cf68e5db1fe1f9cc4e6a8f"
-    },
+      "sha256": "525984583762B9652489D7840D35064460A329B3B1CF68E5DB1FE1F9CC4E6A8F",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validators/__init__.py",
+      "path": "skills/pptx/scripts/office/validators/__init__.py",
       "bytes": 336,
-      "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
-    },
+      "sha256": "83E0F035C5ABEA238D3F2C3968AFBD511ED022B527B7C9CB60A9434CC34FF987",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validators/base.py",
+      "path": "skills/pptx/scripts/office/validators/base.py",
       "bytes": 34550,
-      "sha256": "f6ebe0bdc1e5b99f7fe6efa8cde4a8ca8e7b9500a78bb864abda171b91189194"
-    },
+      "sha256": "F6EBE0BDC1E5B99F7FE6EFA8CDE4A8CA8E7B9500A78BB864ABDA171B91189194",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validators/docx.py",
+      "path": "skills/pptx/scripts/office/validators/docx.py",
       "bytes": 19745,
-      "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
-    },
+      "sha256": "7B0F1A23C9CD9FF07187D9D7D359F62317F94A5E389D63FD19766E1688A195A2",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validators/pptx.py",
+      "path": "skills/pptx/scripts/office/validators/pptx.py",
       "bytes": 21058,
-      "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
-    },
+      "sha256": "3A100EC5F00AE183BCA67F4AAA8E3E902CAEE60254E141B8120F32C53D85CEE7",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/office/validators/redlining.py",
+      "path": "skills/pptx/scripts/office/validators/redlining.py",
       "bytes": 19909,
-      "sha256": "db4b72ed4bc938ac0c23a5af38e13da74452142c85c5a7b287e7da14db049e5b"
-    },
+      "sha256": "DB4B72ED4BC938AC0C23A5AF38E13DA74452142C85C5A7B287E7DA14DB049E5B",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/slide_text.py",
+      "path": "skills/pptx/scripts/slide_text.py",
       "bytes": 8321,
-      "sha256": "fd4fa84dee7a702d188f87fecd0b0ca66bfc8557333a6c8be44900a913e11020"
-    },
+      "sha256": "FD4FA84DEE7A702D188F87FECD0B0CA66BFC8557333A6C8BE44900A913E11020",
+    }
     {
-      "path": "skills/pptx/pptx/scripts/thumbnail.py",
+      "path": "skills/pptx/scripts/thumbnail.py",
       "bytes": 9802,
-      "sha256": "94ef83a84346aa2d63913de0d42bb2fe902ccdc17bfac6130096ca758381793c"
-    },
+      "sha256": "94EF83A84346AA2D63913DE0D42BB2FE902CCDC17BFAC6130096CA758381793C",
+    }
     {
-      "path": "skills/pptx/pptx/SKILL.md",
+      "path": "skills/pptx/SKILL.md",
       "bytes": 29502,
-      "sha256": "d65f48990579976a9e2d3639d441616a57bd9306d75a82138ff4054e4448122a"
-    },
+      "sha256": "D65F48990579976A9E2D3639D441616A57BD9306D75A82138FF4054E4448122A",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/helpers/__init__.py",
+      "path": "skills/prompt-to-image/assets/bergsee-reference.png",
+      "bytes": 2059986,
+      "sha256": "5D66777628810DAAEACCC5137CBF40FC43AEF585CA5EF348595459DDF46550D1",
+    }
+    {
+      "path": "skills/prompt-to-image/assets/dragon-hell-reference.png",
+      "bytes": 783338,
+      "sha256": "9B4C585B918CCA8A1C4F6A2EDA399816F45313066AFE36F4497A6F8DCE6ACCF5",
+    }
+    {
+      "path": "skills/prompt-to-image/references/bild-design.md",
+      "bytes": 802,
+      "sha256": "FC4563F47A644715FB985A64A6D1580BDB060B1B1BAB4D069EFBFA17B78CDCC1",
+    }
+    {
+      "path": "skills/prompt-to-image/references/chat-einbettung.md",
+      "bytes": 2193,
+      "sha256": "786A25A2EC8E1FC90EDF7570E8ECF15620D70721859F4161613D846100C407B7",
+    }
+    {
+      "path": "skills/prompt-to-image/references/design-vorgaben.md",
+      "bytes": 21378,
+      "sha256": "CFD2AF46D778096760DF98D817B9C3A378901B2CCABB90B506A81BF8BAD84B55",
+    }
+    {
+      "path": "skills/prompt-to-image/references/generator-prioritaet.md",
+      "bytes": 3199,
+      "sha256": "50DEACEC6688ADEB882FC1F260B8DACB6235903F6C263739934374052CF05E9B",
+    }
+    {
+      "path": "skills/prompt-to-image/references/lokale-generierung.md",
+      "bytes": 2454,
+      "sha256": "EFD050B6828609143794EBD22C5268F0DEDDC8D8557D5F4451A69C13F20A1BD1",
+    }
+    {
+      "path": "skills/prompt-to-image/references/stilreferenz.md",
+      "bytes": 2293,
+      "sha256": "F99DA2919378A108B62A0A7D5C0B9D8D14C0FA07592E7B505B34E557E7B658F8",
+    }
+    {
+      "path": "skills/prompt-to-image/references/szenen-format.md",
+      "bytes": 1637,
+      "sha256": "CCCD0341CD04DC65C05171E43EB417FE71313DB750F1DA969D9862C491B6F20A",
+    }
+    {
+      "path": "skills/prompt-to-image/scripts/generate_bergsee.py",
+      "bytes": 11577,
+      "sha256": "DA116D95921392444C63B0DB43B2C644E3EE4CD9EB797550B7B3243D091739EE",
+    }
+    {
+      "path": "skills/prompt-to-image/scripts/generate_dragon.py",
+      "bytes": 13081,
+      "sha256": "32A1498141C55C3DC767942B112BDFE02D470D32E4B43FA38025A11F5A132A12",
+    }
+    {
+      "path": "skills/prompt-to-image/scripts/generate_image.py",
+      "bytes": 2013,
+      "sha256": "CE4E9A85D446AE197370FA07F744E6638F2BDC3A26035E277BFEFCD3A846678C",
+    }
+    {
+      "path": "skills/prompt-to-image/scripts/render_scene.py",
+      "bytes": 4949,
+      "sha256": "018AD28EBE0324CFA705F1D7FE64732A0E78B6489860CD3B2EEB1B64B9762FB0",
+    }
+    {
+      "path": "skills/prompt-to-image/SKILL.md",
+      "bytes": 6343,
+      "sha256": "14C8CF845D770B7108F056FE740043827EC067A79837F28F7C7DBB81C91E9ADD",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/LICENSE",
+      "bytes": 35149,
+      "sha256": "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/README.md",
+      "bytes": 2835,
+      "sha256": "0AA6212615A5718EA5CC8BD449EB8B1CE27FBC7041A0FABD676C47E0C591EB89",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/compositor/decoration.c",
+      "bytes": 26601,
+      "sha256": "11DEA037F7D4E54F67C6088B99C4F3C75A1A3130B5E17BD8DA17747C8AB1A019",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/compositor/decoration.h",
+      "bytes": 2878,
+      "sha256": "5C4F304D78EA0BE6C668B40F4FD3A4811DC48F3EFD06D8C93B96C2BFD0ADCCE6",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/compositor/view.c",
+      "bytes": 71963,
+      "sha256": "3CDDECF6D35FB0D2BEB903A3410EFDA808D5EB2089FF7CF3275CA6B421EC291F",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/compositor/view.h",
+      "bytes": 15101,
+      "sha256": "1D72EF91314F3029F182227756F2E4666B3719ED46F0645A57EEF61BB5ED0F63",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/compositor-integration.md",
+      "bytes": 4203,
+      "sha256": "573E11329E0F2B061CCFA7DADBCBCE05F1D3AF8DB0EB752DDD7B9A46A3C51632",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/gpui-hybrid_chrome.rs",
+      "bytes": 4575,
+      "sha256": "86FFF46A07BC4670E0DCF5D8CE6A088A83CC2D4356216B90F24E664EABD34C26",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/gpui-row-example.md",
+      "bytes": 3298,
+      "sha256": "BF53071C392FD1B7A3188F7B5F71124B12AC9C8EDE14198AE8FD91B49228CD75",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/gpui-window-options.rs",
+      "bytes": 1083,
+      "sha256": "6A0ED592A42614C0AE47997A1BD41E5D6B7D341736F35F38065C77FAF719B1AF",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/hybrid-excerpts.md",
+      "bytes": 2674,
+      "sha256": "A6A25DDAB6B9737DF7029ED0A376C4C2591D6BD6613A2A3283954A2B950AC521",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/references/tests/test_decorations.py",
+      "bytes": 52255,
+      "sha256": "507F1B68A7601BFDE34C28AF2E2666A1615E574BACC57EE0A1CC2531D8CC9F09",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/SHA256SUMS",
+      "bytes": 1215,
+      "sha256": "A0594A8D7E0EB922E47E95F11D47A4BC573C494AEBB68D4E863B7083B525BEE0",
+    }
+    {
+      "path": "skills/rust-gpui-hybrid-decorations/SKILL.md",
+      "bytes": 7811,
+      "sha256": "E260679DBD67277211D9439082943B52069C5C4DE13FD7CF0D2534C886DDC01F",
+    }
+    {
+      "path": "skills/serve-artifact/references/chart-exports.md",
+      "bytes": 3078,
+      "sha256": "C9475B152675E2717DEC10EDB69D7865985846A0D5082FDE25F51FBF43BD9FF1",
+    }
+    {
+      "path": "skills/serve-artifact/references/design-vorgaben.md",
+      "bytes": 21378,
+      "sha256": "CFD2AF46D778096760DF98D817B9C3A378901B2CCABB90B506A81BF8BAD84B55",
+    }
+    {
+      "path": "skills/serve-artifact/references/formats.md",
+      "bytes": 2086,
+      "sha256": "075030543AA9EE799C9C7394F1413979DC86849105232584901B5586D6DB857A",
+    }
+    {
+      "path": "skills/serve-artifact/scripts/render_chart.py",
+      "bytes": 5810,
+      "sha256": "0ECED6C2BFE2A728C3EB503F04A13C35A72EA370E91A75A9732574F1C8CCD073",
+    }
+    {
+      "path": "skills/serve-artifact/SKILL.md",
+      "bytes": 5166,
+      "sha256": "AE993D5AE533A5FC3EB875BE9B18B9AA0BF6DB1154559CB9DEB97C01134D6A39",
+    }
+    {
+      "path": "skills/serve-inline/references/chart-tools.md",
+      "bytes": 2428,
+      "sha256": "21B704E86B164B1AA265FCC1679F16F50B8B7B3BCC865F5D6E06947C3E4E4D1E",
+    }
+    {
+      "path": "skills/serve-inline/references/chat-einbettung.md",
+      "bytes": 2173,
+      "sha256": "EC5FD2037EAEE1FEF0BBC1EF507047450CAA53E63A1EE30D1631532C66E9D3FB",
+    }
+    {
+      "path": "skills/serve-inline/references/design-vorgaben.md",
+      "bytes": 21378,
+      "sha256": "CFD2AF46D778096760DF98D817B9C3A378901B2CCABB90B506A81BF8BAD84B55",
+    }
+    {
+      "path": "skills/serve-inline/SKILL.md",
+      "bytes": 4509,
+      "sha256": "7370BB6465FF0ABCF590F2FEBB8780172B9F1B54851600F5022CF50EF3158222",
+    }
+    {
+      "path": "skills/xlsx/scripts/office/helpers/__init__.py",
       "bytes": 4042,
-      "sha256": "5c456ffc522900399b5f9402f92d66aaf2d9f87655d236c69f60bf07f4fd7c9b"
-    },
+      "sha256": "5C456FFC522900399B5F9402F92D66AAF2D9F87655D236C69F60BF07F4FD7C9B",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/helpers/pptx_chart.py",
+      "path": "skills/xlsx/scripts/office/helpers/pptx_chart.py",
       "bytes": 9938,
-      "sha256": "aed734e9a6c743ae712fc228c868bf0f6abcfb6a53549eefb19081b15d240fda"
-    },
+      "sha256": "AED734E9A6C743AE712FC228C868BF0F6ABCFB6A53549EEFB19081B15D240FDA",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/helpers/pptx_slide.py",
+      "path": "skills/xlsx/scripts/office/helpers/pptx_slide.py",
       "bytes": 3352,
-      "sha256": "06fe06953bf038826b85ecc142f4dc9299a37fa0c4e4dd9b00b10486df33524d"
-    },
+      "sha256": "06FE06953BF038826B85ECC142F4DC9299A37FA0C4E4DD9B00B10486DF33524D",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/helpers/pptx_theme.py",
+      "path": "skills/xlsx/scripts/office/helpers/pptx_theme.py",
       "bytes": 3510,
-      "sha256": "ebb54c56e9c13807f5f98f0cae22d47cdd0162da8525eaa664e3f2c8c8d6bb03"
-    },
+      "sha256": "EBB54C56E9C13807F5F98F0CAE22D47CDD0162DA8525EAA664E3F2C8C8D6BB03",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-contentTypes.xsd",
       "bytes": 1963,
-      "sha256": "9e0b7209fc69ab11987900404540969976000c5ebe4d4f58c43dc3842886bf3a"
-    },
+      "sha256": "9E0B7209FC69AB11987900404540969976000C5EBE4D4F58C43DC3842886BF3A",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-coreProperties.xsd",
       "bytes": 2515,
-      "sha256": "451958454e8588dfc7cd945981ada142ca06ff3307937f5700df059c2b307fa8"
-    },
+      "sha256": "451958454E8588DFC7CD945981ADA142CA06FF3307937F5700DF059C2B307FA8",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-digSig.xsd",
       "bytes": 2856,
-      "sha256": "6de111e11403f7cd49027400755bae0ea1cabef2815f09bd40a24f0017613b24"
-    },
+      "sha256": "6DE111E11403F7CD49027400755BAE0EA1CABEF2815F09BD40A24F0017613B24",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ecma/fouth-edition/opc-relationships.xsd",
       "bytes": 1344,
-      "sha256": "f565adfef5a502044abc3a9153e157edc25af78304d335994afb958874b15e26"
-    },
+      "sha256": "F565ADFEF5A502044ABC3A9153E157EDC25AF78304D335994AFB958874B15E26",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chart.xsd",
       "bytes": 74984,
-      "sha256": "41b93bd8857cc68b1e43be2806a872d736a9bdd6566900062d8fdb57d7bbb354"
-    },
+      "sha256": "41B93BD8857CC68B1E43BE2806A872D736A9BDD6566900062D8FDB57D7BBB354",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-chartDrawing.xsd",
       "bytes": 6956,
-      "sha256": "3fd0586f2637b98bb9886f0e0b67d89e1cc987c2d158cc7deb5f5b9890ced412"
-    },
+      "sha256": "3FD0586F2637B98BB9886F0E0B67D89E1CC987C2D158CC7DEB5F5B9890CED412",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-diagram.xsd",
       "bytes": 51302,
-      "sha256": "29b254ee0d10414a8504b5a08149c7baec35a60d5ff607d6b3f492aa36815f40"
-    },
+      "sha256": "29B254EE0D10414A8504B5A08149C7BAEC35A60D5FF607D6B3F492AA36815F40",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-lockedCanvas.xsd",
       "bytes": 624,
-      "sha256": "5cb76dabd8b97d1e9308a1700b90c20139be4d50792d21a7f09789f5cccd6026"
-    },
+      "sha256": "5CB76DABD8B97D1E9308A1700B90C20139BE4D50792D21A7F09789F5CCCD6026",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-main.xsd",
       "bytes": 152039,
-      "sha256": "5375417f0f5394b8dd1a7035b9679151f19a6b65df309dec10cfb4a420cb00e9"
-    },
+      "sha256": "5375417F0F5394B8DD1A7035B9679151F19A6B65DF309DEC10CFB4A420CB00E9",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-picture.xsd",
       "bytes": 1231,
-      "sha256": "5d389d42befbebd91945d620242347caecd3367f9a3a7cf8d97949507ae1f53c"
-    },
+      "sha256": "5D389D42BEFBEBD91945D620242347CAECD3367F9A3A7CF8D97949507AE1F53C",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-spreadsheetDrawing.xsd",
       "bytes": 8862,
-      "sha256": "b4532b6d258832953fbb3ee4c711f4fe25d3faf46a10644b2505f17010d01e88"
-    },
+      "sha256": "B4532B6D258832953FBB3EE4C711F4FE25D3FAF46A10644B2505F17010D01E88",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/dml-wordprocessingDrawing.xsd",
       "bytes": 14795,
-      "sha256": "bdad416b096b61d37b71603b2c949484f9070c830bdaeba93bf35e15c8900614"
-    },
+      "sha256": "BDAD416B096B61D37B71603B2C949484F9070C830BDAEBA93BF35E15C8900614",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/pml.xsd",
       "bytes": 83612,
-      "sha256": "d173c3e5d61e42e2e3a97226c632fd2ab7cc481fc4e492365b87024ab546daff"
-    },
+      "sha256": "D173C3E5D61E42E2E3A97226C632FD2AB7CC481FC4E492365B87024AB546DAFF",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-additionalCharacteristics.xsd",
       "bytes": 1269,
-      "sha256": "3c6709101c6aaa82888df5d8795c33f9e857196790eb320d9194e64be2b6bdd8"
-    },
+      "sha256": "3C6709101C6AAA82888DF5D8795C33F9E857196790EB320D9194E64BE2B6BDD8",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-bibliography.xsd",
       "bytes": 7328,
-      "sha256": "0b364451dc36a48dd6dae0f3b6ada05fd9b71e5208211f8ee5537d7e51a587e2"
-    },
+      "sha256": "0B364451DC36A48DD6DAE0F3B6ADA05FD9B71E5208211F8EE5537D7E51A587E2",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-commonSimpleTypes.xsd",
       "bytes": 6382,
-      "sha256": "e2abacbb9a55ce1365f8961bc1b1395bbc811e512b111000d8c333f98458dece"
-    },
+      "sha256": "E2ABACBB9A55CE1365F8961BC1B1395BBC811E512B111000D8C333F98458DECE",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlDataProperties.xsd",
       "bytes": 1248,
-      "sha256": "0ef4bb354ff44b923564c4ddbdda5987919d220225129ec94614a618ceafc281"
-    },
+      "sha256": "0EF4BB354FF44B923564C4DDBDDA5987919D220225129EC94614A618CEAFC281",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-customXmlSchemaProperties.xsd",
       "bytes": 880,
-      "sha256": "0d103b99a4a8652f8871552a69d42d2a3760ac6a5e3ef02d979c4273257ff6a4"
-    },
+      "sha256": "0D103B99A4A8652F8871552A69D42D2A3760AC6A5E3EF02D979C4273257FF6A4",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesCustom.xsd",
       "bytes": 2608,
-      "sha256": "9c085407751b9061c1f996f6c39ce58451be22a8d334f09175f0e89e42736285"
-    },
+      "sha256": "9C085407751B9061C1F996F6C39CE58451BE22A8D334F09175F0E89E42736285",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesExtended.xsd",
       "bytes": 3507,
-      "sha256": "bc92e36ccd233722d4c5869bec71ddc7b12e2df56059942cce5a39065cc9c368"
-    },
+      "sha256": "BC92E36CCD233722D4C5869BEC71DDC7B12E2DF56059942CCE5A39065CC9C368",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-documentPropertiesVariantTypes.xsd",
       "bytes": 7507,
-      "sha256": "7b5b7413e2c895b1e148e82e292a117d53c7ec65b0696c992edca57b61b4a74b"
-    },
+      "sha256": "7B5B7413E2C895B1E148E82E292A117D53C7EC65B0696C992EDCA57B61B4A74B",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-math.xsd",
       "bytes": 23313,
-      "sha256": "3213ef1631606250f5010b42cad7ef716f7c59426367798e33c374c0ec391d3a"
-    },
+      "sha256": "3213EF1631606250F5010B42CAD7EF716F7C59426367798E33C374C0EC391D3A",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/shared-relationshipReference.xsd",
       "bytes": 1367,
-      "sha256": "12264f3c03d738311cd9237d212f1c07479e70f0cbe1ae725d29b36539aef637"
-    },
+      "sha256": "12264F3C03D738311CD9237D212F1C07479E70F0CBE1AE725D29B36539AEF637",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/sml.xsd",
       "bytes": 242277,
-      "sha256": "beffeed56945c22a77440122c8bdc426f3fcbe7f3b12ea0976c770d1f8d54578"
-    },
+      "sha256": "BEFFEED56945C22A77440122C8BDC426F3FCBE7F3B12EA0976C770D1F8D54578",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-main.xsd",
       "bytes": 26148,
-      "sha256": "f5ee623b08b6a66935e5aced2f5d8ad0fc71bf9e8e833cd490150c0fa94b8763"
-    },
+      "sha256": "F5EE623B08B6A66935E5ACED2F5D8AD0FC71BF9E8E833CD490150C0FA94B8763",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-officeDrawing.xsd",
       "bytes": 25279,
-      "sha256": "585bedc1313b40888dcc544cb74cd939a105ee674f3b1d3aa1cc6d34f70ff155"
-    },
+      "sha256": "585BEDC1313B40888DCC544CB74CD939A105EE674F3B1D3AA1CC6D34F70FF155",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-presentationDrawing.xsd",
       "bytes": 535,
-      "sha256": "133c9f64a5c5d573b78d0a474122b22506d8eadb5e063f67cdbbb8fa2f161d0e"
-    },
+      "sha256": "133C9F64A5C5D573B78D0A474122B22506D8EADB5E063F67CDBBB8FA2F161D0E",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-spreadsheetDrawing.xsd",
       "bytes": 5712,
-      "sha256": "6bdeb169c3717eb01108853bd9fc5a3750fb1fa5b82abbdd854d49855a40f519"
-    },
+      "sha256": "6BDEB169C3717EB01108853BD9FC5A3750FB1FA5B82ABBDD854D49855A40F519",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/vml-wordprocessingDrawing.xsd",
       "bytes": 4010,
-      "sha256": "475dcae1e7d1ea46232db6f8481040c15e53a52a3c256831d3df204212b0e831"
-    },
+      "sha256": "475DCAE1E7D1EA46232DB6F8481040C15E53A52A3C256831D3DF204212B0E831",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/wml.xsd",
       "bytes": 171367,
-      "sha256": "c2dd9f61f892deae6acd8d20771ea79b12018af25f3bf8d06639c8542d218cfd"
-    },
+      "sha256": "C2DD9F61F892DEAE6ACD8D20771EA79B12018AF25F3BF8D06639C8542D218CFD",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/ISO-IEC29500-4_2016/xml.xsd",
       "bytes": 4646,
-      "sha256": "a539aa2fb154fa50e0f5cc97e6ad7cbc66f8ec3e3746f61ec6a8b0d5d15ecdf2"
-    },
+      "sha256": "A539AA2FB154FA50E0F5CC97E6AD7CBC66F8EC3E3746F61EC6A8B0D5D15ECDF2",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/mce/mc.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/mce/mc.xsd",
       "bytes": 3127,
-      "sha256": "3a37e461ecf5a8670fdec34029703401f8728ab9c96ec1739a6ae58d55212413"
-    },
+      "sha256": "3A37E461ECF5A8670FDEC34029703401F8728AB9C96EC1739A6AE58D55212413",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2010.xsd",
       "bytes": 26549,
-      "sha256": "568b26ee156cb9549aa439ca2158965f77b7c1602b7e0316f40ac6cf586e35f2"
-    },
+      "sha256": "568B26EE156CB9549AA439CA2158965F77B7C1602B7E0316F40AC6CF586E35F2",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2012.xsd",
       "bytes": 3745,
-      "sha256": "0fa75578a000439a7988ba0c59fdc69f774bbd416cbacc14d07125b3f686cb74"
-    },
+      "sha256": "0FA75578A000439A7988BA0C59FDC69F774BBD416CBACC14D07125B3F686CB74",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-2018.xsd",
       "bytes": 901,
-      "sha256": "be0ff793a22dd31384650c3a4da14c2fa8062751c2e97b0e5ee852bda13c60ad"
-    },
+      "sha256": "BE0FF793A22DD31384650C3A4DA14C2FA8062751C2E97B0E5EE852BDA13C60AD",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-cex-2018.xsd",
       "bytes": 1778,
-      "sha256": "fddc2b880cabb9005aebbc7e783e53c19fec1c03df7d0e2f2076a33a0fdfd081"
-    },
+      "sha256": "FDDC2B880CABB9005AEBBC7E783E53C19FEC1C03DF7D0E2F2076A33A0FDFD081",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-cid-2016.xsd",
       "bytes": 1002,
-      "sha256": "127ca209fa73d7cb708449cb355c871867948a96e4a74f7bf5811ef62d17991d"
-    },
+      "sha256": "127CA209FA73D7CB708449CB355C871867948A96E4A74F7BF5811EF62D17991D",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-sdtdatahash-2020.xsd",
       "bytes": 600,
-      "sha256": "842e7163409c8d74f4d7088a8bc99500d80bc75332681a0980055b08f374a604"
-    },
+      "sha256": "842E7163409C8D74F4D7088A8BC99500D80BC75332681A0980055B08F374A604",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
+      "path": "skills/xlsx/scripts/office/schemas/microsoft/wml-symex-2015.xsd",
       "bytes": 745,
-      "sha256": "16f6f8072249f431370723c2cd8974672e0d9c897e00e97dd918079df934871b"
-    },
+      "sha256": "16F6F8072249F431370723C2CD8974672E0D9C897E00E97DD918079DF934871B",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/soffice.py",
+      "path": "skills/xlsx/scripts/office/soffice.py",
       "bytes": 9100,
-      "sha256": "bcfa227707681ffbecc0f0af5c4e7155407b3baaf5cec5cdd41387c97cdd40c7"
-    },
+      "sha256": "BCFA227707681FFBECC0F0AF5C4E7155407B3BAAF5CEC5CDD41387C97CDD40C7",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/symbol_fonts.py",
+      "path": "skills/xlsx/scripts/office/symbol_fonts.py",
       "bytes": 859,
-      "sha256": "72c02eab3aeb187ef5c5796a779e131a1a306afee9ef564c75ad74a84ae0a442"
-    },
+      "sha256": "72C02EAB3AEB187EF5C5796A779E131A1A306AFEE9EF564C75AD74A84AE0A442",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validate.py",
+      "path": "skills/xlsx/scripts/office/validate.py",
       "bytes": 7955,
-      "sha256": "525984583762b9652489d7840d35064460a329b3b1cf68e5db1fe1f9cc4e6a8f"
-    },
+      "sha256": "525984583762B9652489D7840D35064460A329B3B1CF68E5DB1FE1F9CC4E6A8F",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validators/__init__.py",
+      "path": "skills/xlsx/scripts/office/validators/__init__.py",
       "bytes": 336,
-      "sha256": "83e0f035c5abea238d3f2c3968afbd511ed022b527b7c9cb60a9434cc34ff987"
-    },
+      "sha256": "83E0F035C5ABEA238D3F2C3968AFBD511ED022B527B7C9CB60A9434CC34FF987",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validators/base.py",
+      "path": "skills/xlsx/scripts/office/validators/base.py",
       "bytes": 34550,
-      "sha256": "f6ebe0bdc1e5b99f7fe6efa8cde4a8ca8e7b9500a78bb864abda171b91189194"
-    },
+      "sha256": "F6EBE0BDC1E5B99F7FE6EFA8CDE4A8CA8E7B9500A78BB864ABDA171B91189194",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validators/docx.py",
+      "path": "skills/xlsx/scripts/office/validators/docx.py",
       "bytes": 19745,
-      "sha256": "7b0f1a23c9cd9ff07187d9d7d359f62317f94a5e389d63fd19766e1688a195a2"
-    },
+      "sha256": "7B0F1A23C9CD9FF07187D9D7D359F62317F94A5E389D63FD19766E1688A195A2",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validators/pptx.py",
+      "path": "skills/xlsx/scripts/office/validators/pptx.py",
       "bytes": 21058,
-      "sha256": "3a100ec5f00ae183bca67f4aaa8e3e902caee60254e141b8120f32c53d85cee7"
-    },
+      "sha256": "3A100EC5F00AE183BCA67F4AAA8E3E902CAEE60254E141B8120F32C53D85CEE7",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/office/validators/redlining.py",
+      "path": "skills/xlsx/scripts/office/validators/redlining.py",
       "bytes": 19909,
-      "sha256": "db4b72ed4bc938ac0c23a5af38e13da74452142c85c5a7b287e7da14db049e5b"
-    },
+      "sha256": "DB4B72ED4BC938AC0C23A5AF38E13DA74452142C85C5A7B287E7DA14DB049E5B",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/recalc.py",
+      "path": "skills/xlsx/scripts/recalc.py",
       "bytes": 34340,
-      "sha256": "7265aa4a41f5273596ee5694ce8a4d881c18adafb6203fece769107d08403263"
-    },
+      "sha256": "7265AA4A41F5273596EE5694CE8A4D881C18ADAFB6203FECE769107D08403263",
+    }
     {
-      "path": "skills/xlsx/xlsx/scripts/symbol_rows.py",
+      "path": "skills/xlsx/scripts/symbol_rows.py",
       "bytes": 6624,
-      "sha256": "20957a60af8099eac39f08ac8806e412adda63118a46bb784f8df9d4890a7982"
-    },
+      "sha256": "20957A60AF8099EAC39F08AC8806E412ADDA63118A46BB784F8DF9D4890A7982",
+    }
     {
-      "path": "skills/xlsx/xlsx/SKILL.md",
+      "path": "skills/xlsx/SKILL.md",
       "bytes": 10667,
-      "sha256": "489a376af92d288ac2350c46e468456ddf7ca20ea2d01f4f8a9c0d9310607888"
+      "sha256": "489A376AF92D288AC2350C46E468456DDF7CA20EA2D01F4F8A9C0D9310607888",
+    }
+    {
+      "path": "SYSTEM-PROMPT.md",
+      "bytes": 1147,
+      "sha256": "EBD6F3B0D18E2E36D505F3B956DE43EEDDCE5795DDE36F8453BA4478CAF59340",
+    }
+    {
+      "path": "tools/lm-studio-cached-tokens/install-autostart.ps1",
+      "bytes": 562,
+      "sha256": "AE77931EC355F40088E425B4D5569A9F80C42484D85F9C8AE9C7284AD88293B4",
+    }
+    {
+      "path": "tools/lm-studio-cached-tokens/proxy.mjs",
+      "bytes": 9645,
+      "sha256": "C33C1491DF4A57E258D1C0F498246021FF9A5CF403B0CD8778E602E0DD97F8B6",
+    }
+    {
+      "path": "tools/lm-studio-cached-tokens/README.md",
+      "bytes": 5133,
+      "sha256": "BE2ECB8680D7C46A6B6AED2A6EA31B17F94B5F195C875F725F6B5AE55375C569",
+    }
+    {
+      "path": "tools/lm-studio-cached-tokens/start.cmd",
+      "bytes": 532,
+      "sha256": "ED6A87B26299D79599812C7C090591EDBF0AC67393FCA21C090E9BACB0A75A0C",
+    }
+    {
+      "path": "tools/lm-studio-cached-tokens/start-hidden.vbs",
+      "bytes": 261,
+      "sha256": "E54FE89813421D0631CD3F98EBD51392D881C73F61F0ED176B814C44A69A2E51",
+    }
+    {
+      "path": "tools/lm-studio-scaling/gemma4_meta_before.json",
+      "bytes": 5799,
+      "sha256": "0178ACEA16EC92B72F1B0E5A775EE651F6075994F785B7C23C4ED3CF83D32738",
+    }
+    {
+      "path": "tools/lm-studio-scaling/gemma-4-12B-it-QAT-Q4_0.gguf.meta-backup.json",
+      "bytes": 301,
+      "sha256": "D08379ED26A0736E774DA561EF83F37DFDE3249ABE6535A85ACA0B6B565DDDAD",
+    }
+    {
+      "path": "tools/lm-studio-scaling/gguf_dump.py",
+      "bytes": 1800,
+      "sha256": "BF72A2CCF05856DF6C2C40B7F9515FB5168A76BEFAF13AC301662F62E016D7A4",
+    }
+    {
+      "path": "tools/lm-studio-scaling/gguf_patch_meta.py",
+      "bytes": 7667,
+      "sha256": "F16FFAD046CF3347310A34F783B63570F0C854A326668FB7FE450B35956C9431",
+    }
+    {
+      "path": "tools/lm-studio-scaling/README.md",
+      "bytes": 8617,
+      "sha256": "732F9DBB40E531147D0B5C0BE1C420B85863BD62C8A42403F98559CF949D20E6",
+    }
+    {
+      "path": "UEBERSICHT.md",
+      "bytes": 1738,
+      "sha256": "4EA83C3F9B835040CD027B4DCD883B7350D0D08D744B510C418FE80F56B76BD8"
     }
   ]
 }

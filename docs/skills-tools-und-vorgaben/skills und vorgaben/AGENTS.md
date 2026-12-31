@@ -40,7 +40,7 @@ Dieses Dokument ist als Systemprompt, als globale Instruktion oder als Projektda
 - Routing: DOCX -> `docx`, PPTX -> `pptx`, XLSX/CSV/TSV -> `xlsx`. PDF lesen/inspektieren/extrahieren -> `pdf-reading`; PDF erzeugen/ändern/Formulare/Mergen/Wasserzeichen/OCR -> `pdf`. UI/HTML -> `frontend-design`; Design-System -> `draft-design-system`. Dazu gelten `design-vorgaben.md` und `office-vorgaben.md`.
 - Bei explizitem Dateiformat bleibt der Format-Skill maßgeblich; für XLSX und PDF gibt es keine Ausnahme.
 - Skills nur aus dem Skill-Ordner des Harness laden; unsichere oder symlinkte Ordner nicht. Einen Skill erst als gespeichert melden, wenn das bestätigt ist.
-- Skill-Ordner für andere Harnesse: `skills/<name>/<name>/SKILL.md` in den Skill-Ordner des Harness kopieren oder den Pfad in dessen Skill-Konfiguration eintragen.
+- Skill-Ordner für andere Harnesse: `skills/<name>/SKILL.md` in den Skill-Ordner des Harness kopieren oder den Pfad in dessen Skill-Konfiguration eintragen.
 
 ## HTML und Veröffentlichen
 

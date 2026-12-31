@@ -31,7 +31,7 @@ Werkzeuge laut Skills:
 - Pflicht: Ergebnis als PDF rendern, mit `pdftoppm` in Bilder umwandeln und Bilder tatsächlich ansehen.
 - Fremde `.docx`-Dateien nur mit pfad- und linkprüfendem Entpacken verarbeiten; die Quelle warnt vor `unzip`/Symlinks und empfiehlt Python `extractall` im jeweiligen Kontext. Im eigenen Harness zusätzlich Pfade und Links validieren. XML-Text kann über Runs fragmentiert sein; `merge_runs.py` ist dafür vorgesehen.
 
-Quelle: `skills/docx/docx/SKILL.md`, besonders Zeilen 22-83.
+Quelle: `skills/docx/SKILL.md`, besonders Zeilen 22-83.
 
 ## 3. PPTX: Foliendesign
 
@@ -59,7 +59,7 @@ Quelle: `skills/docx/docx/SKILL.md`, besonders Zeilen 22-83.
 - Mindestränder 0,5 Zoll; Blockabstände 0,3–0,5 Zoll.
 - Body linksbündig. Kein Titelpunkt, keine Akzentlinien unter Titeln und keine dekorativen Bars/Stripes. Ohne Hintergrundvorgabe Weiß `FFFFFF` oder die User-Markenpalette verwenden; Cream/Beige-Defaults vermeiden. Kein Text-Overflow.
 
-Quellen: `skills/pptx/pptx/SKILL.md`, Zeilen 49–50 und 113–194.
+Quellen: `skills/pptx/SKILL.md`, Zeilen 49–50 und 113–194.
 
 ### 3.3 Technische Korrumpierungsfallen
 
@@ -72,7 +72,7 @@ Quellen: `skills/pptx/pptx/SKILL.md`, Zeilen 49–50 und 113–194.
 - `defusedxml.minidom` statt `xml.etree.ElementTree` verwenden, weil ElementTree beim Round-trip Namespace-Präfixe umschreibt und das Deck korrumpiert; die Quelle begründet dies nicht mit einer Sicherheitslücke.
 - Duplizierte Slides referenzieren weiterhin die Chart-, SmartArt- und Embedded-Object-Teile der Quelle.
 
-Quelle: `skills/pptx/pptx/SKILL.md`, Zeilen 38–57, 85–86 und 93.
+Quelle: `skills/pptx/SKILL.md`, Zeilen 38–57, 85–86 und 93.
 
 ## 4. XLSX: Darstellung und Formeln
 
@@ -93,7 +93,7 @@ Quelle: `skills/pptx/pptx/SKILL.md`, Zeilen 38–57, 85–86 und 93.
 - Wingdings/Symbole können falsch gelesen werden (`250 µg` -> `250 mg`); vor dem Zitieren oder Speichern `symbol_rows.py` verwenden und beim Speichern gegebenenfalls `rich_text=True` laden.
 - **Niemals** `XLOOKUP`, `XMATCH`, `SORT`, `FILTER`, `UNIQUE` oder `SEQUENCE` verwenden. Lookups mit `INDEX`/`MATCH` lösen; sortieren, filtern und deduplizieren in Python vor dem Schreiben. Nur die sechs Genannten `_xlfn.TEXTJOIN`, `_xlfn.CONCAT`, `_xlfn.IFS`, `_xlfn.SWITCH`, `_xlfn.MAXIFS` und `_xlfn.MINIFS` funktionieren nach 2007 mit Präfix; Excel-2007-Funktionen wie `SUMIFS`, `INDEX`, `MATCH`, `IFERROR` und `SUMPRODUCT` sind vorzuziehen.
 
-Quelle: `skills/xlsx/xlsx/SKILL.md`, besonders Zeilen 52–98.
+Quelle: `skills/xlsx/SKILL.md`, besonders Zeilen 52–98.
 
 ## 5. PDF: Erzeugen, Füllen und Lesen
 
@@ -103,7 +103,7 @@ Quelle: `skills/xlsx/xlsx/SKILL.md`, besonders Zeilen 52–98.
 - ReportLab: niemals Unicode-Subscripts/Superscripts wie `₀₁₂` oder `⁰¹²` verwenden. In Built-in-Fonts fehlen diese Glyphen; sie rendern als schwarze Boxen.
 - Stattdessen in `Paragraph` `<sub>` und `<super>` verwenden; bei Canvas-Text Schriftgröße und Position manuell anpassen.
 
-Quellen: `skills/pdf/pdf/SKILL.md`, Abschnitte ab Zeilen 29, 78 und 120, Regel ab Zeile 170 sowie Quick Reference Zeilen 297–306.
+Quellen: `skills/pdf/SKILL.md`, Abschnitte ab Zeilen 29, 78 und 120, Regel ab Zeile 170 sowie Quick Reference Zeilen 297–306.
 
 ### 5.2 Formulare: zwei getrennte Workflows
 
@@ -111,7 +111,7 @@ Quellen: `skills/pdf/pdf/SKILL.md`, Abschnitte ab Zeilen 29, 78 und 120, Regel a
 - **Non-fillable Felder/Annotationen**: vor `fill_pdf_form_with_annotations.py` mit `check_bounding_boxes.py` auf Überschneidungen und zu kleine Boxen prüfen. Die Ausgabe anschließend rastern und Platzierung, Lesbarkeit und Overflow visuell kontrollieren.
 - `FORMS.md` enthält einen internen y-Achsen-Konflikt: Feld-`rect` wird mit y=0 unten beschrieben, ein späterer Approach mit y=0 oben. Die Hybrid-Umrechnung enthält keinen y-Flip. Diese Konvention vor produktiver Übernahme anhand eines Test-PDFs klären.
 
-Quelle: `skills/pdf/pdf/FORMS.md`, insbesondere Zeilen 75, 166 und 270–294.
+Quelle: `skills/pdf/FORMS.md`, insbesondere Zeilen 75, 166 und 270–294.
 
 ### 5.3 PDF lesen
 
@@ -123,7 +123,7 @@ Quelle: `skills/pdf/pdf/FORMS.md`, insbesondere Zeilen 75, 166 und 270–294.
 - Bei Mojibake Font-Diagnostik prüfen (Embedding, Custom/Identity-H) und visuell gegenprüfen.
 - Attachment-Namen können Pfade enthalten und beim Speichern Dateien überschreiben; nummerierte, sichere Namen verwenden.
 
-Quelle: `skills/pdf-reading/pdf-reading/SKILL.md` und `REFERENCE.md`.
+Quelle: `skills/pdf-reading/SKILL.md` und `REFERENCE.md`.
 
 ## 6. Pflicht-Validierung
 

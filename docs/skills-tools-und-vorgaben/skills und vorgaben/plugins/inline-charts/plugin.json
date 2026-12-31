@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "inline-charts",
+  "version": "1.0.0",
+  "description": "Interaktive Charts (Vega-Lite und Mermaid) als MCP-Apps inline im Chat — Hover-Tooltips, Zoom und Pan ohne zusaetzliche Installation."
+}
